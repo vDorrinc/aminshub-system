@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-04T00:16:30.969Z
 ---
 
-On 2–3 Dec 2026 the user asked for a reusable "Cinematic Editorial Motion Design & Mixed-Media Storytelling" skill, built from the r3 "The Scream" reel (file `Reference/From Klickpin.com- Home office decor…mp4`; the user called it "the attached reference video", but nothing was attached).
+On 2–3 Dec 2026 the user asked for a reusable "Cinematic Editorial Motion Design & Mixed-Media Storytelling" skill, built from the r3 "The Scream" reel (file `Reference/klickpin-home-office-decor.mp4`, renamed 4 Dec 2026 from the long Klickpin name; the user called it "the attached reference video", but nothing was attached).
 
 **What exists:**
 - **Engine:** `C:\Meftahul Amin\cine\cinekit` (Python, Pillow and numpy feeding FFmpeg, plus an Edge/Playwright typesetter for Bangla, because Pillow has no raqm).

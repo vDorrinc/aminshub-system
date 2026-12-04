@@ -1,6 +1,6 @@
 # Cinematic Editorial style: technical breakdown of the reference
 
-**Reference studied:** `Reference/From Klickpin.com- Home office decor ideas….mp4`. Despite the file name, this is the 42 s *The Scream* (Edvard Munch) reel, r3 in `youtube/reference-style-guide.md`. It's 720×1280, 30 fps, English voice, −14.4 LUFS.
+**Reference studied:** `Reference/klickpin-home-office-decor.mp4` (renamed 4 Dec 2026 from a too-long "From Klickpin.com- Home office decor ideas…" name). Despite the file name, this is the 42 s *The Scream* (Edvard Munch) reel, r3 in `youtube/reference-style-guide.md`. It's 720×1280, 30 fps, English voice, −14.4 LUFS.
 **Secondary reference:** `Reference/story telling 2.mp4`, the *Tulip mania* reel (r4), for colour blocks and condensed type.
 
 **Method:**

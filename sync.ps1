@@ -2,7 +2,8 @@
 #   .\sync.ps1          pull latest, refresh skills+memory snapshot from ~/.claude, commit, push
 #   .\sync.ps1 -Pull    only pull and restore skills+memory into ~/.claude (start of a session on another PC)
 param([switch]$Pull, [string]$Message = "sync: $(Get-Date -Format 'yyyy-MM-dd HH:mm') from $env:COMPUTERNAME")
-$ErrorActionPreference = 'Stop'
+# 'Continue': git writes harmless warnings (e.g. LF/CRLF) to stderr; exit codes are checked explicitly below.
+$ErrorActionPreference = 'Continue'
 $Root = $PSScriptRoot; Set-Location $Root
 $claude = Join-Path $env:USERPROFILE '.claude'
 $mangled = ($Root -replace '[:\\/ ]', '-')
@@ -28,5 +29,7 @@ git add -A
 git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Write-Host "Nothing new to sync."; exit 0 }
 git commit -q -m $Message
+if ($LASTEXITCODE) { throw "git commit failed." }
 git push
+if ($LASTEXITCODE) { throw "git push failed: check sign-in / network, then re-run." }
 Write-Host "Synced to GitHub."
