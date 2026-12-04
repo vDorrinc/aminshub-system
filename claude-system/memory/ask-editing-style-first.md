@@ -16,6 +16,7 @@ Options to offer (one line each):
 - [[paper-grid-style]] (grid paper, word-by-word text)
 - [[footage-explainer-style]] (Pexels B-roll, cartoon host)
 - [[bangla-cartoon-video-style]] (cartoon host, bright look)
+- [[neon-explainer-style]] (dark canvas, lime keyword captions, node graphs, chapter cards)
 
 **Why:** user instruction on 4 Dec 2026: "ekhon theke tumi amake jiggesh korbe kon editing style e video hobe".
 **How to apply:** every new video, even when one style seems obvious from the topic. Put the recommended style first, marked (Recommended).
