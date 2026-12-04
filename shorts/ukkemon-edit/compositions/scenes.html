@@ -1,0 +1,556 @@
+<template>
+  <style>
+    @font-face { font-family: "Baloo Da 2"; src: url("assets/fonts/BalooDa2-wght.ttf") format("truetype"); font-weight: 400 800; }
+    @font-face { font-family: "Hind Siliguri"; src: url("assets/fonts/HindSiliguri-SemiBold.ttf") format("truetype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Hind Siliguri", sans-serif; }
+    .abs { position: absolute; }
+    #logo { position: absolute; left: 40px; top: 32px; width: 96px; height: 96px; z-index: 40; border-radius: 50%; box-shadow: 0 0 0 4px #fff, 0 6px 16px rgba(0,0,0,.25); }
+    .pcard .stamp { z-index: 3; } .pcard { position: relative; background: #fff; padding: 14px 14px 14px; box-shadow: 0 26px 50px rgba(0,0,0,.28), 0 6px 12px rgba(0,0,0,.15); }
+    .pcard img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pcut { position: relative; } .pcut img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; filter: drop-shadow(0 20px 26px rgba(0,0,0,.25)); }
+    .plab { position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); background: #151515; color: #fff; font-family: "Baloo Da 2"; font-weight: 800; font-size: 40px; padding: 4px 26px; border-radius: 8px; white-space: nowrap; }
+    .stamp { position: absolute; right: 24px; top: 20px; border: 8px solid; border-radius: 14px; padding: 2px 24px; font-family: "Baloo Da 2"; font-weight: 800; font-size: 64px; line-height: 1.15; background: rgba(255,255,255,.82); white-space: nowrap; }
+    .stamp.big { position: relative; right: auto; top: auto; background: transparent; }
+    .note { position: relative; font-family: "Baloo Da 2"; font-weight: 800; color: #151515; line-height: 1.15; padding: 26px 40px 22px; box-shadow: 0 18px 36px rgba(0,0,0,.2); white-space: nowrap; }
+    .note .nsub { font-family: "Hind Siliguri"; font-weight: 600; font-size: 34px; color: #3a3a3a; margin-top: 8px; }
+    .tape { position: absolute; left: 50%; top: -18px; width: 130px; height: 36px; margin-left: -65px; background: rgba(255,255,255,.6); border: 1px solid rgba(0,0,0,.06); transform: rotate(-3deg); }
+    .flag svg { display: block; border: 10px solid #fff; box-shadow: 0 18px 34px rgba(0,0,0,.25); }
+    .cnt { text-align: left; } .cnum { font-family: "Baloo Da 2"; font-weight: 800; line-height: 1; white-space: nowrap; text-shadow: 0 10px 24px rgba(36,83,255,.18); }
+    .csub { font-family: "Hind Siliguri"; font-weight: 600; font-size: 40px; color: #222; margin-top: 10px; background: #fff; display: inline-block; padding: 4px 18px; box-shadow: 0 8px 18px rgba(0,0,0,.12); }
+    .chap .cht { font-family: "Baloo Da 2"; font-weight: 800; font-size: 170px; line-height: 1.05; color: #151515; }
+    .chap .chsub { font-family: "Hind Siliguri"; font-weight: 600; font-size: 46px; color: #2453ff; margin-top: 6px; }
+    .chflag svg { border: 12px solid #fff; box-shadow: 0 18px 34px rgba(0,0,0,.22); margin-bottom: 18px; }
+    .bub { position: relative; font-family: "Baloo Da 2"; font-weight: 800; color: #151515; border: 5px solid #151515; border-radius: 34px; padding: 20px 38px; line-height: 1.2; box-shadow: 0 14px 26px rgba(0,0,0,.18); }
+    .fix { background: rgba(255,255,255,.96); border-left: 8px solid #2453ff; color: #222; font-size: 30px; padding: 10px 22px; max-width: 900px; box-shadow: 0 8px 22px rgba(0,0,0,.15); }
+    .fixk { color: #2453ff; font-weight: 800; }
+    .redb { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #d8483a 0%, #b8322a 60%, #8f2620 100%); }
+    .clipb { position: relative; width: 800px; background: #fffdf6; border-radius: 18px; border: 4px solid #6b4a2a; padding: 70px 44px 34px; box-shadow: 0 26px 50px rgba(0,0,0,.25); transform: rotate(2deg); }
+    .clipt { position: absolute; left: 50%; top: -26px; width: 240px; height: 60px; margin-left: -120px; background: #8a8f98; border-radius: 12px; }
+    .ckh { font-family: "Baloo Da 2"; font-weight: 800; font-size: 56px; color: #2453ff; margin-bottom: 10px; }
+    .row { display: flex; align-items: center; gap: 22px; font-family: "Baloo Da 2"; font-weight: 800; font-size: 42px; color: #151515; padding: 12px 0; border-bottom: 2px dashed #ddd; white-space: nowrap; }
+    .row .box { width: 64px; height: 64px; border-radius: 12px; border: 4px solid #151515; display: inline-flex; align-items: center; justify-content: center; font-size: 40px; flex: none; }
+    .exam { position: relative; width: 460px; height: 380px; background: #fff; padding: 30px 34px; box-shadow: 0 22px 40px rgba(0,0,0,.22); }
+    .exn { position: absolute; right: 24px; top: 14px; font-family: "Baloo Da 2"; font-weight: 800; font-size: 90px; color: #2453ff; line-height: 1; }
+    .ext { font-family: "Baloo Da 2"; font-weight: 800; font-size: 40px; line-height: 1.15; color: #151515; width: 320px; }
+    .exl { height: 12px; background: #e3e6ee; border-radius: 6px; margin-top: 22px; width: 92%; } .exl.s { width: 60%; }
+    .exbox { position: absolute; left: 34px; bottom: 26px; font-family: "Baloo Da 2"; font-weight: 800; font-size: 38px; color: #1f9a50; border: 4px solid #1f9a50; padding: 0 16px; border-radius: 10px; }
+    .tbar { background: rgba(255,255,255,.9); box-shadow: 0 18px 40px rgba(0,0,0,.15); border-radius: 18px; }
+  </style>
+  <div id="root" data-composition-id="scenes" data-width="1920" data-height="1080">
+    <img id="logo" src="assets/logo_round.png"/>
+    <div id="p1" class="clip abs" data-start="0.05" data-duration="6.45" style="z-index:10;left:1040px; top:120px;"><div class="pcard" id="p1c" style="width:640px; height:409px; transform: rotate(-3deg)"><img src="assets/photos/london_bus.jpg"/><div class="plab">স্বপ্নের দেশ?</div></div></div>
+    <div id="f2" class="clip abs" data-start="1.20" data-duration="5.30" style="z-index:13;left:1500px; top:600px;"><div class="flag" id="f2c" style="transform: rotate(5deg)"><svg viewBox="0 0 60 30" width="260" height="130"><clipPath id="u2"><rect width="60" height="30"/></clipPath><g clip-path="url(#u2)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2.4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></div></div>
+    <div id="p3" class="clip abs" data-start="6.60" data-duration="10.20" style="z-index:10;left:1020px; top:100px;"><div class="pcard" id="p3c" style="width:520px; height:332px; transform: rotate(-4deg)"><img src="assets/photos/bigben_blue.jpg"/><div class="plab">সুন্দর রাস্তা</div></div></div>
+    <div id="n4" class="clip abs" data-start="12.80" data-duration="4.00" style="z-index:12;left:1500px; top:160px;"><div class="note" id="n4c" style="background:#d9ecff; font-size:44px;  transform: rotate(4deg)"><div class="tape"></div>বড় বিল্ডিং</div></div>
+    <div id="n5" class="clip abs" data-start="13.40" data-duration="3.40" style="z-index:12;left:1520px; top:330px;"><div class="note" id="n5c" style="background:#e3f6df; font-size:44px;  transform: rotate(-3deg)"><div class="tape"></div>ভালো বেতন</div></div>
+    <div id="n6" class="clip abs" data-start="14.30" data-duration="2.50" style="z-index:12;left:1180px; top:560px;"><div class="note" id="n6c" style="background:#fff7c2; font-size:44px;  transform: rotate(3deg)"><div class="tape"></div>উন্নত জীবন</div></div>
+    <div id="n7" class="clip abs" data-start="15.50" data-duration="1.30" style="z-index:12;left:1480px; top:720px;"><div class="note" id="n7c" style="background:#ffe0dc; font-size:44px;  transform: rotate(-2deg)"><div class="tape"></div>সুন্দর পরিবেশ</div></div>
+    <div id="p8" class="clip abs" data-start="17.00" data-duration="12.20" style="z-index:10;left:1030px; top:110px;"><div class="pcard" id="p8c" style="width:600px; height:384px; transform: rotate(-3deg)"><img src="assets/photos/family_park.jpg"/><div class="plab">জীবনটাই বদলে যাবে?</div></div></div>
+    <div id="n9" class="clip abs" data-start="23.60" data-duration="5.60" style="z-index:12;left:1060px; top:600px;"><div class="note" id="n9c" style="background:#e3f6df; font-size:52px;  transform: rotate(-3deg)"><div class="tape"></div>চাকরি ✓</div></div>
+    <div id="n10" class="clip abs" data-start="25.10" data-duration="4.10" style="z-index:12;left:1330px; top:640px;"><div class="note" id="n10c" style="background:#e3f6df; font-size:52px;  transform: rotate(3deg)"><div class="tape"></div>বেতন ✓</div></div>
+    <div id="n11" class="clip abs" data-start="26.80" data-duration="2.40" style="z-index:12;left:1580px; top:590px;"><div class="note" id="n11c" style="background:#e3f6df; font-size:52px;  transform: rotate(-2deg)"><div class="tape"></div>পরিবার ✓</div></div>
+    <div id="rd12" class="clip redb" data-start="29.30" data-duration="2.70" style="z-index:5;"></div>
+    <div id="b13" class="clip abs" data-start="32.50" data-duration="12.10" style="z-index:13;left:1060px; top:140px;"><div class="bub l" id="b13c" style="background:#d9ecff; font-size:54px; ">জীবন কেমন?</div></div>
+    <div id="b14" class="clip abs" data-start="34.60" data-duration="10.00" style="z-index:13;left:1420px; top:300px;"><div class="bub r" id="b14c" style="background:#fff7c2; font-size:54px; ">চাকরি সহজ?</div></div>
+    <div id="b15" class="clip abs" data-start="36.90" data-duration="7.70" style="z-index:13;left:1080px; top:470px;"><div class="bub l" id="b15c" style="background:#e3f6df; font-size:54px; ">বেতন বেশি?</div></div>
+    <div id="b16" class="clip abs" data-start="39.20" data-duration="5.40" style="z-index:13;left:1380px; top:650px;"><div class="bub r" id="b16c" style="background:#ffe0dc; font-size:54px; ">কী কী সমস্যা?</div></div>
+    <div id="n17" class="clip abs" data-start="44.80" data-duration="14.10" style="z-index:12;left:640px; top:140px;"><div class="note" id="n17c" style="background:#fff7c2; font-size:64px;  transform: rotate(-2deg)"><div class="tape"></div>UK নিয়ে বাস্তব তথ্য</div></div>
+    <div id="n18" class="clip abs" data-start="50.10" data-duration="8.80" style="z-index:12;left:420px; top:420px;"><div class="note" id="n18c" style="background:#e3f6df; font-size:58px;  transform: rotate(3deg)"><div class="tape"></div>ভালো দিক ✓</div></div>
+    <div id="n19" class="clip abs" data-start="51.90" data-duration="7.00" style="z-index:12;left:1080px; top:430px;"><div class="note" id="n19c" style="background:#ffe0dc; font-size:58px;  transform: rotate(-3deg)"><div class="tape"></div>খারাপ দিক ✗</div></div>
+    <div id="ch20" class="clip abs" data-start="59.00" data-duration="2.20" style="z-index:12;left:0; top:120px; width:1920px; text-align:center;"><div class="chap" id="ch20c"><div class="chflag"><svg viewBox="0 0 60 30" width="230" height="115"><clipPath id="u20"><rect width="60" height="30"/></clipPath><g clip-path="url(#u20)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2.4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></div><div class="cht">UK মানে কী?</div></div></div>
+    <div id="n21" class="clip abs" data-start="61.30" data-duration="3.70" style="z-index:12;left:1080px; top:300px;"><div class="note" id="n21c" style="background:#ffffff; font-size:84px;  transform: rotate(-3deg)"><div class="tape"></div>England = UK ?</div></div>
+    <div id="rd22" class="clip redb" data-start="65.00" data-duration="3.30" style="z-index:5;"></div>
+    <div id="st23" class="clip abs" data-start="66.00" data-duration="2.30" style="z-index:14;left:680px; top:160px;"><div class="stamp big" id="st23c" style="color:#ffffff; border-color:#ffffff; font-size:70px">এক জিনিস নয়</div></div>
+    <div id="p24" class="clip abs" data-start="68.50" data-duration="10.00" style="z-index:10;left:90px; top:110px;"><div class="pcard" id="p24c" style="width:400px; height:256px; transform: rotate(-3deg)"><img src="assets/photos/bigben_fog.jpg"/><div class="plab">England</div></div></div>
+    <div id="p25" class="clip abs" data-start="73.30" data-duration="5.20" style="z-index:10;left:530px; top:150px;"><div class="pcard" id="p25c" style="width:400px; height:256px; transform: rotate(3deg)"><img src="assets/photos/edinburgh.jpg"/><div class="plab">Scotland</div></div></div>
+    <div id="p26" class="clip abs" data-start="73.90" data-duration="4.60" style="z-index:10;left:970px; top:110px;"><div class="pcard" id="p26c" style="width:400px; height:256px; transform: rotate(-2deg)"><img src="assets/photos/cardiff.jpg"/><div class="plab">Wales</div></div></div>
+    <div id="p27" class="clip abs" data-start="74.60" data-duration="3.90" style="z-index:10;left:1410px; top:150px;"><div class="pcard" id="p27c" style="width:400px; height:256px; transform: rotate(4deg)"><img src="assets/photos/belfast.jpg"/><div class="plab">Northern Ireland</div></div></div>
+    <div id="p28" class="clip abs" data-start="78.70" data-duration="8.40" style="z-index:10;left:160px; top:120px;"><div class="pcard" id="p28c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/london_bus2.jpg"/><div class="plab">রাজধানী: London</div></div></div>
+    <div id="n29" class="clip abs" data-start="80.40" data-duration="6.70" style="z-index:12;left:900px; top:230px;"><div class="note" id="n29c" style="background:#fff7c2; font-size:62px;  transform: rotate(3deg)"><div class="tape"></div>জনসংখ্যা ≈ ৬ কোটি ৯৬ লাখ</div></div>
+    <div id="fx30" class="clip abs" data-start="81.50" data-duration="5.60" style="z-index:30;right:40px; top:34px;"><div class="fix" id="fx30c"><span class="fixk">ⓘ</span> সর্বশেষ সরকারি হিসাব (ONS, mid-2025): প্রায় ৬ কোটি ৯৫ লাখ</div></div>
+    <div id="p31" class="clip abs" data-start="87.20" data-duration="14.40" style="z-index:10;left:160px; top:120px;"><div class="pcard" id="p31c" style="width:520px; height:332px; transform: rotate(-3deg)"><img src="assets/photos/piccadilly.jpg"/><div class="plab">নানা দেশের মানুষ</div></div></div>
+    <div id="p32" class="clip abs" data-start="93.40" data-duration="8.20" style="z-index:10;left:760px; top:160px;"><div class="pcard" id="p32c" style="width:440px; height:281px; transform: rotate(3deg)"><img src="assets/photos/london_bus.jpg"/><div class="plab">London</div></div></div>
+    <div id="p33" class="clip abs" data-start="96.00" data-duration="5.60" style="z-index:10;left:1260px; top:110px;"><div class="pcard" id="p33c" style="width:440px; height:281px; transform: rotate(-2deg)"><img src="assets/photos/edinburgh.jpg"/><div class="plab">Edinburgh</div></div></div>
+    <div id="p34" class="clip abs" data-start="101.80" data-duration="15.80" style="z-index:10;left:1030px; top:110px;"><div class="pcard" id="p34c" style="width:600px; height:384px; transform: rotate(-3deg)"><img src="assets/photos/bricklane.jpg"/><div class="plab">বহু সংস্কৃতি</div></div></div>
+    <div id="n35" class="clip abs" data-start="108.80" data-duration="8.80" style="z-index:12;left:1060px; top:590px;"><div class="note" id="n35c" style="background:#e3f6df; font-size:46px;  transform: rotate(2deg)"><div class="tape"></div>বাংলাদেশ · ভারত · পাকিস্তান</div></div>
+    <div id="n36" class="clip abs" data-start="112.80" data-duration="4.80" style="z-index:12;left:1130px; top:740px;"><div class="note" id="n36c" style="background:#fff7c2; font-size:46px;  transform: rotate(-2deg)"><div class="tape"></div>খাবার · ভাষা · সংস্কৃতি</div></div>
+    <div id="n37" class="clip abs" data-start="117.70" data-duration="14.30" style="z-index:12;left:1100px; top:200px;"><div class="note" id="n37c" style="background:#d9ecff; font-size:62px;  transform: rotate(-3deg)"><div class="tape"></div>Personal freedom</div></div>
+    <div id="n38" class="clip abs" data-start="119.60" data-duration="12.40" style="z-index:12;left:1200px; top:420px;"><div class="note" id="n38c" style="background:#e3f6df; font-size:62px;  transform: rotate(3deg)"><div class="tape"></div>Personal space</div></div>
+    <div id="n39" class="clip abs" data-start="127.10" data-duration="4.90" style="z-index:12;left:1060px; top:640px;"><div class="note" id="n39c" style="background:#fff7c2; font-size:44px;  transform: rotate(-2deg)"><div class="tape"></div>অন্যের ব্যাপারে নাক গলানো কম</div></div>
+    <div id="p40" class="clip abs" data-start="132.10" data-duration="6.60" style="z-index:10;left:1020px; top:110px;"><div class="pcard" id="p40c" style="width:480px; height:307px; transform: rotate(-3deg)"><img src="assets/photos/london_bus2.jpg"/><div class="plab">London</div></div></div>
+    <div id="p41" class="clip abs" data-start="134.60" data-duration="4.10" style="z-index:10;left:1380px; top:460px;"><div class="pcard" id="p41c" style="width:440px; height:281px; transform: rotate(4deg)"><img src="assets/photos/lake.jpg"/><div class="plab">ছোট শহর</div></div></div>
+    <div id="ch42" class="clip abs" data-start="138.90" data-duration="4.60" style="z-index:12;left:0; top:120px; width:1920px; text-align:center;"><div class="chap" id="ch42c"><div class="cht">চাকরি ও বেতন</div></div></div>
+    <div id="p43" class="clip abs" data-start="143.70" data-duration="7.40" style="z-index:10;left:1030px; top:160px;"><div class="pcard" id="p43c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/dhaka_sunset.jpg"/></div></div>
+    <div id="b44" class="clip abs" data-start="145.00" data-duration="6.10" style="z-index:13;left:1100px; top:600px;"><div class="bub l" id="b44c" style="background:#ffffff; font-size:50px; ">UK-তে গেলেই চাকরি!</div></div>
+    <div id="rd45" class="clip redb" data-start="151.20" data-duration="2.50" style="z-index:5;"></div>
+    <div id="st46" class="clip abs" data-start="152.00" data-duration="1.70" style="z-index:14;left:680px; top:160px;"><div class="stamp big" id="st46c" style="color:#ffffff; border-color:#ffffff; font-size:70px">বাস্তবতা ভিন্ন</div></div>
+    <div id="n47" class="clip abs" data-start="158.60" data-duration="7.20" style="z-index:12;left:120px; top:160px;"><div class="note" id="n47c" style="background:#e3f6df; font-size:50px;  transform: rotate(-3deg)"><div class="tape"></div>Healthcare</div></div>
+    <div id="n48" class="clip abs" data-start="159.00" data-duration="6.80" style="z-index:12;left:560px; top:220px;"><div class="note" id="n48c" style="background:#d9ecff; font-size:50px;  transform: rotate(3deg)"><div class="tape"></div>IT</div></div>
+    <div id="n49" class="clip abs" data-start="159.40" data-duration="6.40" style="z-index:12;left:860px; top:150px;"><div class="note" id="n49c" style="background:#fff7c2; font-size:50px;  transform: rotate(-2deg)"><div class="tape"></div>Engineering</div></div>
+    <div id="n50" class="clip abs" data-start="159.80" data-duration="6.00" style="z-index:12;left:1330px; top:210px;"><div class="note" id="n50c" style="background:#ffe0dc; font-size:50px;  transform: rotate(3deg)"><div class="tape"></div>Construction</div></div>
+    <div id="n51" class="clip abs" data-start="160.60" data-duration="5.20" style="z-index:12;left:260px; top:440px;"><div class="note" id="n51c" style="background:#fff7c2; font-size:50px;  transform: rotate(2deg)"><div class="tape"></div>Education</div></div>
+    <div id="n52" class="clip abs" data-start="161.60" data-duration="4.20" style="z-index:12;left:760px; top:470px;"><div class="note" id="n52c" style="background:#e3f6df; font-size:50px;  transform: rotate(-3deg)"><div class="tape"></div>Hospitality</div></div>
+    <div id="n53" class="clip abs" data-start="162.60" data-duration="3.20" style="z-index:12;left:1260px; top:440px;"><div class="note" id="n53c" style="background:#d9ecff; font-size:50px;  transform: rotate(2deg)"><div class="tape"></div>Logistics</div></div>
+    <div id="ck54" class="clip abs" data-start="165.90" data-duration="4.30" style="z-index:12;left:1010px; top:150px;"><div class="clipb" id="ck54c"><div class="clipt"></div><div class="ckh">চেকলিস্ট</div><div class="row" id="ck54r0"><span class="box" id="ck54b0">১</span><span>Qualification</span></div><div class="row" id="ck54r1"><span class="box" id="ck54b1">২</span><span>Experience</span></div><div class="row" id="ck54r2"><span class="box" id="ck54b2">৩</span><span>English communication</span></div><div class="row" id="ck54r3"><span class="box" id="ck54b3">৪</span><span>কাজের দক্ষতা</span></div></div></div>
+    <div id="p55" class="clip abs" data-start="170.30" data-duration="11.70" style="z-index:10;left:1040px; top:110px;"><div class="pcard" id="p55c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/coins.jpg"/></div></div>
+    <div id="n56" class="clip abs" data-start="172.00" data-duration="10.00" style="z-index:12;left:1080px; top:520px;"><div class="note" id="n56c" style="background:#ffffff; font-size:96px;  transform: rotate(-2deg)"><div class="tape"></div>£১২.৭১ / ঘণ্টা<div class="nsub">২১+ বছর · এপ্রিল ২০২৬ থেকে · tax-এর আগে</div></div></div>
+    <div id="fx57" class="clip abs" data-start="172.00" data-duration="10.00" style="z-index:30;right:40px; top:34px;"><div class="fix" id="fx57c"><span class="fixk">ⓘ</span> National Living Wage — gov.uk, এপ্রিল ২০২৬</div></div>
+    <div id="rd58" class="clip redb" data-start="182.00" data-duration="3.45" style="z-index:5;"></div>
+    <div id="st59" class="clip abs" data-start="183.00" data-duration="2.45" style="z-index:14;left:640px; top:160px;"><div class="stamp big" id="st59c" style="color:#ffffff; border-color:#ffffff; font-size:66px">minimum ≠ average</div></div>
+    <div id="p60" class="clip abs" data-start="185.60" data-duration="12.60" style="z-index:10;left:1040px; top:110px;"><div class="pcard" id="p60c" style="width:540px; height:345px; transform: rotate(-3deg)"><img src="assets/photos/office.jpg"/></div></div>
+    <div id="n61" class="clip abs" data-start="190.90" data-duration="7.30" style="z-index:12;left:1100px; top:560px;"><div class="note" id="n61c" style="background:#fff7c2; font-size:50px;  transform: rotate(-3deg)"><div class="tape"></div>কোন কাজ?</div></div>
+    <div id="n62" class="clip abs" data-start="192.50" data-duration="5.70" style="z-index:12;left:1420px; top:600px;"><div class="note" id="n62c" style="background:#d9ecff; font-size:50px;  transform: rotate(3deg)"><div class="tape"></div>কত ঘণ্টা?</div></div>
+    <div id="n63" class="clip abs" data-start="194.00" data-duration="4.20" style="z-index:12;left:1180px; top:760px;"><div class="note" id="n63c" style="background:#e3f6df; font-size:50px;  transform: rotate(-2deg)"><div class="tape"></div>কত experience?</div></div>
+    <div id="p64" class="clip abs" data-start="198.40" data-duration="14.40" style="z-index:10;left:1040px; top:120px;"><div class="pcard" id="p64c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/laptop.jpg"/><div class="plab">visa requirements</div></div></div>
+    <div id="st65" class="clip abs" data-start="202.00" data-duration="10.80" style="z-index:14;left:1100px; top:560px;"><div class="stamp big" id="st65c" style="color:#d62d20; border-color:#d62d20; font-size:56px">বৈধ অনুমতি আগে</div></div>
+    <div id="n66" class="clip abs" data-start="210.00" data-duration="2.80" style="z-index:12;left:1180px; top:740px;"><div class="note" id="n66c" style="background:#e3f6df; font-size:48px;  transform: rotate(2deg)"><div class="tape"></div>বাস্তব পরিকল্পনা ✓</div></div>
+    <div id="ch67" class="clip abs" data-start="213.00" data-duration="7.50" style="z-index:12;left:0; top:120px; width:1920px; text-align:center;"><div class="chap" id="ch67c"><div class="cht">থাকা-খাওয়ার খরচ</div><div class="chsub">Cost of Living</div></div></div>
+    <div id="p68" class="clip abs" data-start="220.70" data-duration="10.30" style="z-index:10;left:1040px; top:140px;"><div class="pcard" id="p68c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/coins.jpg"/><div class="plab">বেতন দেখতে অনেক</div></div></div>
+    <div id="n69" class="clip abs" data-start="231.10" data-duration="8.90" style="z-index:12;left:1060px; top:140px;"><div class="note" id="n69c" style="background:#ffe0dc; font-size:58px;  transform: rotate(-3deg)"><div class="tape"></div>বাড়িভাড়া</div></div>
+    <div id="n70" class="clip abs" data-start="234.50" data-duration="5.50" style="z-index:12;left:1440px; top:180px;"><div class="note" id="n70c" style="background:#fff7c2; font-size:50px;  transform: rotate(3deg)"><div class="tape"></div>বিদ্যুৎ</div></div>
+    <div id="n71" class="clip abs" data-start="235.30" data-duration="4.70" style="z-index:12;left:1120px; top:330px;"><div class="note" id="n71c" style="background:#d9ecff; font-size:50px;  transform: rotate(2deg)"><div class="tape"></div>গ্যাস · পানি</div></div>
+    <div id="n72" class="clip abs" data-start="236.30" data-duration="3.70" style="z-index:12;left:1480px; top:400px;"><div class="note" id="n72c" style="background:#e3f6df; font-size:50px;  transform: rotate(-2deg)"><div class="tape"></div>Council Tax</div></div>
+    <div id="n73" class="clip abs" data-start="237.60" data-duration="2.40" style="z-index:12;left:1150px; top:560px;"><div class="note" id="n73c" style="background:#fff7c2; font-size:50px;  transform: rotate(-3deg)"><div class="tape"></div>খাবার · যাতায়াত</div></div>
+    <div id="p74" class="clip abs" data-start="240.10" data-duration="10.90" style="z-index:10;left:1040px; top:150px;"><div class="pcard" id="p74c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/terraced.jpg"/></div></div>
+    <div id="ct75" class="clip abs" data-start="245.40" data-duration="5.60" style="z-index:12;left:1060px; top:580px;"><div class="cnt" id="ct75c"><div class="cnum" style="font-size:120px; color:#2453ff">£<span id="ct75n">০</span> / মাস</div><div class="csub">গড় private rent · UK · Oct 2026</div></div></div>
+    <div id="fx76" class="clip abs" data-start="245.40" data-duration="5.60" style="z-index:30;right:40px; top:34px;"><div class="fix" id="fx76c"><span class="fixk">ⓘ</span> ONS Price Index of Private Rents (প্রাথমিক): England £১,৪৭২ · Scotland £১,০১৫ · Wales £৮৪৯</div></div>
+    <div id="p77" class="clip abs" data-start="251.10" data-duration="9.20" style="z-index:10;left:1040px; top:120px;"><div class="pcard" id="p77c" style="width:540px; height:345px; transform: rotate(-3deg)"><img src="assets/photos/bigben_fog.jpg"/><div class="plab">London</div></div></div>
+    <div id="st78" class="clip abs" data-start="252.60" data-duration="7.70" style="z-index:14;left:1100px; top:560px;"><div class="stamp big" id="st78c" style="color:#d62d20; border-color:#d62d20; font-size:54px">ভাড়া সবচেয়ে বেশি</div></div>
+    <div id="n79" class="clip abs" data-start="255.80" data-duration="4.50" style="z-index:12;left:1160px; top:740px;"><div class="note" id="n79c" style="background:#fff7c2; font-size:46px;  transform: rotate(2deg)"><div class="tape"></div>আয়ের বড় অংশ ভাড়ায়</div></div>
+    <div id="p80" class="clip abs" data-start="260.50" data-duration="16.10" style="z-index:10;left:100px; top:120px;"><div class="pcard" id="p80c" style="width:400px; height:256px; transform: rotate(-3deg)"><img src="assets/photos/manchester.jpg"/><div class="plab">Manchester</div></div></div>
+    <div id="p81" class="clip abs" data-start="262.40" data-duration="14.20" style="z-index:10;left:530px; top:160px;"><div class="pcard" id="p81c" style="width:400px; height:256px; transform: rotate(3deg)"><img src="assets/photos/birmingham.jpg"/><div class="plab">Birmingham</div></div></div>
+    <div id="p82" class="clip abs" data-start="264.00" data-duration="12.60" style="z-index:10;left:960px; top:120px;"><div class="pcard" id="p82c" style="width:400px; height:256px; transform: rotate(-2deg)"><img src="assets/photos/liverpool.jpg"/><div class="plab">Liverpool</div></div></div>
+    <div id="p83" class="clip abs" data-start="265.40" data-duration="11.20" style="z-index:10;left:1400px; top:160px;"><div class="pcard" id="p83c" style="width:400px; height:256px; transform: rotate(4deg)"><img src="assets/photos/leeds.jpg"/><div class="plab">Leeds</div></div></div>
+    <div id="n84" class="clip abs" data-start="267.70" data-duration="8.90" style="z-index:12;left:720px; top:520px;"><div class="note" id="n84c" style="background:#e3f6df; font-size:54px;  transform: rotate(-2deg)"><div class="tape"></div>তুলনামূলক কম খরচ</div></div>
+    <div id="p85" class="clip abs" data-start="276.80" data-duration="15.50" style="z-index:10;left:1040px; top:100px;"><div class="pcard" id="p85c" style="width:520px; height:332px; transform: rotate(-3deg)"><img src="assets/photos/calculator.jpg"/></div></div>
+    <div id="n86" class="clip abs" data-start="281.60" data-duration="10.70" style="z-index:12;left:1080px; top:470px;"><div class="note" id="n86c" style="background:#e3f6df; font-size:46px;  transform: rotate(-2deg)"><div class="tape"></div>বেতন</div></div>
+    <div id="n87" class="clip abs" data-start="282.60" data-duration="9.70" style="z-index:12;left:1300px; top:470px;"><div class="note" id="n87c" style="background:#ffe0dc; font-size:46px;  transform: rotate(2deg)"><div class="tape"></div>− ভাড়া</div></div>
+    <div id="n88" class="clip abs" data-start="283.60" data-duration="8.70" style="z-index:12;left:1520px; top:470px;"><div class="note" id="n88c" style="background:#ffe0dc; font-size:46px;  transform: rotate(-2deg)"><div class="tape"></div>− বিল</div></div>
+    <div id="n89" class="clip abs" data-start="284.80" data-duration="7.50" style="z-index:12;left:1140px; top:620px;"><div class="note" id="n89c" style="background:#ffe0dc; font-size:46px;  transform: rotate(3deg)"><div class="tape"></div>− যাতায়াত</div></div>
+    <div id="n90" class="clip abs" data-start="288.00" data-duration="4.30" style="z-index:12;left:1220px; top:770px;"><div class="note" id="n90c" style="background:#fff7c2; font-size:54px;  transform: rotate(-2deg)"><div class="tape"></div>= হাতে কত থাকবে?</div></div>
+    <div id="ch91" class="clip abs" data-start="292.50" data-duration="5.80" style="z-index:12;left:0; top:120px; width:1920px; text-align:center;"><div class="chap" id="ch91c"><div class="cht">চিকিৎসা: NHS</div><div class="chsub">National Health Service</div></div></div>
+    <div id="p92" class="clip abs" data-start="298.50" data-duration="9.70" style="z-index:10;left:1040px; top:110px;"><div class="pcard" id="p92c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/doctor_patient.jpg"/><div class="plab">GP · Hospital</div></div></div>
+    <div id="st93" class="clip abs" data-start="302.00" data-duration="6.20" style="z-index:14;left:1060px; top:560px;"><div class="stamp big" id="st93c" style="color:#18763d; border-color:#18763d; font-size:50px">অনেক চিকিৎসা বিনামূল্যে</div></div>
+    <div id="n94" class="clip abs" data-start="304.00" data-duration="4.20" style="z-index:12;left:1300px; top:740px;"><div class="note" id="n94c" style="background:#fff7c2; font-size:44px;  transform: rotate(2deg)"><div class="tape"></div>যোগ্য হলে</div></div>
+    <div id="b95" class="clip abs" data-start="310.70" data-duration="3.60" style="z-index:13;left:1080px; top:300px;"><div class="bub l" id="b95c" style="background:#ffffff; font-size:52px; ">UK-তে সব চিকিৎসা free!</div></div>
+    <div id="rd96" class="clip redb" data-start="314.40" data-duration="1.60" style="z-index:5;"></div>
+    <div id="p97" class="clip abs" data-start="316.20" data-duration="16.80" style="z-index:10;left:1030px; top:160px;"><div class="pcard" id="p97c" style="width:470px; height:300px; transform: rotate(-3deg)"><img src="assets/photos/pharmacy.jpg"/><div class="plab">Prescription</div></div></div>
+    <div id="p98" class="clip abs" data-start="318.60" data-duration="14.40" style="z-index:10;left:1420px; top:340px;"><div class="pcard" id="p98c" style="width:420px; height:268px; transform: rotate(4deg)"><img src="assets/photos/dentist.jpg"/><div class="plab">Dental</div></div></div>
+    <div id="n99" class="clip abs" data-start="321.20" data-duration="11.80" style="z-index:12;left:1060px; top:700px;"><div class="note" id="n99c" style="background:#ffe0dc; font-size:46px;  transform: rotate(-2deg)"><div class="tape"></div>GP / specialist: অপেক্ষা</div></div>
+    <div id="fx100" class="clip abs" data-start="316.60" data-duration="16.40" style="z-index:30;right:40px; top:34px;"><div class="fix" id="fx100c"><span class="fixk">ⓘ</span> প্রেসক্রিপশন চার্জ শুধু England-এ; Scotland, Wales ও Northern Ireland-এ প্রেসক্রিপশন ফ্রি</div></div>
+    <div id="ch101" class="clip abs" data-start="333.20" data-duration="5.00" style="z-index:12;left:0; top:120px; width:1920px; text-align:center;"><div class="chap" id="ch101c"><div class="cht">আবহাওয়া</div></div></div>
+    <div id="p102" class="clip abs" data-start="338.40" data-duration="5.60" style="z-index:10;left:1030px; top:140px;"><div class="pcard" id="p102c" style="width:440px; height:281px; transform: rotate(-3deg)"><img src="assets/photos/dhaka_sunset.jpg"/><div class="plab">বাংলাদেশ: গরম</div></div></div>
+    <div id="p103" class="clip abs" data-start="341.70" data-duration="2.30" style="z-index:10;left:1420px; top:420px;"><div class="pcard" id="p103c" style="width:420px; height:268px; transform: rotate(4deg)"><img src="assets/photos/rain_window.jpg"/><div class="plab">UK: আলাদা</div></div></div>
+    <div id="n104" class="clip abs" data-start="348.30" data-duration="5.30" style="z-index:12;left:1060px; top:200px;"><div class="note" id="n104c" style="background:#fff7c2; font-size:56px;  transform: rotate(-3deg)"><div class="tape"></div>সকাল: রোদ</div></div>
+    <div id="n105" class="clip abs" data-start="349.80" data-duration="3.80" style="z-index:12;left:1300px; top:380px;"><div class="note" id="n105c" style="background:#d9ecff; font-size:56px;  transform: rotate(3deg)"><div class="tape"></div>দুপুর: মেঘ</div></div>
+    <div id="n106" class="clip abs" data-start="351.90" data-duration="1.70" style="z-index:12;left:1100px; top:560px;"><div class="note" id="n106c" style="background:#e8ecf3; font-size:56px;  transform: rotate(-2deg)"><div class="tape"></div>বিকাল: বৃষ্টি</div></div>
+    <div id="p107" class="clip abs" data-start="353.80" data-duration="16.30" style="z-index:10;left:1030px; top:110px;"><div class="pcard" id="p107c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/winter_street.jpg"/><div class="plab">শীতে দিন ছোট</div></div></div>
+    <div id="p108" class="clip abs" data-start="359.90" data-duration="10.20" style="z-index:10;left:1430px; top:560px;"><div class="pcard" id="p108c" style="width:400px; height:256px; transform: rotate(4deg)"><img src="assets/photos/rain_window.jpg"/><div class="plab">ঠান্ডা · মেঘলা · বৃষ্টি</div></div></div>
+    <div id="n109" class="clip abs" data-start="364.00" data-duration="6.10" style="z-index:12;left:1000px; top:820px;"><div class="note" id="n109c" style="background:#fff7c2; font-size:40px;  transform: rotate(-2deg)"><div class="tape"></div>মানিয়ে নিতে সময় লাগে</div></div>
+    <div id="p110" class="clip abs" data-start="370.30" data-duration="10.70" style="z-index:10;left:1030px; top:110px;"><div class="pcard" id="p110c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/lake.jpg"/><div class="plab">Lake District</div></div></div>
+    <div id="p111" class="clip abs" data-start="376.00" data-duration="5.00" style="z-index:10;left:1400px; top:480px;"><div class="pcard" id="p111c" style="width:420px; height:268px; transform: rotate(4deg)"><img src="assets/photos/family_park.jpg"/><div class="plab">Park</div></div></div>
+    <div id="n112" class="clip abs" data-start="381.20" data-duration="18.80" style="z-index:12;left:120px; top:140px;"><div class="note" id="n112c" style="background:#e3f6df; font-size:66px;  transform: rotate(-3deg)"><div class="tape"></div>ভালো দিক ✓</div></div>
+    <div id="n113" class="clip abs" data-start="386.00" data-duration="14.00" style="z-index:12;left:560px; top:160px;"><div class="note" id="n113c" style="background:#e3f6df; font-size:48px;  transform: rotate(2deg)"><div class="tape"></div>শিক্ষা ও কাজের সুযোগ</div></div>
+    <div id="n114" class="clip abs" data-start="389.30" data-duration="10.70" style="z-index:12;left:1180px; top:140px;"><div class="note" id="n114c" style="background:#e3f6df; font-size:48px;  transform: rotate(-2deg)"><div class="tape"></div>বহু সংস্কৃতি</div></div>
+    <div id="n115" class="clip abs" data-start="393.00" data-duration="7.00" style="z-index:12;left:300px; top:420px;"><div class="note" id="n115c" style="background:#e3f6df; font-size:48px;  transform: rotate(3deg)"><div class="tape"></div>ভালো public services</div></div>
+    <div id="n116" class="clip abs" data-start="396.20" data-duration="3.80" style="z-index:12;left:950px; top:440px;"><div class="note" id="n116c" style="background:#e3f6df; font-size:48px;  transform: rotate(-2deg)"><div class="tape"></div>পরিবারের জন্য পরিবেশ</div></div>
+    <div id="n117" class="clip abs" data-start="400.20" data-duration="17.40" style="z-index:12;left:120px; top:140px;"><div class="note" id="n117c" style="background:#ffe0dc; font-size:66px;  transform: rotate(-3deg)"><div class="tape"></div>খারাপ দিক ✗</div></div>
+    <div id="n118" class="clip abs" data-start="402.40" data-duration="15.20" style="z-index:12;left:600px; top:150px;"><div class="note" id="n118c" style="background:#ffe0dc; font-size:48px;  transform: rotate(3deg)"><div class="tape"></div>ভাড়া বেশি</div></div>
+    <div id="n119" class="clip abs" data-start="404.70" data-duration="12.90" style="z-index:12;left:980px; top:160px;"><div class="note" id="n119c" style="background:#ffe0dc; font-size:48px;  transform: rotate(-2deg)"><div class="tape"></div>খরচ বেশি</div></div>
+    <div id="n120" class="clip abs" data-start="406.60" data-duration="11.00" style="z-index:12;left:1380px; top:140px;"><div class="note" id="n120c" style="background:#ffe0dc; font-size:48px;  transform: rotate(2deg)"><div class="tape"></div>একাকিত্ব</div></div>
+    <div id="n121" class="clip abs" data-start="410.30" data-duration="7.30" style="z-index:12;left:260px; top:430px;"><div class="note" id="n121c" style="background:#ffe0dc; font-size:48px;  transform: rotate(-2deg)"><div class="tape"></div>শীত সবার ভালো লাগে না</div></div>
+    <div id="n122" class="clip abs" data-start="413.40" data-duration="4.20" style="z-index:12;left:940px; top:450px;"><div class="note" id="n122c" style="background:#ffe0dc; font-size:48px;  transform: rotate(3deg)"><div class="tape"></div>জায়গা তৈরিতে সময়</div></div>
+    <div id="p123" class="clip abs" data-start="406.80" data-duration="10.80" style="z-index:10;left:1420px; top:380px;"><div class="pcard" id="p123c" style="width:380px; height:243px; transform: rotate(4deg)"><img src="assets/photos/lonely.jpg"/></div></div>
+    <div id="n124" class="clip abs" data-start="420.20" data-duration="3.80" style="z-index:12;left:1060px; top:320px;"><div class="note" id="n124c" style="background:#ffffff; font-size:60px;  transform: rotate(-3deg)"><div class="tape"></div>জীবন রাতারাতি বদলাবে?</div></div>
+    <div id="rd125" class="clip redb" data-start="424.00" data-duration="1.50" style="z-index:5;"></div>
+    <div id="ck126" class="clip abs" data-start="426.00" data-duration="12.20" style="z-index:12;left:1010px; top:150px;"><div class="clipb" id="ck126c"><div class="clipt"></div><div class="ckh">চেকলিস্ট</div><div class="row" id="ck126r0"><span class="box" id="ck126b0">১</span><span>Qualification</span></div><div class="row" id="ck126r1"><span class="box" id="ck126b1">২</span><span>কাজের দক্ষতা</span></div><div class="row" id="ck126r2"><span class="box" id="ck126b2">৩</span><span>English communication</span></div><div class="row" id="ck126r3"><span class="box" id="ck126b3">৪</span><span>Clear plan</span></div></div></div>
+    <div id="p127" class="clip abs" data-start="438.40" data-duration="18.80" style="z-index:10;left:1040px; top:110px;"><div class="pcard" id="p127c" style="width:560px; height:358px; transform: rotate(-3deg)"><img src="assets/photos/phone.jpg"/><div class="plab">অন্যের lifestyle</div></div></div>
+    <div id="n128" class="clip abs" data-start="446.30" data-duration="10.90" style="z-index:12;left:1100px; top:560px;"><div class="note" id="n128c" style="background:#d9ecff; font-size:46px;  transform: rotate(2deg)"><div class="tape"></div>বাড়ি · গাড়ি · ঘোরাঘুরি</div></div>
+    <div id="n129" class="clip abs" data-start="451.70" data-duration="5.50" style="z-index:12;left:1040px; top:720px;"><div class="note" id="n129c" style="background:#fff7c2; font-size:42px;  transform: rotate(-2deg)"><div class="tape"></div>পেছনে: পরিশ্রম · খরচ · struggle</div></div>
+    <div id="n130" class="clip abs" data-start="458.00" data-duration="6.80" style="z-index:12;left:1080px; top:180px;"><div class="note" id="n130c" style="background:#e3f6df; font-size:58px;  transform: rotate(-3deg)"><div class="tape"></div>সুযোগ ✓</div></div>
+    <div id="n131" class="clip abs" data-start="461.80" data-duration="3.00" style="z-index:12;left:1380px; top:330px;"><div class="note" id="n131c" style="background:#e3f6df; font-size:58px;  transform: rotate(3deg)"><div class="tape"></div>ভালো দিক ✓</div></div>
+    <div id="n132" class="clip abs" data-start="463.00" data-duration="1.80" style="z-index:12;left:1120px; top:500px;"><div class="note" id="n132c" style="background:#ffe0dc; font-size:58px;  transform: rotate(-2deg)"><div class="tape"></div>challenge ✗</div></div>
+    <div id="ck133" class="clip abs" data-start="465.00" data-duration="9.20" style="z-index:12;left:1010px; top:150px;"><div class="clipb" id="ck133c"><div class="clipt"></div><div class="ckh">চেকলিস্ট</div><div class="row" id="ck133r0"><span class="box" id="ck133b0">১</span><span>Financial planning</span></div><div class="row" id="ck133r1"><span class="box" id="ck133b1">২</span><span>Visa requirements</span></div><div class="row" id="ck133r2"><span class="box" id="ck133b2">৩</span><span>Job opportunities</span></div><div class="row" id="ck133r3"><span class="box" id="ck133b3">৪</span><span>Living cost</span></div></div></div>
+    <div id="b134" class="clip abs" data-start="478.50" data-duration="15.80" style="z-index:13;left:220px; top:170px;"><div class="bub l" id="b134c" style="background:#d9ecff; font-size:54px; ">UK কি ভালো দেশ?</div></div>
+    <div id="b135" class="clip abs" data-start="480.90" data-duration="13.40" style="z-index:13;left:760px; top:280px;"><div class="bub l" id="b135c" style="background:#fff7c2; font-size:54px; ">UK-তে থাকতে চান?</div></div>
+    <div id="b136" class="clip abs" data-start="483.60" data-duration="10.70" style="z-index:13;left:1100px; top:140px;"><div class="bub r" id="b136c" style="background:#e3f6df; font-size:54px; ">UK-তে আছেন? কেমন লাগছে?</div></div>
+    <div id="n137" class="clip abs" data-start="488.90" data-duration="5.40" style="z-index:12;left:720px; top:470px;"><div class="note" id="n137c" style="background:#ffffff; font-size:60px;  transform: rotate(-2deg)"><div class="tape"></div>কমেন্টে জানান</div></div>
+    <div id="f138" class="clip abs" data-start="494.50" data-duration="11.40" style="z-index:13;left:360px; top:170px;"><div class="flag" id="f138c" style="transform: rotate(-4deg)"><svg viewBox="0 0 60 30" width="300" height="150"><clipPath id="u138"><rect width="60" height="30"/></clipPath><g clip-path="url(#u138)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30 M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30 M60,0 0,30" stroke="#C8102E" stroke-width="2.4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></div></div>
+    <div id="n139" class="clip abs" data-start="496.00" data-duration="9.90" style="z-index:12;left:900px; top:200px;"><div class="note" id="n139c" style="background:#ffe0dc; font-size:64px;  transform: rotate(3deg)"><div class="tape"></div>Subscribe: Amin's Hub</div></div>
+    <div id="n140" class="clip abs" data-start="498.00" data-duration="7.90" style="z-index:12;left:840px; top:450px;"><div class="note" id="n140c" style="background:#fff7c2; font-size:48px;  transform: rotate(-2deg)"><div class="tape"></div>বিদেশে যাওয়ার বাস্তব গাইড<div class="nsub">প্লেলিস্টে আরও ভিডিও</div></div></div>
+  </div>
+  <script>
+    const bnd = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+    function bn(n) { let s = String(n); if (s.length > 3) { const last = s.slice(-3); let rest = s.slice(0, -3); const parts = []; while (rest.length > 2) { parts.unshift(rest.slice(-2)); rest = rest.slice(0, -2); } if (rest) parts.unshift(rest); s = parts.join(',') + ',' + last; } return s.replace(/[0-9]/g, d => bnd[+d]); }
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p1c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 0.05);
+    tl.to("#p1c", {y: "+=-16", rotation: "+=1.2", duration: 5.55, ease: "sine.inOut"}, 0.65);
+    tl.to("#p1c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 6.23);
+    tl.fromTo("#f2c", {scale: 0.2, opacity: 0, rotation: -3}, {scale: 1, opacity: 1, rotation: 5, duration: 0.45, ease: "back.out(2)"}, 1.20);
+    tl.to("#f2c", {y: "+=-10", rotation: "+=-1", duration: 4.40, ease: "sine.inOut"}, 1.80);
+    tl.to("#f2c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 6.23);
+    tl.fromTo("#p3c", {x: 380, y: 40, opacity: 0, rotation: 6}, {x: 0, y: 0, opacity: 1, rotation: -4, duration: 0.55, ease: "back.out(1.3)"}, 6.60);
+    tl.to("#p3c", {y: "+=-16", rotation: "+=1.2", duration: 9.30, ease: "sine.inOut"}, 7.20);
+    tl.to("#p3c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 16.53);
+    tl.fromTo("#n4c", {scale: 0.2, opacity: 0, rotation: -4}, {scale: 1, opacity: 1, rotation: 4, duration: 0.45, ease: "back.out(2)"}, 12.80);
+    tl.to("#n4c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 16.53);
+    tl.fromTo("#n5c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 13.40);
+    tl.to("#n5c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 16.53);
+    tl.fromTo("#n6c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 14.30);
+    tl.to("#n6c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 16.53);
+    tl.fromTo("#n7c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 15.50);
+    tl.to("#n7c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 16.53);
+    tl.fromTo("#p8c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 17.00);
+    tl.to("#p8c", {y: "+=-16", rotation: "+=1.2", duration: 11.30, ease: "sine.inOut"}, 17.60);
+    tl.to("#p8c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 28.93);
+    tl.fromTo("#n9c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 23.60);
+    tl.to("#n9c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 28.93);
+    tl.fromTo("#n10c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 25.10);
+    tl.to("#n10c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 28.93);
+    tl.fromTo("#n11c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 26.80);
+    tl.to("#n11c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 28.93);
+    tl.fromTo("#rd12", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 29.30);
+    tl.to("#rd12", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 31.75);
+    tl.fromTo("#b13c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 32.50);
+    tl.to("#b13c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 44.33);
+    tl.fromTo("#b14c", {scale: 0.6, opacity: 0, transformOrigin: "100% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 34.60);
+    tl.to("#b14c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 44.33);
+    tl.fromTo("#b15c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 36.90);
+    tl.to("#b15c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 44.33);
+    tl.fromTo("#b16c", {scale: 0.6, opacity: 0, transformOrigin: "100% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 39.20);
+    tl.to("#b16c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 44.33);
+    tl.fromTo("#n17c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 44.80);
+    tl.to("#n17c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 58.63);
+    tl.fromTo("#n18c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 50.10);
+    tl.to("#n18c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 58.63);
+    tl.fromTo("#n19c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 51.90);
+    tl.to("#n19c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 58.63);
+    tl.fromTo("#ch20c", {scale: 1.6, opacity: 0, filter: "blur(14px)"}, {scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out"}, 59.00);
+    tl.to("#ch20c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 60.93);
+    tl.fromTo("#n21c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 61.30);
+    tl.to("#n21c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 64.73);
+    tl.fromTo("#rd22", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 65.00);
+    tl.to("#rd22", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 68.05);
+    tl.fromTo("#st23c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 66.00);
+    tl.to("#st23c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 68.03);
+    tl.fromTo("#p24c", {y: -420, opacity: 0, rotation: -17}, {y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.4)"}, 68.50);
+    tl.to("#p24c", {y: "+=-16", rotation: "+=1.2", duration: 9.10, ease: "sine.inOut"}, 69.10);
+    tl.to("#p24c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 78.23);
+    tl.fromTo("#p25c", {y: -420, opacity: 0, rotation: -11}, {y: 0, opacity: 1, rotation: 3, duration: 0.55, ease: "back.out(1.4)"}, 73.30);
+    tl.to("#p25c", {y: "+=-16", rotation: "+=1.2", duration: 4.30, ease: "sine.inOut"}, 73.90);
+    tl.to("#p25c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 78.23);
+    tl.fromTo("#p26c", {y: -420, opacity: 0, rotation: -16}, {y: 0, opacity: 1, rotation: -2, duration: 0.55, ease: "back.out(1.4)"}, 73.90);
+    tl.to("#p26c", {y: "+=-16", rotation: "+=1.2", duration: 3.70, ease: "sine.inOut"}, 74.50);
+    tl.to("#p26c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 78.23);
+    tl.fromTo("#p27c", {y: -420, opacity: 0, rotation: -10}, {y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.4)"}, 74.60);
+    tl.to("#p27c", {y: "+=-16", rotation: "+=1.2", duration: 3.00, ease: "sine.inOut"}, 75.20);
+    tl.to("#p27c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 78.23);
+    tl.fromTo("#p28c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 78.70);
+    tl.to("#p28c", {y: "+=-16", rotation: "+=1.2", duration: 7.50, ease: "sine.inOut"}, 79.30);
+    tl.to("#p28c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 86.83);
+    tl.fromTo("#n29c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 80.40);
+    tl.to("#n29c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 86.83);
+    tl.fromTo("#fx30c", {y: -40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "power2.out"}, 81.50);
+    tl.to("#fx30c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 86.83);
+    tl.fromTo("#p31c", {y: -420, opacity: 0, rotation: -17}, {y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.4)"}, 87.20);
+    tl.to("#p31c", {y: "+=-16", rotation: "+=1.2", duration: 13.50, ease: "sine.inOut"}, 87.80);
+    tl.to("#p31c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 101.33);
+    tl.fromTo("#p32c", {y: -420, opacity: 0, rotation: -11}, {y: 0, opacity: 1, rotation: 3, duration: 0.55, ease: "back.out(1.4)"}, 93.40);
+    tl.to("#p32c", {y: "+=-16", rotation: "+=1.2", duration: 7.30, ease: "sine.inOut"}, 94.00);
+    tl.to("#p32c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 101.33);
+    tl.fromTo("#p33c", {y: -420, opacity: 0, rotation: -16}, {y: 0, opacity: 1, rotation: -2, duration: 0.55, ease: "back.out(1.4)"}, 96.00);
+    tl.to("#p33c", {y: "+=-16", rotation: "+=1.2", duration: 4.70, ease: "sine.inOut"}, 96.60);
+    tl.to("#p33c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 101.33);
+    tl.fromTo("#p34c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 101.80);
+    tl.to("#p34c", {y: "+=-16", rotation: "+=1.2", duration: 14.90, ease: "sine.inOut"}, 102.40);
+    tl.to("#p34c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 117.33);
+    tl.fromTo("#n35c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 108.80);
+    tl.to("#n35c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 117.33);
+    tl.fromTo("#n36c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 112.80);
+    tl.to("#n36c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 117.33);
+    tl.fromTo("#n37c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 117.70);
+    tl.to("#n37c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 131.73);
+    tl.fromTo("#n38c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 119.60);
+    tl.to("#n38c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 131.73);
+    tl.fromTo("#n39c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 127.10);
+    tl.to("#n39c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 131.73);
+    tl.fromTo("#p40c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 132.10);
+    tl.to("#p40c", {y: "+=-16", rotation: "+=1.2", duration: 5.70, ease: "sine.inOut"}, 132.70);
+    tl.to("#p40c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 138.43);
+    tl.fromTo("#p41c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 134.60);
+    tl.to("#p41c", {y: "+=-16", rotation: "+=1.2", duration: 3.20, ease: "sine.inOut"}, 135.20);
+    tl.to("#p41c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 138.43);
+    tl.fromTo("#ch42c", {scale: 1.6, opacity: 0, filter: "blur(14px)"}, {scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out"}, 138.90);
+    tl.to("#ch42c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 143.23);
+    tl.fromTo("#p43c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 143.70);
+    tl.to("#p43c", {y: "+=-16", rotation: "+=1.2", duration: 6.50, ease: "sine.inOut"}, 144.30);
+    tl.to("#p43c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 150.83);
+    tl.fromTo("#b44c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 145.00);
+    tl.to("#b44c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 150.83);
+    tl.fromTo("#rd45", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 151.20);
+    tl.to("#rd45", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 153.45);
+    tl.fromTo("#st46c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 152.00);
+    tl.to("#st46c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 153.43);
+    tl.fromTo("#n47c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 158.60);
+    tl.to("#n47c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n48c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 159.00);
+    tl.to("#n48c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n49c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 159.40);
+    tl.to("#n49c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n50c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 159.80);
+    tl.to("#n50c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n51c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 160.60);
+    tl.to("#n51c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n52c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 161.60);
+    tl.to("#n52c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#n53c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 162.60);
+    tl.to("#n53c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 165.53);
+    tl.fromTo("#ck54c", {y: 420, opacity: 0, rotation: 10}, {y: 0, opacity: 1, rotation: 2, duration: 0.55, ease: "back.out(1.3)"}, 165.90);
+    tl.fromTo("#ck54r0", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 165.90);
+    tl.to("#ck54b0", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 165.90);
+    tl.to("#ck54b0", {scale: 1, duration: 0.15}, 166.10);
+    tl.set("#ck54b0", {textContent: "✓"}, 165.95);
+    tl.fromTo("#ck54r1", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 166.60);
+    tl.to("#ck54b1", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 166.60);
+    tl.to("#ck54b1", {scale: 1, duration: 0.15}, 166.80);
+    tl.set("#ck54b1", {textContent: "✓"}, 166.65);
+    tl.fromTo("#ck54r2", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 167.40);
+    tl.to("#ck54b2", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 167.40);
+    tl.to("#ck54b2", {scale: 1, duration: 0.15}, 167.60);
+    tl.set("#ck54b2", {textContent: "✓"}, 167.45);
+    tl.fromTo("#ck54r3", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 168.70);
+    tl.to("#ck54b3", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 168.70);
+    tl.to("#ck54b3", {scale: 1, duration: 0.15}, 168.90);
+    tl.set("#ck54b3", {textContent: "✓"}, 168.75);
+    tl.to("#ck54c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 169.93);
+    tl.fromTo("#p55c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 170.30);
+    tl.to("#p55c", {y: "+=-16", rotation: "+=1.2", duration: 10.80, ease: "sine.inOut"}, 170.90);
+    tl.to("#p55c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 181.73);
+    tl.fromTo("#n56c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 172.00);
+    tl.to("#n56c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 181.73);
+    tl.fromTo("#fx57c", {y: -40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "power2.out"}, 172.00);
+    tl.to("#fx57c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 181.73);
+    tl.fromTo("#rd58", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 182.00);
+    tl.to("#rd58", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 185.20);
+    tl.fromTo("#st59c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 183.00);
+    tl.to("#st59c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 185.18);
+    tl.fromTo("#p60c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 185.60);
+    tl.to("#p60c", {y: "+=-16", rotation: "+=1.2", duration: 11.70, ease: "sine.inOut"}, 186.20);
+    tl.to("#p60c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 197.93);
+    tl.fromTo("#n61c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 190.90);
+    tl.to("#n61c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 197.93);
+    tl.fromTo("#n62c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 192.50);
+    tl.to("#n62c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 197.93);
+    tl.fromTo("#n63c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 194.00);
+    tl.to("#n63c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 197.93);
+    tl.fromTo("#p64c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 198.40);
+    tl.to("#p64c", {y: "+=-16", rotation: "+=1.2", duration: 13.50, ease: "sine.inOut"}, 199.00);
+    tl.to("#p64c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 212.53);
+    tl.fromTo("#st65c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 202.00);
+    tl.to("#st65c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 212.53);
+    tl.fromTo("#n66c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 210.00);
+    tl.to("#n66c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 212.53);
+    tl.fromTo("#ch67c", {scale: 1.6, opacity: 0, filter: "blur(14px)"}, {scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out"}, 213.00);
+    tl.to("#ch67c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 220.23);
+    tl.fromTo("#p68c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 220.70);
+    tl.to("#p68c", {y: "+=-16", rotation: "+=1.2", duration: 9.40, ease: "sine.inOut"}, 221.30);
+    tl.to("#p68c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 230.73);
+    tl.fromTo("#n69c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 231.10);
+    tl.to("#n69c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 239.73);
+    tl.fromTo("#n70c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 234.50);
+    tl.to("#n70c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 239.73);
+    tl.fromTo("#n71c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 235.30);
+    tl.to("#n71c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 239.73);
+    tl.fromTo("#n72c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 236.30);
+    tl.to("#n72c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 239.73);
+    tl.fromTo("#n73c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 237.60);
+    tl.to("#n73c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 239.73);
+    tl.fromTo("#p74c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 240.10);
+    tl.to("#p74c", {y: "+=-16", rotation: "+=1.2", duration: 10.00, ease: "sine.inOut"}, 240.70);
+    tl.to("#p74c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 250.73);
+    tl.fromTo("#ct75c", {scale: 0.2, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.45, ease: "back.out(2)"}, 245.40);
+    (function(){ const o={v:0}; tl.to(o, {v: 1411, duration: 1.5, ease: "power2.out", onUpdate: () => { document.getElementById("ct75n").textContent = bn(Math.round(o.v)); } }, 245.60); })();
+    tl.to("#ct75c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 250.73);
+    tl.fromTo("#fx76c", {y: -40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "power2.out"}, 245.40);
+    tl.to("#fx76c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 250.73);
+    tl.fromTo("#p77c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 251.10);
+    tl.to("#p77c", {y: "+=-16", rotation: "+=1.2", duration: 8.30, ease: "sine.inOut"}, 251.70);
+    tl.to("#p77c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 260.03);
+    tl.fromTo("#st78c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 252.60);
+    tl.to("#st78c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 260.03);
+    tl.fromTo("#n79c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 255.80);
+    tl.to("#n79c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 260.03);
+    tl.fromTo("#p80c", {y: -420, opacity: 0, rotation: -17}, {y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.4)"}, 260.50);
+    tl.to("#p80c", {y: "+=-16", rotation: "+=1.2", duration: 15.20, ease: "sine.inOut"}, 261.10);
+    tl.to("#p80c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 276.33);
+    tl.fromTo("#p81c", {y: -420, opacity: 0, rotation: -11}, {y: 0, opacity: 1, rotation: 3, duration: 0.55, ease: "back.out(1.4)"}, 262.40);
+    tl.to("#p81c", {y: "+=-16", rotation: "+=1.2", duration: 13.30, ease: "sine.inOut"}, 263.00);
+    tl.to("#p81c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 276.33);
+    tl.fromTo("#p82c", {y: -420, opacity: 0, rotation: -16}, {y: 0, opacity: 1, rotation: -2, duration: 0.55, ease: "back.out(1.4)"}, 264.00);
+    tl.to("#p82c", {y: "+=-16", rotation: "+=1.2", duration: 11.70, ease: "sine.inOut"}, 264.60);
+    tl.to("#p82c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 276.33);
+    tl.fromTo("#p83c", {y: -420, opacity: 0, rotation: -10}, {y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.4)"}, 265.40);
+    tl.to("#p83c", {y: "+=-16", rotation: "+=1.2", duration: 10.30, ease: "sine.inOut"}, 266.00);
+    tl.to("#p83c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 276.33);
+    tl.fromTo("#n84c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 267.70);
+    tl.to("#n84c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 276.33);
+    tl.fromTo("#p85c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 276.80);
+    tl.to("#p85c", {y: "+=-16", rotation: "+=1.2", duration: 14.60, ease: "sine.inOut"}, 277.40);
+    tl.to("#p85c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#n86c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 281.60);
+    tl.to("#n86c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#n87c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 282.60);
+    tl.to("#n87c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#n88c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 283.60);
+    tl.to("#n88c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#n89c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 284.80);
+    tl.to("#n89c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#n90c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 288.00);
+    tl.to("#n90c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 292.03);
+    tl.fromTo("#ch91c", {scale: 1.6, opacity: 0, filter: "blur(14px)"}, {scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out"}, 292.50);
+    tl.to("#ch91c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 298.03);
+    tl.fromTo("#p92c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 298.50);
+    tl.to("#p92c", {y: "+=-16", rotation: "+=1.2", duration: 8.80, ease: "sine.inOut"}, 299.10);
+    tl.to("#p92c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 307.93);
+    tl.fromTo("#st93c", {scale: 3, opacity: 0, rotation: -24}, {scale: 1, opacity: 1, rotation: -10, duration: 0.22, ease: "power4.out"}, 302.00);
+    tl.to("#st93c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 307.93);
+    tl.fromTo("#n94c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 304.00);
+    tl.to("#n94c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 307.93);
+    tl.fromTo("#b95c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 310.70);
+    tl.to("#b95c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 314.03);
+    tl.fromTo("#rd96", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 314.40);
+    tl.to("#rd96", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 315.75);
+    tl.fromTo("#p97c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 316.20);
+    tl.to("#p97c", {y: "+=-16", rotation: "+=1.2", duration: 15.90, ease: "sine.inOut"}, 316.80);
+    tl.to("#p97c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 332.73);
+    tl.fromTo("#p98c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 318.60);
+    tl.to("#p98c", {y: "+=-16", rotation: "+=1.2", duration: 13.50, ease: "sine.inOut"}, 319.20);
+    tl.to("#p98c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 332.73);
+    tl.fromTo("#n99c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 321.20);
+    tl.to("#n99c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 332.73);
+    tl.fromTo("#fx100c", {y: -40, opacity: 0}, {y: 0, opacity: 1, duration: 0.35, ease: "power2.out"}, 316.60);
+    tl.to("#fx100c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 332.73);
+    tl.fromTo("#ch101c", {scale: 1.6, opacity: 0, filter: "blur(14px)"}, {scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out"}, 333.20);
+    tl.to("#ch101c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 337.93);
+    tl.fromTo("#p102c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 338.40);
+    tl.to("#p102c", {y: "+=-16", rotation: "+=1.2", duration: 4.70, ease: "sine.inOut"}, 339.00);
+    tl.to("#p102c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 343.73);
+    tl.fromTo("#p103c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 341.70);
+    tl.to("#p103c", {y: "+=-16", rotation: "+=1.2", duration: 1.40, ease: "sine.inOut"}, 342.30);
+    tl.to("#p103c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 343.73);
+    tl.fromTo("#n104c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 348.30);
+    tl.to("#n104c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 353.33);
+    tl.fromTo("#n105c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 349.80);
+    tl.to("#n105c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 353.33);
+    tl.fromTo("#n106c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 351.90);
+    tl.to("#n106c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 353.33);
+    tl.fromTo("#p107c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 353.80);
+    tl.to("#p107c", {y: "+=-16", rotation: "+=1.2", duration: 15.40, ease: "sine.inOut"}, 354.40);
+    tl.to("#p107c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 369.83);
+    tl.fromTo("#p108c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 359.90);
+    tl.to("#p108c", {y: "+=-16", rotation: "+=1.2", duration: 9.30, ease: "sine.inOut"}, 360.50);
+    tl.to("#p108c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 369.83);
+    tl.fromTo("#n109c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 364.00);
+    tl.to("#n109c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 369.83);
+    tl.fromTo("#p110c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 370.30);
+    tl.to("#p110c", {y: "+=-16", rotation: "+=1.2", duration: 9.80, ease: "sine.inOut"}, 370.90);
+    tl.to("#p110c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 380.73);
+    tl.fromTo("#p111c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 376.00);
+    tl.to("#p111c", {y: "+=-16", rotation: "+=1.2", duration: 4.10, ease: "sine.inOut"}, 376.60);
+    tl.to("#p111c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 380.73);
+    tl.fromTo("#n112c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 381.20);
+    tl.to("#n112c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 399.73);
+    tl.fromTo("#n113c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 386.00);
+    tl.to("#n113c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 399.73);
+    tl.fromTo("#n114c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 389.30);
+    tl.to("#n114c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 399.73);
+    tl.fromTo("#n115c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 393.00);
+    tl.to("#n115c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 399.73);
+    tl.fromTo("#n116c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 396.20);
+    tl.to("#n116c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 399.73);
+    tl.fromTo("#n117c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 400.20);
+    tl.to("#n117c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n118c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 402.40);
+    tl.to("#n118c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n119c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 404.70);
+    tl.to("#n119c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n120c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 406.60);
+    tl.to("#n120c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n121c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 410.30);
+    tl.to("#n121c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n122c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 413.40);
+    tl.to("#n122c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#p123c", {x: 380, y: 40, opacity: 0, rotation: 14}, {x: 0, y: 0, opacity: 1, rotation: 4, duration: 0.55, ease: "back.out(1.3)"}, 406.80);
+    tl.to("#p123c", {y: "+=-16", rotation: "+=1.2", duration: 9.90, ease: "sine.inOut"}, 407.40);
+    tl.to("#p123c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 417.33);
+    tl.fromTo("#n124c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 420.20);
+    tl.to("#n124c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 423.73);
+    tl.fromTo("#rd125", {clipPath: "circle(0% at 50% 50%)"}, {clipPath: "circle(75% at 50% 50%)", duration: 0.35, ease: "power3.out"}, 424.00);
+    tl.to("#rd125", {clipPath: "circle(0% at 50% 50%)", duration: 0.25, ease: "power2.in"}, 425.25);
+    tl.fromTo("#ck126c", {y: 420, opacity: 0, rotation: 10}, {y: 0, opacity: 1, rotation: 2, duration: 0.55, ease: "back.out(1.3)"}, 426.00);
+    tl.fromTo("#ck126r0", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 426.00);
+    tl.to("#ck126b0", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 426.00);
+    tl.to("#ck126b0", {scale: 1, duration: 0.15}, 426.20);
+    tl.set("#ck126b0", {textContent: "✓"}, 426.05);
+    tl.fromTo("#ck126r1", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 428.40);
+    tl.to("#ck126b1", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 428.40);
+    tl.to("#ck126b1", {scale: 1, duration: 0.15}, 428.60);
+    tl.set("#ck126b1", {textContent: "✓"}, 428.45);
+    tl.fromTo("#ck126r2", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 430.00);
+    tl.to("#ck126b2", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 430.00);
+    tl.to("#ck126b2", {scale: 1, duration: 0.15}, 430.20);
+    tl.set("#ck126b2", {textContent: "✓"}, 430.05);
+    tl.fromTo("#ck126r3", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 432.60);
+    tl.to("#ck126b3", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 432.60);
+    tl.to("#ck126b3", {scale: 1, duration: 0.15}, 432.80);
+    tl.set("#ck126b3", {textContent: "✓"}, 432.65);
+    tl.to("#ck126c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 437.93);
+    tl.fromTo("#p127c", {x: 380, y: 40, opacity: 0, rotation: 7}, {x: 0, y: 0, opacity: 1, rotation: -3, duration: 0.55, ease: "back.out(1.3)"}, 438.40);
+    tl.to("#p127c", {y: "+=-16", rotation: "+=1.2", duration: 17.90, ease: "sine.inOut"}, 439.00);
+    tl.to("#p127c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 456.93);
+    tl.fromTo("#n128c", {scale: 0.2, opacity: 0, rotation: -6}, {scale: 1, opacity: 1, rotation: 2, duration: 0.45, ease: "back.out(2)"}, 446.30);
+    tl.to("#n128c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 456.93);
+    tl.fromTo("#n129c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 451.70);
+    tl.to("#n129c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 456.93);
+    tl.fromTo("#n130c", {scale: 0.2, opacity: 0, rotation: -11}, {scale: 1, opacity: 1, rotation: -3, duration: 0.45, ease: "back.out(2)"}, 458.00);
+    tl.to("#n130c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 464.53);
+    tl.fromTo("#n131c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 461.80);
+    tl.to("#n131c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 464.53);
+    tl.fromTo("#n132c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 463.00);
+    tl.to("#n132c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 464.53);
+    tl.fromTo("#ck133c", {y: 420, opacity: 0, rotation: 10}, {y: 0, opacity: 1, rotation: 2, duration: 0.55, ease: "back.out(1.3)"}, 465.00);
+    tl.fromTo("#ck133r0", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 465.00);
+    tl.to("#ck133b0", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 465.00);
+    tl.to("#ck133b0", {scale: 1, duration: 0.15}, 465.20);
+    tl.set("#ck133b0", {textContent: "✓"}, 465.05);
+    tl.fromTo("#ck133r1", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 467.90);
+    tl.to("#ck133b1", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 467.90);
+    tl.to("#ck133b1", {scale: 1, duration: 0.15}, 468.10);
+    tl.set("#ck133b1", {textContent: "✓"}, 467.95);
+    tl.fromTo("#ck133r2", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 469.20);
+    tl.to("#ck133b2", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 469.20);
+    tl.to("#ck133b2", {scale: 1, duration: 0.15}, 469.40);
+    tl.set("#ck133b2", {textContent: "✓"}, 469.25);
+    tl.fromTo("#ck133r3", {opacity: 0.25}, {opacity: 1, duration: 0.2}, 470.60);
+    tl.to("#ck133b3", {backgroundColor: "#22a35a", color: "#ffffff", scale: 1.25, duration: 0.18, ease: "back.out(3)"}, 470.60);
+    tl.to("#ck133b3", {scale: 1, duration: 0.15}, 470.80);
+    tl.set("#ck133b3", {textContent: "✓"}, 470.65);
+    tl.to("#ck133c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 473.93);
+    tl.fromTo("#b134c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 478.50);
+    tl.to("#b134c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 494.03);
+    tl.fromTo("#b135c", {scale: 0.6, opacity: 0, transformOrigin: "0% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 480.90);
+    tl.to("#b135c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 494.03);
+    tl.fromTo("#b136c", {scale: 0.6, opacity: 0, transformOrigin: "100% 100%"}, {scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)"}, 483.60);
+    tl.to("#b136c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 494.03);
+    tl.fromTo("#n137c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 488.90);
+    tl.to("#n137c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 494.03);
+    tl.fromTo("#f138c", {y: -420, opacity: 0, rotation: -18}, {y: 0, opacity: 1, rotation: -4, duration: 0.55, ease: "back.out(1.4)"}, 494.50);
+    tl.to("#f138c", {y: "+=-10", rotation: "+=-1", duration: 10.50, ease: "sine.inOut"}, 495.10);
+    tl.to("#f138c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 505.63);
+    tl.fromTo("#n139c", {scale: 0.2, opacity: 0, rotation: -5}, {scale: 1, opacity: 1, rotation: 3, duration: 0.45, ease: "back.out(2)"}, 496.00);
+    tl.to("#n139c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 505.63);
+    tl.fromTo("#n140c", {scale: 0.2, opacity: 0, rotation: -10}, {scale: 1, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(2)"}, 498.00);
+    tl.to("#n140c", {opacity: 0, scale: 0.92, duration: 0.25, ease: "power2.in"}, 505.63);
+    window.__timelines["scenes"] = tl;
+  </script>
+</template>

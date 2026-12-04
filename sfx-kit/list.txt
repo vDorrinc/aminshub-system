@@ -1,0 +1,17 @@
+1474 transition trans_windy_swoosh Transition windy swoosh
+166 transition trans_small_sweep Fast small sweep transition
+1489 transition trans_air_woosh Air woosh
+790 accent acc_riser_short Cinematic trailer riser
+786 accent acc_suspense_swell Cinematic suspense swell
+784 accent acc_reverse_impact Reverse cinematic impact trailer
+1143 accent acc_deep_impact Cinematic whoosh deep impact
+2299 accent acc_short_bass_hit Short bass hit
+498 accent acc_heartbeat_impact Deep heartbeat impact
+447 ambience amb_office Office ambience
+1573 ambience amb_airport_terminal Busy crowd at airport terminal
+369 ambience amb_city_light_traffic Urban city sounds and light car traffic
+1177 ambience amb_wind_hum Deep cinematic wind hum
+1104 foley foley_page_turn Page turn single
+2368 foley foley_signing_paper Signing on a paper
+2532 foley foley_slow_typing Slow typing on a keyboard
+1569 foley foley_airport_ding Airport announcement ding

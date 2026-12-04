@@ -1,0 +1,21 @@
+{
+ "duration_s": 268.329,
+ "voice_lufs": -21.1,
+ "music_vs_voice_while_speaking_db": -21.4,
+ "premaster": {
+  "I": -21.0,
+  "LRA": 2.7,
+  "TP": -3.9
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.6,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "sfx_events": 10,
+ "ambience_beds": 1,
+ "music_sections": 4,
+ "missing_assets": []
+}

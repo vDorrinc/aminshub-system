@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+import path from 'path'; import { fileURLToPath, pathToFileURL } from 'url';
+const dir = path.dirname(fileURLToPath(import.meta.url));
+const b = await chromium.launch({ channel: 'msedge', args: ['--allow-file-access-from-files'] });
+const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+p.on('console', m => console.log('console', m.text())); p.on('pageerror', e => console.log('ERR', e.message));
+await p.goto(pathToFileURL(path.join(dir, 'thumb.html')).href);
+await p.waitForFunction(() => window.ready, null, { timeout: 30000 });
+await p.waitForTimeout(500);
+await p.screenshot({ path: path.join(dir, 'full.png') });
+await b.close(); console.log('done');

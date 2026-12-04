@@ -1,0 +1,29 @@
+{
+ "duration_s": 274.364,
+ "voice_lufs": -20.7,
+ "music_vs_voice_while_speaking_db": -21.4,
+ "premaster": {
+  "I": -20.7,
+  "LRA": 2.6,
+  "TP": -2.1
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.6,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "longest_silence_s": 0.06,
+ "sfx_events": 11,
+ "ambience_beds": 3,
+ "music_sections": 5,
+ "missing_assets": [],
+ "loudness_by_section": {
+  "A hook + intro (tension, dark pad)": -14.0,
+  "B checklist 1-4 (informational pulse)": -14.2,
+  "C bank, ticket, stay (smooth ambient)": -14.3,
+  "D three mistakes (tension, dark pad)": -13.7,
+  "E outro (bright, warm)": -13.0
+ }
+}

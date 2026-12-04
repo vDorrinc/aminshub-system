@@ -1,0 +1,159 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {
+   "start": 216.6,
+   "end": 217.35,
+   "why": "silence before the '3 mistakes' reveal"
+  }
+ ],
+ "music": [
+  {
+   "label": "A hook + intro (tension, dark pad)",
+   "start": 0.0,
+   "end": 41.7,
+   "file": "nebula.mp3",
+   "src_in": 20.0,
+   "fade_in": 1.5,
+   "xfade": 2.0
+  },
+  {
+   "label": "B checklist 1-4 (informational pulse)",
+   "start": 41.7,
+   "end": 137.5,
+   "file": "level.mp3",
+   "src_in": 0.0,
+   "fade_in": 2.0,
+   "xfade": 2.0
+  },
+  {
+   "label": "C bank, ticket, stay (smooth ambient)",
+   "start": 137.5,
+   "end": 217.2,
+   "file": "event_horizon.mp3",
+   "src_in": 100.0,
+   "fade_in": 2.0,
+   "xfade": 1.5
+  },
+  {
+   "label": "D three mistakes (tension, dark pad)",
+   "start": 217.35,
+   "end": 249.5,
+   "file": "nebula.mp3",
+   "src_in": 60.0,
+   "fade_in": 0.4,
+   "xfade": 2.5
+  },
+  {
+   "label": "E outro (bright, warm)",
+   "start": 249.5,
+   "end": 274.364,
+   "file": "level.mp3",
+   "src_in": 120.0,
+   "fade_in": 2.5,
+   "xfade": 0.0
+  }
+ ],
+ "ambience": [
+  {
+   "name": "amb_airport_terminal",
+   "start": 0.0,
+   "end": 8.6,
+   "rel_lu": -27,
+   "fade": 1.0,
+   "why": "airport terminal + baggage claim B-roll"
+  },
+  {
+   "name": "amb_office",
+   "start": 97.9,
+   "end": 105.6,
+   "rel_lu": -27,
+   "fade": 0.8,
+   "why": "visa interview room"
+  },
+  {
+   "name": "amb_office",
+   "start": 142.0,
+   "end": 147.6,
+   "rel_lu": -28,
+   "fade": 0.6,
+   "why": "bank scene under the host"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "acc_short_bass_hit",
+   "at": 12.55,
+   "rel_lu": -12,
+   "why": "Frame Break: frame shatters into the checklist cover"
+  },
+  {
+   "name": "acc_suspense_swell",
+   "at": 21.2,
+   "rel_lu": -18,
+   "max_len": 6.0,
+   "fade_out": 1.2,
+   "why": "Dolly Zoom on '3 mistakes' tease"
+  },
+  {
+   "name": "trans_small_sweep",
+   "at": 63.35,
+   "rel_lu": -17,
+   "why": "Zoom Through Cut into section 2 (visa)"
+  },
+  {
+   "name": "trans_air_woosh",
+   "at": 92.0,
+   "rel_lu": -17,
+   "why": "Zoom Portal through the plane window"
+  },
+  {
+   "name": "acc_short_bass_hit",
+   "at": 101.95,
+   "rel_lu": -13,
+   "why": "'REJECT' stamp in the interview chat"
+  },
+  {
+   "name": "foley_page_turn",
+   "at": 108.9,
+   "rel_lu": -16,
+   "why": "first paper cut-out lands"
+  },
+  {
+   "name": "acc_deep_impact",
+   "at": 138.85,
+   "rel_lu": -12,
+   "why": "'most important' slam (bank statement)"
+  },
+  {
+   "name": "acc_heartbeat_impact",
+   "at": 163.2,
+   "rel_lu": -13,
+   "why": "suspicious deposit spike on the chart"
+  },
+  {
+   "name": "trans_small_sweep",
+   "at": 182.94,
+   "rel_lu": -18,
+   "why": "Zoom Through Cut into section 6"
+  },
+  {
+   "name": "acc_reverse_impact",
+   "at": 217.4,
+   "rel_lu": -12,
+   "max_len": 4.0,
+   "fade_out": 1.0,
+   "align": "hit",
+   "why": "main reveal: '3 big mistakes' (after the music dropout)"
+  },
+  {
+   "name": "acc_short_bass_hit",
+   "at": 226.85,
+   "rel_lu": -14,
+   "why": "'FRAUD' stamp on the broker chat"
+  }
+ ],
+ "music_eq": "highpass=f=90,equalizer=f=180:t=q:w=1:g=-3,equalizer=f=2800:t=q:w=1.2:g=-4"
+}

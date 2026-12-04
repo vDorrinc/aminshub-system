@@ -1,0 +1,21 @@
+---
+name: ask-editing-style-first
+description: "Before starting any video production, ask the user which editing style to use; start production only after they pick"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
+  modified: 2026-12-04T14:18:14.468Z
+---
+
+Before starting production on any video, ask the user which editing style it should use (AskUserQuestion with the named styles as options). Once they pick, start production in that style straight away, with no further confirmation.
+
+Options to offer (one line each):
+- [[cinematic-editorial-system]] (museum/gallery, archival)
+- [[story-film-style]] (period photos, speech bubbles)
+- [[paper-grid-style]] (grid paper, word-by-word text)
+- [[footage-explainer-style]] (Pexels B-roll, cartoon host)
+- [[bangla-cartoon-video-style]] (cartoon host, bright look)
+
+**Why:** user instruction on 4 Dec 2026: "ekhon theke tumi amake jiggesh korbe kon editing style e video hobe".
+**How to apply:** every new video, even when one style seems obvious from the topic. Put the recommended style first, marked (Recommended).

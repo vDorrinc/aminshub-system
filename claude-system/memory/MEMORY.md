@@ -1,0 +1,14 @@
+- [Bangla cartoon video style](bangla-cartoon-video-style.md) — host, bright look, Baloo Da 2 lower-third captions, big pop text, 2–3 min scripts
+- [Captioned-only output](captioned-only-output.md) — keep/send only captioned MP4; delete frames + uncaptioned copies after QA (disk nearly full)
+- [YouTube growth manager role](youtube-growth-manager-role.md) — @aminshub growth rules: manual cited research, no paid-tool reliance, full deliverables, approval before publishing
+- [Editing effects playbook](editing-effects-playbook.md) — use the 19 named effects in all upcoming videos; read youtube/editing-effects-playbook.md first
+- [Sound design standard](sound-design-standard.md) — audio follows 3 user skills (sound-engineer, audio-post-production, informational profile): ambient music 20–25 dB under voice, very few SFX, −14 LUFS
+- [Reference style guide](reference-style-guide.md) — 6 reference reels analysed: kinetic word-by-word text, cut-out props, colour blocks (visuals); sound overridden by the informational audio profile; read youtube/reference-style-guide.md
+- [SFX kit](sfx-kit.md) — 17 licensed Mixkit SFX at C:\Meftahul Amin\sfx-kit with loudness index + sfxkit.py helper; use for all SFX, never delete
+- [Amin's Hub master brief](aminshub-master-brief.md) — brief saved as skill aminshub-growth-manager; cadence = long-only 2/week (user choice 1 Dec)
+- [Paper Grid style](paper-grid-style.md) — user-named editing style (grid paper, word-by-word text, photo cards, red blocks); build files in shorts/ukkemon/work
+- [Footage Explainer style](footage-explainer-style.md) — user-named earlier style (Pexels video B-roll, cartoon host green screen, playbook effects, one-line captions); template shorts/bidesh/work/build.py
+- [Story Film style](story-film-style.md) — user-named storytelling style from Reference/story telling.mp4 (period photo scenes, grain, speech bubbles, newspaper props, small centred captions, talking-head CTA)
+- [Cinematic Editorial system](cinematic-editorial-system.md) — museum/gallery mixed-media engine in cine/cinekit + skill cinematic-editorial; template cine/projects/moslin-sample
+- [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (5 named styles); start production as soon as user picks
+- [Bangla headline font](bangla-headline-font.md) — Li Ador Noirrit Bold for all on-screen text + thumbnails; never redistribute files; cinekit font-load fix

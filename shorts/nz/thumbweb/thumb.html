@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(BalooDa2-wght.ttf);font-weight:400 800}
+@font-face{font-family:H;src:url(HindSiliguri-SemiBold.ttf);font-weight:600}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+#bg{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;filter:saturate(1.55) contrast(1.18) brightness(1.12);transform:scale(1.04);transform-origin:60% 30%}
+#tint{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,10,25,.80) 0%,rgba(0,10,25,.45) 38%,rgba(0,0,0,0) 54%),linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%)}
+#sky{position:absolute;inset:0;background:linear-gradient(180deg,#2f7fd6 0%,#7fb8ee 30%,rgba(0,0,0,0) 55%);mix-blend-mode:soft-light;opacity:.95}
+#sky2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,120,220,.42) 0%,rgba(90,160,235,.18) 35%,rgba(0,0,0,0) 50%)}
+#c{position:absolute;left:0;top:0}
+.t{position:absolute;left:70px;font-family:B;font-weight:800;line-height:1;paint-order:stroke fill;-webkit-text-stroke:18px #000;letter-spacing:-1px}
+#t1{top:130px;font-size:180px;color:#ffd400;text-shadow:0 12px 0 rgba(0,0,0,.45)}
+#t2{top:350px;font-size:170px;color:#fff;text-shadow:0 12px 0 rgba(0,0,0,.45)}
+#tag{position:absolute;left:78px;top:610px;background:#e8202a;color:#fff;font-family:B;font-weight:800;font-size:80px;line-height:1;padding:24px 36px 12px;border-radius:22px;transform:rotate(-3deg);box-shadow:0 10px 0 #7a0c10,0 18px 30px rgba(0,0,0,.4);border:6px solid #fff}
+#sub{position:absolute;left:84px;top:820px;font-family:H;font-size:62px;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+#flag{position:absolute;left:1830px}
+</style></head><body>
+<img id="bg" src="bg.jpg">
+<div id="sky"></div><div id="sky2"></div><div id="tint"></div>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div class="t" id="t1">নিউজিল্যান্ড</div>
+<div class="t" id="t2">দেশ কেমন?</div>
+<div id="tag">খরচ? বেতন? ভিসা?</div>
+<div id="sub">বাংলাদেশিদের জন্য A to Z</div>
+<script src="rig_classic.js"></script>
+<script>
+const g=document.getElementById('c').getContext('2d');
+drawPerson(g,CAST.host,{x:1690,y:470+740*1.08,s:1.08,shadow:false,tilt:-0.06,handL:[-270,40],handR:[150,330],face:{ex:'surprised',talk:0.9,blink:0,look:[-6,-2]}});
+document.fonts.ready.then(()=>{window.ready=true});
+</script></body></html>

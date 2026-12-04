@@ -1,0 +1,45 @@
+# Amin's Hub production system: what stays OUT of the private GitHub repo.
+# Rule: keep sources, scripts, docs, voices, music, SFX, images; drop anything that can be re-rendered.
+
+# --- rendered / intermediate video + audio (re-renderable, large)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.aac
+!Reference/*.mp4
+
+# --- build leftovers
+node_modules/
+__pycache__/
+*.pyc
+**/cache/
+**/_chunks/
+**/renders/
+**/frames/
+**/stills/
+**/.hyperframes/
+*.tmp
+
+# --- licence: Lipighor fonts must not be redistributed (setup.ps1 re-downloads them)
+fonts/LiAdorNoirrit/*.ttf
+cine/cinekit/LiAdorNoirrit-*.ttf
+
+# --- secrets, never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+settings.local.json
+
+# --- OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- leftover caption frames and render logs
+youtube/desh-deulia/captioned/
+*.log

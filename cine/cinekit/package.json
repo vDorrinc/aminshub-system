@@ -1,0 +1,9 @@
+{
+  "name": "cinekit",
+  "private": true,
+  "type": "module",
+  "description": "Cinematic Editorial engine typesetter (Edge via Playwright shapes Bangla text)",
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

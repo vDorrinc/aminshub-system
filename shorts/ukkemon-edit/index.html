@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #f3f3f1; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      #paper { position: absolute; inset: 0; background-color: #f4f4f2;
+        background-image: linear-gradient(rgba(0,0,0,.075) 2px, transparent 2px), linear-gradient(90deg, rgba(0,0,0,.075) 2px, transparent 2px);
+        background-size: 64px 64px; }
+      #vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(255,255,255,0) 55%, rgba(120,120,120,.28) 100%); }
+      #scenes { z-index: 3; } #captions { z-index: 6; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="505.966" data-width="1920" data-height="1080">
+      <div id="paper"></div><div id="vig"></div>
+      <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="505.966" data-track-index="3" data-volume="1"></audio>
+      <div id="scenes" data-composition-id="scenes" data-composition-src="compositions/scenes.html" data-start="0" data-duration="505.966" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="505.966" data-track-index="5" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+ "voice": "C:/Meftahul Amin/Audio/Moslin er itihash.mp3",
+ "voice_in": 0.0, "voice_out": 25.45, "tail": 0.6,
+ "out": "C:/Meftahul Amin/cine/projects/moslin-sample/work/audio",
+ "music_dir": "C:/Meftahul Amin/shorts/nz/music",
+ "music_under_voice_lu": 22, "music_gap_lift_db": 5, "music_end_fade": 1.2,
+ "music": [
+  {"label": "A hook + rumour + turn (dark curious pad)", "start": 0.0, "end": 12.45, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 0.8, "xfade": 1.2},
+  {"label": "B history: Mughal Dhaka, trade, luxury (warm ambient)", "start": 12.3, "end": 26.05, "file": "event_horizon.mp3", "src_in": 20.0, "fade_in": 1.6, "xfade": 0.0}
+ ],
+ "music_dropouts": [{"start": 9.05, "end": 9.6, "why": "half-second hush before the turn 'কিন্তু আসল গল্পটা আরও ভয়ংকর'"}],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_heartbeat_impact", "at": 11.6, "rel_lu": -14, "max_len": 2.2, "fade_out": 0.6, "why": "keyword 'ভয়ংকর' lands (the only accent in the sample)"},
+  {"name": "foley_page_turn", "at": 17.33, "rel_lu": -15, "why": "the chart slides over the gallery like a real sheet of paper"}
+ ]
+}

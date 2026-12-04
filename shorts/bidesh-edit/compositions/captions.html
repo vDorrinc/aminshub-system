@@ -1,0 +1,638 @@
+<template>
+  <style>
+    @font-face { font-family: "Baloo Da 2"; src: url("assets/fonts/BalooDa2-wght.ttf") format("truetype"); font-weight: 400 800; }
+    @font-face { font-family: "Hind Siliguri"; src: url("assets/fonts/HindSiliguri-SemiBold.ttf") format("truetype"); font-weight: 600; }
+    #root { position: absolute; inset: 0; }
+    .cap { position: absolute; left: 0; width: 100%; bottom: 92px; text-align: center; overflow: visible; }
+    .ci { display: inline-block; white-space: nowrap; font-family: "Baloo Da 2", sans-serif; font-weight: 800; line-height: 1.25; color: #ffffff; -webkit-text-stroke: 5px #000; paint-order: stroke fill; text-shadow: 0 4px 0 #000, 0 0 14px rgba(0,0,0,.8); }
+    .ci .num { color: #ffd24a; }
+    .l1 { font-family: "Hind Siliguri", sans-serif; font-weight: 600; font-size: 62px; line-height: 1.25; color: #ffffff; text-shadow: 0 3px 0 #000, 0 0 12px rgba(0,0,0,.85); -webkit-text-stroke: 3px #000; paint-order: stroke fill; }
+    .l2 { font-family: "Baloo Da 2", sans-serif; font-weight: 800; font-size: 68px; line-height: 1.2; color: #f3ea9a; margin-left: 160px; text-shadow: 0 4px 0 #000, 0 0 12px rgba(0,0,0,.85); -webkit-text-stroke: 4px #000; paint-order: stroke fill; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    <div id="k0" class="clip cap" data-start="0.300" data-duration="1.700"><div class="ci" id="k0i" style="font-size:66px"><span class="w">বিদেশ</span> <span class="w">যাওয়ার</span> <span class="w">স্বপ্ন</span> <span class="w">দেখছেন?</span></div></div>
+    <div id="k1" class="clip cap" data-start="2.160" data-duration="1.020"><div class="ci" id="k1i" style="font-size:66px"><span class="w">কিন্তু</span> <span class="w">জানেন</span> <span class="w">কি,</span></div></div>
+    <div id="k2" class="clip cap" data-start="3.440" data-duration="2.770"><div class="ci" id="k2i" style="font-size:66px"><span class="w">শুধু</span> <span class="w">একটা</span> <span class="w">কাগজপত্রের</span> <span class="w">ভুলের</span> <span class="w">কারণে</span> <span class="w">অনেক</span></div></div>
+    <div id="k3" class="clip cap" data-start="6.230" data-duration="2.320"><div class="ci" id="k3i" style="font-size:66px"><span class="w">মানুষ</span> <span class="w">এয়ারপোর্ট</span> <span class="w">থেকে</span> <span class="w">ফেরত</span> <span class="w">এসেছে,</span></div></div>
+    <div id="k4" class="clip cap" data-start="8.730" data-duration="1.320"><div class="ci" id="k4i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">রিজেক্ট</span> <span class="w">হয়েছে,</span></div></div>
+    <div id="k5" class="clip cap" data-start="10.240" data-duration="1.890"><div class="ci" id="k5i" style="font-size:66px"><span class="w">আর</span> <span class="w">লাখ</span> <span class="w">লাখ</span> <span class="w">টাকা</span> <span class="w">নষ্ট</span> <span class="w">হয়েছে।</span></div></div>
+    <div id="k6" class="clip cap" data-start="12.470" data-duration="2.580"><div class="ci" id="k6i" style="font-size:66px"><span class="w">আজকের</span> <span class="w">ভিডিওতে</span> <span class="w">আমি</span> <span class="w">আপনাকে</span> <span class="w">দেবো</span> <span class="w">বিদেশ</span></div></div>
+    <div id="k7" class="clip cap" data-start="15.070" data-duration="1.450"><div class="ci" id="k7i" style="font-size:66px"><span class="w">যাওয়ার</span> <span class="w">সম্পূর্ণ</span> <span class="w">চেকলিস্ট।</span></div></div>
+    <div id="k8" class="clip cap" data-start="16.690" data-duration="1.922"><div class="ci" id="k8i" style="font-size:66px"><span class="w">পাসপোর্ট</span> <span class="w">থেকে</span> <span class="w">শুরু</span> <span class="w">করে</span> <span class="w">ভিসা,</span></div></div>
+    <div id="k9" class="clip cap" data-start="18.632" data-duration="2.268"><div class="ci" id="k9i" style="font-size:66px"><span class="w">ব্যাংক</span> <span class="w">স্টেটমেন্ট,</span> <span class="w">মেডিকেল,</span> <span class="w">সবকিছু।</span></div></div>
+    <div id="k10" class="clip cap" data-start="21.180" data-duration="2.297"><div class="ci" id="k10i" style="font-size:66px"><span class="w">আর</span> <span class="w">শেষে</span> <span class="w">এমন</span> <span class="num">৩টা</span> <span class="w">ভুলের</span> <span class="w">কথা</span></div></div>
+    <div id="k11" class="clip cap" data-start="23.497" data-duration="2.273"><div class="ci" id="k11i" style="font-size:66px"><span class="w">বলবো,</span> <span class="w">যেগুলো</span> <span class="num">৯০%</span> <span class="w">মানুষ</span> <span class="w">করে।</span></div></div>
+    <div id="k12" class="clip cap" data-start="25.990" data-duration="1.340"><div class="ci" id="k12i" style="font-size:66px"><span class="w">তাই</span> <span class="w">শেষ</span> <span class="w">পর্যন্ত</span> <span class="w">থাকুন।</span></div></div>
+    <div id="k13" class="clip cap" data-start="27.700" data-duration="0.750"><div class="ci" id="k13i" style="font-size:66px"><span class="w">হ্যালো</span> <span class="w">বন্ধুরা,</span></div></div>
+    <div id="k14" class="clip cap" data-start="28.580" data-duration="0.951"><div class="ci" id="k14i" style="font-size:66px"><span class="w">স্বাগতম</span> <span class="w">@aminshub</span> <span class="w">চ্যানেলে।</span></div></div>
+    <div id="k15" class="clip cap" data-start="29.551" data-duration="0.689"><div class="ci" id="k15i" style="font-size:66px"><span class="w">আমি</span> <span class="w">আমিন।</span></div></div>
+    <div id="k16" class="clip cap" data-start="30.430" data-duration="2.131"><div class="ci" id="k16i" style="font-size:66px"><span class="w">আজ</span> <span class="w">আমরা</span> <span class="w">কথা</span> <span class="w">বলবো</span> <span class="w">বিদেশ</span> <span class="w">যেতে</span></div></div>
+    <div id="k17" class="clip cap" data-start="32.581" data-duration="1.056"><div class="ci" id="k17i" style="font-size:66px"><span class="w">আসলে</span> <span class="w">কি</span> <span class="w">কি</span> <span class="w">লাগে,</span></div></div>
+    <div id="k18" class="clip cap" data-start="33.657" data-duration="1.533"><div class="ci" id="k18i" style="font-size:66px"><span class="w">সেই</span> <span class="w">সম্পূর্ণ</span> <span class="w">চেকলিস্ট</span> <span class="w">নিয়ে।</span></div></div>
+    <div id="k19" class="clip cap" data-start="35.410" data-duration="1.487"><div class="ci" id="k19i" style="font-size:66px"><span class="w">আপনি</span> <span class="w">স্টুডেন্ট</span> <span class="w">ভিসায়</span> <span class="w">যান,</span></div></div>
+    <div id="k20" class="clip cap" data-start="36.917" data-duration="1.076"><div class="ci" id="k20i" style="font-size:66px"><span class="w">ওয়ার্ক</span> <span class="w">ভিসায়</span> <span class="w">যান,</span></div></div>
+    <div id="k21" class="clip cap" data-start="38.013" data-duration="1.350"><div class="ci" id="k21i" style="font-size:66px"><span class="w">নাকি</span> <span class="w">ভিজিট</span> <span class="w">ভিসায়</span> <span class="w">যান,</span></div></div>
+    <div id="k22" class="clip cap" data-start="39.382" data-duration="2.068"><div class="ci" id="k22i" style="font-size:66px"><span class="w">এই</span> <span class="w">চেকলিস্টটা</span> <span class="w">সবার</span> <span class="w">জন্য</span> <span class="w">কাজে</span> <span class="w">লাগবে।</span></div></div>
+    <div id="k23" class="clip cap" data-start="41.740" data-duration="0.860"><div class="ci" id="k23i" style="font-size:66px"><span class="w">প্রথম</span> <span class="w">জিনিস,</span></div></div>
+    <div id="k24" class="clip cap" data-start="42.770" data-duration="2.155"><div class="ci" id="k24i" style="font-size:66px"><span class="w">পাসপোর্ট।</span> <span class="w">এটা</span> <span class="w">ছাড়া</span> <span class="w">বিদেশ</span> <span class="w">যাওয়ার</span> <span class="w">কথা</span></div></div>
+    <div id="k25" class="clip cap" data-start="44.945" data-duration="0.965"><div class="ci" id="k25i" style="font-size:66px"><span class="w">ভাবাই</span> <span class="w">যায়</span> <span class="w">না।</span></div></div>
+    <div id="k26" class="clip cap" data-start="46.130" data-duration="2.190"><div class="ci" id="k26i" style="font-size:66px"><span class="w">আপনার</span> <span class="w">পাসপোর্টের</span> <span class="w">মেয়াদ</span> <span class="w">কমপক্ষে</span> <span class="num">৬</span> <span class="w">মাস</span></div></div>
+    <div id="k27" class="clip cap" data-start="48.340" data-duration="0.840"><div class="ci" id="k27i" style="font-size:66px"><span class="w">থাকতে</span> <span class="w">হবে।</span></div></div>
+    <div id="k28" class="clip cap" data-start="49.360" data-duration="1.300"><div class="ci" id="k28i" style="font-size:66px"><span class="w">অনেকেই</span> <span class="w">এই</span> <span class="w">ভুলটা</span> <span class="w">করে,</span></div></div>
+    <div id="k29" class="clip cap" data-start="50.800" data-duration="1.784"><div class="ci" id="k29i" style="font-size:66px"><span class="w">পাসপোর্টের</span> <span class="w">মেয়াদ</span> <span class="num">৩-৪</span> <span class="w">মাস</span> <span class="w">আছে,</span></div></div>
+    <div id="k30" class="clip cap" data-start="52.604" data-duration="1.634"><div class="ci" id="k30i" style="font-size:66px"><span class="w">ভিসার</span> <span class="w">জন্য</span> <span class="w">আবেদন</span> <span class="w">করে</span> <span class="w">ফেলে,</span></div></div>
+    <div id="k31" class="clip cap" data-start="54.258" data-duration="1.202"><div class="ci" id="k31i" style="font-size:66px"><span class="w">তারপর</span> <span class="w">রিজেক্ট</span> <span class="w">হয়।</span></div></div>
+    <div id="k32" class="clip cap" data-start="55.680" data-duration="1.710"><div class="ci" id="k32i" style="font-size:66px"><span class="w">তাই</span> <span class="w">প্রথমে</span> <span class="w">পাসপোর্ট</span> <span class="w">চেক</span> <span class="w">করুন,</span></div></div>
+    <div id="k33" class="clip cap" data-start="57.550" data-duration="1.762"><div class="ci" id="k33i" style="font-size:66px"><span class="w">মেয়াদ</span> <span class="w">কম</span> <span class="w">থাকলে</span> <span class="w">আগেই</span> <span class="w">রিনিউ</span> <span class="w">করে</span></div></div>
+    <div id="k34" class="clip cap" data-start="59.332" data-duration="0.388"><div class="ci" id="k34i" style="font-size:66px"><span class="w">নিন।</span></div></div>
+    <div id="k35" class="clip cap" data-start="59.900" data-duration="2.050"><div class="ci" id="k35i" style="font-size:66px"><span class="w">এখন</span> <span class="w">বাংলাদেশে</span> <span class="w">ই-পাসপোর্ট</span> <span class="w">করা</span> <span class="w">যায়,</span></div></div>
+    <div id="k36" class="clip cap" data-start="62.080" data-duration="1.030"><div class="ci" id="k36i" style="font-size:66px"><span class="w">সেটাই</span> <span class="w">সবচেয়ে</span> <span class="w">ভালো।</span></div></div>
+    <div id="k37" class="clip cap" data-start="63.350" data-duration="1.630"><div class="ci" id="k37i" style="font-size:66px"><span class="w">দ্বিতীয়</span> <span class="w">জিনিস,</span> <span class="w">ভিসা।</span></div></div>
+    <div id="k38" class="clip cap" data-start="65.240" data-duration="1.785"><div class="ci" id="k38i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">হলো</span> <span class="w">সেই</span> <span class="w">দেশের</span> <span class="w">অনুমতি,</span></div></div>
+    <div id="k39" class="clip cap" data-start="67.045" data-duration="1.955"><div class="ci" id="k39i" style="font-size:66px"><span class="w">যে</span> <span class="w">আপনি</span> <span class="w">ওই</span> <span class="w">দেশে</span> <span class="w">যেতে</span> <span class="w">পারবেন।</span></div></div>
+    <div id="k40" class="clip cap" data-start="69.160" data-duration="1.710"><div class="ci" id="k40i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">মূলত</span> <span class="num">৩</span> <span class="w">ধরনের</span> <span class="w">হয়।</span></div></div>
+    <div id="k41" class="clip cap" data-start="71.050" data-duration="1.647"><div class="ci" id="k41i" style="font-size:66px"><span class="w">স্টুডেন্ট</span> <span class="w">ভিসা,</span> <span class="w">ওয়ার্ক</span> <span class="w">ভিসা,</span></div></div>
+    <div id="k42" class="clip cap" data-start="72.717" data-duration="1.983"><div class="ci" id="k42i" style="font-size:66px"><span class="w">আর</span> <span class="w">ভিজিট</span> <span class="w">বা</span> <span class="w">টুরিস্ট</span> <span class="w">ভিসা।</span></div></div>
+    <div id="k43" class="clip cap" data-start="74.910" data-duration="2.021"><div class="ci" id="k43i" style="font-size:66px"><span class="w">স্টুডেন্ট</span> <span class="w">ভিসার</span> <span class="w">জন্য</span> <span class="w">আপনার</span> <span class="w">দরকার</span> <span class="w">হবে</span></div></div>
+    <div id="k44" class="clip cap" data-start="76.951" data-duration="1.239"><div class="ci" id="k44i" style="font-size:66px"><span class="w">ভর্তির</span> <span class="w">অফার</span> <span class="w">লেটার,</span></div></div>
+    <div id="k45" class="clip cap" data-start="78.300" data-duration="1.977"><div class="ci" id="k45i" style="font-size:66px"><span class="w">মানে</span> <span class="w">যে</span> <span class="w">ইউনিভার্সিটিতে</span> <span class="w">ভর্তি</span> <span class="w">হয়েছেন,</span></div></div>
+    <div id="k46" class="clip cap" data-start="80.297" data-duration="0.683"><div class="ci" id="k46i" style="font-size:66px"><span class="w">তার</span> <span class="w">চিঠি।</span></div></div>
+    <div id="k47" class="clip cap" data-start="81.150" data-duration="1.766"><div class="ci" id="k47i" style="font-size:66px"><span class="w">ওয়ার্ক</span> <span class="w">ভিসার</span> <span class="w">জন্য</span> <span class="w">দরকার</span> <span class="w">হবে</span> <span class="w">চাকরির</span></div></div>
+    <div id="k48" class="clip cap" data-start="82.936" data-duration="0.864"><div class="ci" id="k48i" style="font-size:66px"><span class="w">অফার</span> <span class="w">লেটার,</span></div></div>
+    <div id="k49" class="clip cap" data-start="83.930" data-duration="2.760"><div class="ci" id="k49i" style="font-size:66px"><span class="w">আর</span> <span class="w">অনেক</span> <span class="w">দেশে</span> <span class="w">BMET</span> <span class="w">ক্লিয়ারেন্স</span> <span class="w">লাগে।</span></div></div>
+    <div id="k50" class="clip cap" data-start="86.850" data-duration="1.718"><div class="ci" id="k50i" style="font-size:66px"><span class="w">আর</span> <span class="w">ভিজিট</span> <span class="w">ভিসার</span> <span class="w">জন্য</span> <span class="w">দরকার</span> <span class="w">হবে</span></div></div>
+    <div id="k51" class="clip cap" data-start="88.588" data-duration="2.012"><div class="ci" id="k51i" style="font-size:66px"><span class="w">ইনভাইটেশন</span> <span class="w">লেটার</span> <span class="w">বা</span> <span class="w">হোটেল</span> <span class="w">বুকিং।</span></div></div>
+    <div id="k52" class="clip cap" data-start="90.780" data-duration="1.150"><div class="ci" id="k52i" style="font-size:66px"><span class="w">একটা</span> <span class="w">কথা</span> <span class="w">মনে</span> <span class="w">রাখবেন,</span></div></div>
+    <div id="k53" class="clip cap" data-start="92.030" data-duration="2.229"><div class="ci" id="k53i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">ছাড়া</span> <span class="w">আপনি</span> <span class="w">প্লেনে</span> <span class="w">উঠতেই</span> <span class="w">পারবেন</span></div></div>
+    <div id="k54" class="clip cap" data-start="94.279" data-duration="0.291"><div class="ci" id="k54i" style="font-size:66px"><span class="w">না।</span></div></div>
+    <div id="k55" class="clip cap" data-start="94.710" data-duration="2.521"><div class="ci" id="k55i" style="font-size:66px"><span class="w">তাই</span> <span class="w">টিকিট</span> <span class="w">কাটার</span> <span class="w">আগে</span> <span class="w">ভিসা</span> <span class="w">কনফার্ম</span></div></div>
+    <div id="k56" class="clip cap" data-start="97.251" data-duration="0.489"><div class="ci" id="k56i" style="font-size:66px"><span class="w">করুন।</span></div></div>
+    <div id="k57" class="clip cap" data-start="97.850" data-duration="0.840"><div class="ci" id="k57i" style="font-size:66px"><span class="w">আর</span> <span class="w">জানেন</span> <span class="w">কি,</span></div></div>
+    <div id="k58" class="clip cap" data-start="98.820" data-duration="2.628"><div class="ci" id="k58i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">ইন্টারভিউতে</span> <span class="w">একটা</span> <span class="w">ভুল</span> <span class="w">উত্তরের</span> <span class="w">কারণেও</span></div></div>
+    <div id="k59" class="clip cap" data-start="101.468" data-duration="1.342"><div class="ci" id="k59i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">রিজেক্ট</span> <span class="w">হতে</span> <span class="w">পারে।</span></div></div>
+    <div id="k60" class="clip cap" data-start="103.000" data-duration="2.500"><div class="ci" id="k60i" style="font-size:66px"><span class="w">তাই</span> <span class="w">ইন্টারভিউয়ের</span> <span class="w">আগে</span> <span class="w">ভালোভাবে</span> <span class="w">প্রস্তুতি</span> <span class="w">নিন।</span></div></div>
+    <div id="k61" class="clip cap" data-start="105.760" data-duration="0.890"><div class="ci" id="k61i" style="font-size:66px"><span class="w">তৃতীয়</span> <span class="w">জিনিস,</span></div></div>
+    <div id="k62" class="clip cap" data-start="106.790" data-duration="1.830"><div class="ci" id="k62i" style="font-size:66px"><span class="w">সব</span> <span class="w">ডকুমেন্ট</span> <span class="w">ঠিকঠাক</span> <span class="w">রাখা।</span></div></div>
+    <div id="k63" class="clip cap" data-start="108.850" data-duration="1.156"><div class="ci" id="k63i" style="font-size:66px"><span class="w">আপনার</span> <span class="w">জন্ম</span> <span class="w">নিবন্ধন,</span></div></div>
+    <div id="k64" class="clip cap" data-start="110.026" data-duration="2.164"><div class="ci" id="k64i" style="font-size:66px"><span class="w">এনআইডি,</span> <span class="w">শিক্ষাগত</span> <span class="w">সার্টিফিকেট,</span></div></div>
+    <div id="k65" class="clip cap" data-start="112.210" data-duration="3.510"><div class="ci" id="k65i" style="font-size:66px"><span class="w">মার্কশিট,</span> <span class="w">সবকিছুর</span> <span class="w">অরিজিনাল</span> <span class="w">আর</span> <span class="w">ফটোকপি</span> <span class="w">রাখবেন।</span></div></div>
+    <div id="k66" class="clip cap" data-start="115.830" data-duration="2.151"><div class="ci" id="k66i" style="font-size:66px"><span class="w">আর</span> <span class="w">সব</span> <span class="w">ডকুমেন্টের</span> <span class="w">স্ক্যান</span> <span class="w">কপি</span> <span class="w">মোবাইলে</span></div></div>
+    <div id="k67" class="clip cap" data-start="118.001" data-duration="1.862"><div class="ci" id="k67i" style="font-size:66px"><span class="w">আর</span> <span class="w">ইমেইলে</span> <span class="w">সেভ</span> <span class="w">করে</span> <span class="w">রাখবেন,</span></div></div>
+    <div id="k68" class="clip cap" data-start="119.883" data-duration="1.887"><div class="ci" id="k68i" style="font-size:66px"><span class="w">যাতে</span> <span class="w">হারিয়ে</span> <span class="w">গেলেও</span> <span class="w">সমস্যা</span> <span class="w">না</span> <span class="w">হয়।</span></div></div>
+    <div id="k69" class="clip cap" data-start="122.010" data-duration="2.587"><div class="ci" id="k69i" style="font-size:66px"><span class="w">চতুর্থ</span> <span class="w">জিনিস,</span> <span class="w">মেডিকেল</span> <span class="w">রিপোর্ট</span> <span class="w">আর</span> <span class="w">পুলিশ</span></div></div>
+    <div id="k70" class="clip cap" data-start="124.617" data-duration="0.763"><div class="ci" id="k70i" style="font-size:66px"><span class="w">ক্লিয়ারেন্স।</span></div></div>
+    <div id="k71" class="clip cap" data-start="125.520" data-duration="2.335"><div class="ci" id="k71i" style="font-size:66px"><span class="w">বিশেষ</span> <span class="w">করে</span> <span class="w">মধ্যপ্রাচ্য</span> <span class="w">বা</span> <span class="w">ইউরোপে</span> <span class="w">ওয়ার্ক</span></div></div>
+    <div id="k72" class="clip cap" data-start="127.875" data-duration="2.505"><div class="ci" id="k72i" style="font-size:66px"><span class="w">ভিসায়</span> <span class="w">গেলে</span> <span class="w">মেডিকেল</span> <span class="w">টেস্ট</span> <span class="w">বাধ্যতামূলক।</span></div></div>
+    <div id="k73" class="clip cap" data-start="130.500" data-duration="1.614"><div class="ci" id="k73i" style="font-size:66px"><span class="w">আর</span> <span class="w">পুলিশ</span> <span class="w">ক্লিয়ারেন্স</span> <span class="w">প্রমাণ</span> <span class="w">করে,</span></div></div>
+    <div id="k74" class="clip cap" data-start="132.134" data-duration="2.036"><div class="ci" id="k74i" style="font-size:66px"><span class="w">আপনার</span> <span class="w">নামে</span> <span class="w">কোনো</span> <span class="w">ক্রিমিনাল</span> <span class="w">রেকর্ড</span> <span class="w">নেই।</span></div></div>
+    <div id="k75" class="clip cap" data-start="134.300" data-duration="1.240"><div class="ci" id="k75i" style="font-size:66px"><span class="w">এটা</span> <span class="w">পেতে</span> <span class="w">সময়</span> <span class="w">লাগে,</span></div></div>
+    <div id="k76" class="clip cap" data-start="135.650" data-duration="1.916"><div class="ci" id="k76i" style="font-size:66px"><span class="w">তাই</span> <span class="w">আগেই</span> <span class="w">আবেদন</span> <span class="w">করে</span> <span class="w">রাখবেন।</span></div></div>
+    <div id="k77" class="clip cap" data-start="137.586" data-duration="0.894"><div class="ci" id="k77i" style="font-size:66px"><span class="w">পঞ্চম</span> <span class="w">জিনিস,</span></div></div>
+    <div id="k78" class="clip cap" data-start="138.710" data-duration="2.070"><div class="ci" id="k78i" style="font-size:66px"><span class="w">আর</span> <span class="w">এটাই</span> <span class="w">সবচেয়ে</span> <span class="w">গুরুত্বপূর্ণ,</span></div></div>
+    <div id="k79" class="clip cap" data-start="141.010" data-duration="1.230"><div class="ci" id="k79i" style="font-size:66px"><span class="w">ব্যাংক</span> <span class="w">স্টেটমেন্ট।</span></div></div>
+    <div id="k80" class="clip cap" data-start="142.540" data-duration="1.890"><div class="ci" id="k80i" style="font-size:66px"><span class="w">ব্যাংক</span> <span class="w">স্টেটমেন্ট</span> <span class="w">হলো</span> <span class="w">প্রমাণ,</span></div></div>
+    <div id="k81" class="clip cap" data-start="144.610" data-duration="2.180"><div class="ci" id="k81i" style="font-size:66px"><span class="w">যে</span> <span class="w">আপনি</span> <span class="w">বিদেশে</span> <span class="w">থাকার</span> <span class="w">খরচ</span> <span class="w">চালাতে</span></div></div>
+    <div id="k82" class="clip cap" data-start="146.810" data-duration="0.590"><div class="ci" id="k82i" style="font-size:66px"><span class="w">পারবেন।</span></div></div>
+    <div id="k83" class="clip cap" data-start="147.840" data-duration="1.230"><div class="ci" id="k83i" style="font-size:66px"><span class="w">স্টুডেন্ট</span> <span class="w">ভিসায়</span> <span class="w">গেলে,</span></div></div>
+    <div id="k84" class="clip cap" data-start="149.290" data-duration="2.094"><div class="ci" id="k84i" style="font-size:66px"><span class="w">টিউশন</span> <span class="w">ফি</span> <span class="w">আর</span> <span class="w">থাকার</span> <span class="w">খরচের</span> <span class="w">টাকা</span></div></div>
+    <div id="k85" class="clip cap" data-start="151.404" data-duration="1.056"><div class="ci" id="k85i" style="font-size:66px"><span class="w">ব্যাংকে</span> <span class="w">দেখাতে</span> <span class="w">হয়।</span></div></div>
+    <div id="k86" class="clip cap" data-start="152.770" data-duration="1.290"><div class="ci" id="k86i" style="font-size:66px"><span class="w">ভিজিট</span> <span class="w">ভিসায়</span> <span class="w">গেলেও,</span></div></div>
+    <div id="k87" class="clip cap" data-start="154.220" data-duration="2.220"><div class="ci" id="k87i" style="font-size:66px"><span class="w">আপনার</span> <span class="w">কাছে</span> <span class="w">যথেষ্ট</span> <span class="w">টাকা</span> <span class="w">আছে</span> <span class="w">কিনা,</span></div></div>
+    <div id="k88" class="clip cap" data-start="156.560" data-duration="1.350"><div class="ci" id="k88i" style="font-size:66px"><span class="w">এম্বাসি</span> <span class="w">সেটা</span> <span class="w">দেখতে</span> <span class="w">চায়।</span></div></div>
+    <div id="k89" class="clip cap" data-start="158.230" data-duration="2.201"><div class="ci" id="k89i" style="font-size:66px"><span class="w">অনেকের</span> <span class="w">ভিসা</span> <span class="w">শুধু</span> <span class="w">এই</span> <span class="w">কারণে</span> <span class="w">রিজেক্ট</span></div></div>
+    <div id="k90" class="clip cap" data-start="160.451" data-duration="0.289"><div class="ci" id="k90i" style="font-size:66px"><span class="w">হয়,</span></div></div>
+    <div id="k91" class="clip cap" data-start="160.920" data-duration="1.840"><div class="ci" id="k91i" style="font-size:66px"><span class="w">যে</span> <span class="w">ব্যাংক</span> <span class="w">স্টেটমেন্ট</span> <span class="w">ঠিক</span> <span class="w">ছিল</span> <span class="w">না।</span></div></div>
+    <div id="k92" class="clip cap" data-start="163.080" data-duration="2.259"><div class="ci" id="k92i" style="font-size:66px"><span class="w">হঠাৎ</span> <span class="w">করে</span> <span class="w">একদিনে</span> <span class="w">অনেক</span> <span class="w">টাকা</span> <span class="w">জমা</span></div></div>
+    <div id="k93" class="clip cap" data-start="165.359" data-duration="1.821"><div class="ci" id="k93i" style="font-size:66px"><span class="w">দিলে</span> <span class="w">সেটা</span> <span class="w">সন্দেহজনক</span> <span class="w">মনে</span> <span class="w">হয়।</span></div></div>
+    <div id="k94" class="clip cap" data-start="167.460" data-duration="2.120"><div class="ci" id="k94i" style="font-size:66px"><span class="w">তাই</span> <span class="w">ব্যাংকে</span> <span class="w">নিয়মিত</span> <span class="w">লেনদেন</span> <span class="w">রাখুন,</span></div></div>
+    <div id="k95" class="clip cap" data-start="169.840" data-duration="2.438"><div class="ci" id="k95i" style="font-size:66px"><span class="w">আর</span> <span class="w">স্পন্সর</span> <span class="w">থাকলে</span> <span class="w">তার</span> <span class="w">কাগজপত্রও</span> <span class="w">ঠিক</span></div></div>
+    <div id="k96" class="clip cap" data-start="172.298" data-duration="0.642"><div class="ci" id="k96i" style="font-size:66px"><span class="w">রাখুন।</span></div></div>
+    <div id="k97" class="clip cap" data-start="173.170" data-duration="1.650"><div class="ci" id="k97i" style="font-size:66px"><span class="w">আর</span> <span class="w">একটা</span> <span class="w">কথা,</span></div></div>
+    <div id="k98" class="clip cap" data-start="175.070" data-duration="2.182"><div class="ci" id="k98i" style="font-size:66px"><span class="w">ব্যাংক</span> <span class="w">স্টেটমেন্টে</span> <span class="w">শুধু</span> <span class="w">টাকা</span> <span class="w">থাকলেই</span> <span class="w">হবে</span></div></div>
+    <div id="k99" class="clip cap" data-start="177.272" data-duration="0.288"><div class="ci" id="k99i" style="font-size:66px"><span class="w">না,</span></div></div>
+    <div id="k100" class="clip cap" data-start="177.850" data-duration="1.460"><div class="ci" id="k100i" style="font-size:66px"><span class="w">টাকার</span> <span class="w">উৎসও</span> <span class="w">দেখাতে</span> <span class="w">হয়।</span></div></div>
+    <div id="k101" class="clip cap" data-start="179.610" data-duration="1.440"><div class="ci" id="k101i" style="font-size:66px"><span class="w">টাকাটা</span> <span class="w">কোথা</span> <span class="w">থেকে</span> <span class="w">এলো,</span></div></div>
+    <div id="k102" class="clip cap" data-start="181.190" data-duration="1.440"><div class="ci" id="k102i" style="font-size:66px"><span class="w">সেটা</span> <span class="w">পরিষ্কার</span> <span class="w">থাকতে</span> <span class="w">হবে।</span></div></div>
+    <div id="k103" class="clip cap" data-start="182.940" data-duration="0.580"><div class="ci" id="k103i" style="font-size:66px"><span class="w">ষষ্ঠ</span> <span class="w">জিনিস,</span></div></div>
+    <div id="k104" class="clip cap" data-start="183.730" data-duration="3.450"><div class="ci" id="k104i" style="font-size:66px"><span class="w">এয়ার</span> <span class="w">টিকিট</span> <span class="w">আর</span> <span class="w">ট্রাভেল</span> <span class="w">ইন্স্যুরেন্স।</span></div></div>
+    <div id="k105" class="clip cap" data-start="187.450" data-duration="2.370"><div class="ci" id="k105i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">কনফার্ম</span> <span class="w">হওয়ার</span> <span class="w">পরেই</span> <span class="w">টিকিট</span> <span class="w">কাটবেন।</span></div></div>
+    <div id="k106" class="clip cap" data-start="190.130" data-duration="1.960"><div class="ci" id="k106i" style="font-size:66px"><span class="w">আগে</span> <span class="w">টিকিট</span> <span class="w">কেটে</span> <span class="w">ভিসা</span> <span class="w">না</span> <span class="w">পেলে</span></div></div>
+    <div id="k107" class="clip cap" data-start="192.110" data-duration="1.140"><div class="ci" id="k107i" style="font-size:66px"><span class="w">টাকাটা</span> <span class="w">নষ্ট</span> <span class="w">হবে।</span></div></div>
+    <div id="k108" class="clip cap" data-start="193.500" data-duration="2.131"><div class="ci" id="k108i" style="font-size:66px"><span class="w">আর</span> <span class="w">ট্রাভেল</span> <span class="w">ইন্স্যুরেন্স</span> <span class="w">অনেকেই</span> <span class="w">গুরুত্ব</span> <span class="w">দেয়</span></div></div>
+    <div id="k109" class="clip cap" data-start="195.651" data-duration="0.269"><div class="ci" id="k109i" style="font-size:66px"><span class="w">না,</span></div></div>
+    <div id="k110" class="clip cap" data-start="196.180" data-duration="2.661"><div class="ci" id="k110i" style="font-size:66px"><span class="w">কিন্তু</span> <span class="w">বিদেশে</span> <span class="w">একবার</span> <span class="w">অসুস্থ</span> <span class="w">হলে</span> <span class="w">হাসপাতালের</span></div></div>
+    <div id="k111" class="clip cap" data-start="198.861" data-duration="1.789"><div class="ci" id="k111i" style="font-size:66px"><span class="w">বিল</span> <span class="w">লাখ</span> <span class="w">টাকা</span> <span class="w">ছাড়িয়ে</span> <span class="w">যায়।</span></div></div>
+    <div id="k112" class="clip cap" data-start="200.950" data-duration="2.110"><div class="ci" id="k112i" style="font-size:66px"><span class="w">ইন্স্যুরেন্স</span> <span class="w">থাকলে</span> <span class="w">সেই</span> <span class="w">চিন্তা</span> <span class="w">থাকে</span> <span class="w">না।</span></div></div>
+    <div id="k113" class="clip cap" data-start="203.560" data-duration="1.020"><div class="ci" id="k113i" style="font-size:66px"><span class="w">সপ্তম</span> <span class="w">জিনিস,</span></div></div>
+    <div id="k114" class="clip cap" data-start="204.850" data-duration="0.950"><div class="ci" id="k114i" style="font-size:66px"><span class="w">থাকার</span> <span class="w">ঠিকানা।</span></div></div>
+    <div id="k115" class="clip cap" data-start="206.130" data-duration="1.280"><div class="ci" id="k115i" style="font-size:66px"><span class="w">আপনি</span> <span class="w">কোথায়</span> <span class="w">থাকবেন,</span></div></div>
+    <div id="k116" class="clip cap" data-start="207.620" data-duration="1.380"><div class="ci" id="k116i" style="font-size:66px"><span class="w">হোটেল,</span> <span class="w">হোস্টেল,</span></div></div>
+    <div id="k117" class="clip cap" data-start="209.120" data-duration="1.200"><div class="ci" id="k117i" style="font-size:66px"><span class="w">নাকি</span> <span class="w">আত্মীয়ের</span> <span class="w">বাসা,</span></div></div>
+    <div id="k118" class="clip cap" data-start="210.490" data-duration="1.080"><div class="ci" id="k118i" style="font-size:66px"><span class="w">তার</span> <span class="w">প্রমাণ</span> <span class="w">রাখবেন।</span></div></div>
+    <div id="k119" class="clip cap" data-start="211.810" data-duration="1.670"><div class="ci" id="k119i" style="font-size:66px"><span class="w">আর</span> <span class="w">হাতে</span> <span class="w">কিছু</span> <span class="w">ডলার</span> <span class="w">রাখবেন,</span></div></div>
+    <div id="k120" class="clip cap" data-start="213.690" data-duration="3.410"><div class="ci" id="k120i" style="font-size:66px"><span class="w">প্রথম</span> <span class="w">কয়েকদিনের</span> <span class="w">খাবার</span> <span class="w">আর</span> <span class="w">যাতায়াতের</span> <span class="w">জন্য।</span></div></div>
+    <div id="k121" class="clip cap" data-start="217.310" data-duration="1.375"><div class="ci" id="k121i" style="font-size:66px"><span class="w">এবার</span> <span class="w">সেই</span> <span class="num">৩টা</span> <span class="w">ভুল,</span></div></div>
+    <div id="k122" class="clip cap" data-start="218.705" data-duration="1.545"><div class="ci" id="k122i" style="font-size:66px"><span class="w">যেগুলো</span> <span class="w">সবাই</span> <span class="w">করে।</span></div></div>
+    <div id="k123" class="clip cap" data-start="220.570" data-duration="0.740"><div class="ci" id="k123i" style="font-size:66px"><span class="w">প্রথম</span> <span class="w">ভুল,</span></div></div>
+    <div id="k124" class="clip cap" data-start="221.550" data-duration="2.080"><div class="ci" id="k124i" style="font-size:66px"><span class="w">দালালের</span> <span class="w">কথায়</span> <span class="w">অগ্রিম</span> <span class="w">টাকা</span> <span class="w">দেওয়া।</span></div></div>
+    <div id="k125" class="clip cap" data-start="223.920" data-duration="1.375"><div class="ci" id="k125i" style="font-size:66px"><span class="w">কোনো</span> <span class="w">দালাল</span> <span class="w">যদি</span> <span class="w">বলে,</span></div></div>
+    <div id="k126" class="clip cap" data-start="225.315" data-duration="1.235"><div class="ci" id="k126i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">গ্যারান্টি</span> <span class="w">দেবে,</span></div></div>
+    <div id="k127" class="clip cap" data-start="226.720" data-duration="1.680"><div class="ci" id="k127i" style="font-size:66px"><span class="w">তাহলে</span> <span class="w">বুঝবেন</span> <span class="w">সেটা</span> <span class="w">প্রতারণা।</span></div></div>
+    <div id="k128" class="clip cap" data-start="228.670" data-duration="1.640"><div class="ci" id="k128i" style="font-size:66px"><span class="w">ভিসা</span> <span class="w">দেয়</span> <span class="w">শুধু</span> <span class="w">এম্বাসি,</span></div></div>
+    <div id="k129" class="clip cap" data-start="230.470" data-duration="0.980"><div class="ci" id="k129i" style="font-size:66px"><span class="w">কোনো</span> <span class="w">দালাল</span> <span class="w">না।</span></div></div>
+    <div id="k130" class="clip cap" data-start="231.790" data-duration="0.850"><div class="ci" id="k130i" style="font-size:66px"><span class="w">দ্বিতীয়</span> <span class="w">ভুল,</span></div></div>
+    <div id="k131" class="clip cap" data-start="232.880" data-duration="1.410"><div class="ci" id="k131i" style="font-size:66px"><span class="w">ভুয়া</span> <span class="w">কাগজপত্র</span> <span class="w">দেওয়া।</span></div></div>
+    <div id="k132" class="clip cap" data-start="234.550" data-duration="2.469"><div class="ci" id="k132i" style="font-size:66px"><span class="w">একবার</span> <span class="w">ধরা</span> <span class="w">পড়লে</span> <span class="w">সারাজীবনের</span> <span class="w">জন্য</span> <span class="w">ভিসা</span></div></div>
+    <div id="k133" class="clip cap" data-start="237.039" data-duration="1.311"><div class="ci" id="k133i" style="font-size:66px"><span class="w">বন্ধ</span> <span class="w">হয়ে</span> <span class="w">যেতে</span> <span class="w">পারে।</span></div></div>
+    <div id="k134" class="clip cap" data-start="238.710" data-duration="0.780"><div class="ci" id="k134i" style="font-size:66px"><span class="w">তৃতীয়</span> <span class="w">ভুল,</span></div></div>
+    <div id="k135" class="clip cap" data-start="239.740" data-duration="1.740"><div class="ci" id="k135i" style="font-size:66px"><span class="w">সবকিছু</span> <span class="w">শেষ</span> <span class="w">মুহূর্তে</span> <span class="w">করা।</span></div></div>
+    <div id="k136" class="clip cap" data-start="241.780" data-duration="2.500"><div class="ci" id="k136i" style="font-size:66px"><span class="w">পাসপোর্ট,</span> <span class="w">মেডিকেল,</span> <span class="w">পুলিশ</span> <span class="w">ক্লিয়ারেন্স,</span></div></div>
+    <div id="k137" class="clip cap" data-start="244.430" data-duration="1.430"><div class="ci" id="k137i" style="font-size:66px"><span class="w">সবকিছুতেই</span> <span class="w">সময়</span> <span class="w">লাগে।</span></div></div>
+    <div id="k138" class="clip cap" data-start="246.090" data-duration="2.159"><div class="ci" id="k138i" style="font-size:66px"><span class="w">তাই</span> <span class="w">অন্তত</span> <span class="num">৩-৪</span> <span class="w">মাস</span> <span class="w">আগে</span> <span class="w">থেকে</span></div></div>
+    <div id="k139" class="clip cap" data-start="248.269" data-duration="1.141"><div class="ci" id="k139i" style="font-size:66px"><span class="w">প্রস্তুতি</span> <span class="w">নিন।</span></div></div>
+    <div id="k140" class="clip cap" data-start="249.740" data-duration="0.730"><div class="ci" id="k140i" style="font-size:66px"><span class="w">তো</span> <span class="w">বন্ধুরা,</span></div></div>
+    <div id="k141" class="clip cap" data-start="250.650" data-duration="2.580"><div class="ci" id="k141i" style="font-size:66px"><span class="w">এই</span> <span class="w">ছিল</span> <span class="w">বিদেশ</span> <span class="w">যাওয়ার</span> <span class="w">সম্পূর্ণ</span> <span class="w">চেকলিস্ট।</span></div></div>
+    <div id="k142" class="clip cap" data-start="253.490" data-duration="1.600"><div class="ci" id="k142i" style="font-size:66px"><span class="w">এই</span> <span class="w">ভিডিওটা</span> <span class="w">সেভ</span> <span class="w">করে</span> <span class="w">রাখুন,</span></div></div>
+    <div id="k143" class="clip cap" data-start="255.260" data-duration="2.002"><div class="ci" id="k143i" style="font-size:66px"><span class="w">আর</span> <span class="w">আপনার</span> <span class="w">কোনো</span> <span class="w">বন্ধু</span> <span class="w">বিদেশ</span> <span class="w">যাওয়ার</span></div></div>
+    <div id="k144" class="clip cap" data-start="257.282" data-duration="0.908"><div class="ci" id="k144i" style="font-size:66px"><span class="w">পরিকল্পনা</span> <span class="w">করলে,</span></div></div>
+    <div id="k145" class="clip cap" data-start="258.310" data-duration="0.956"><div class="ci" id="k145i" style="font-size:66px"><span class="w">তাকে</span> <span class="w">শেয়ার</span> <span class="w">করুন।</span></div></div>
+    <div id="k146" class="clip cap" data-start="259.286" data-duration="1.684"><div class="ci" id="k146i" style="font-size:66px"><span class="w">আপনি</span> <span class="w">কোন</span> <span class="w">দেশে</span> <span class="w">যেতে</span> <span class="w">চান?</span></div></div>
+    <div id="k147" class="clip cap" data-start="261.150" data-duration="0.840"><div class="ci" id="k147i" style="font-size:66px"><span class="w">কমেন্টে</span> <span class="w">জানান।</span></div></div>
+    <div id="k148" class="clip cap" data-start="262.210" data-duration="1.826"><div class="ci" id="k148i" style="font-size:66px"><span class="w">আর</span> <span class="w">কোন</span> <span class="w">দেশের</span> <span class="w">ভিসা</span> <span class="w">নিয়ে</span> <span class="w">বিস্তারিত</span></div></div>
+    <div id="k149" class="clip cap" data-start="264.056" data-duration="1.504"><div class="ci" id="k149i" style="font-size:66px"><span class="w">ভিডিও</span> <span class="w">চান,</span> <span class="w">সেটাও</span> <span class="w">লিখুন।</span></div></div>
+    <div id="k150" class="clip cap" data-start="265.820" data-duration="1.850"><div class="ci" id="k150i" style="font-size:66px"><span class="w">ভিডিওটা</span> <span class="w">ভালো</span> <span class="w">লাগলে</span> <span class="w">লাইক</span> <span class="w">করবেন,</span></div></div>
+    <div id="k151" class="clip cap" data-start="267.800" data-duration="2.351"><div class="ci" id="k151i" style="font-size:66px"><span class="w">আর</span> <span class="w">@aminshub</span> <span class="w">চ্যানেলটা</span> <span class="w">সাবস্ক্রাইব</span> <span class="w">করে</span> <span class="w">পাশে</span></div></div>
+    <div id="k152" class="clip cap" data-start="270.171" data-duration="0.568"><div class="ci" id="k152i" style="font-size:66px"><span class="w">থাকবেন।</span></div></div>
+    <div id="k153" class="clip cap" data-start="270.950" data-duration="1.604"><div class="ci" id="k153i" style="font-size:66px"><span class="w">দেখা</span> <span class="w">হবে</span> <span class="w">পরের</span> <span class="w">ভিডিওতে,</span></div></div>
+    <div id="k154" class="clip cap" data-start="272.574" data-duration="1.790"><div class="ci" id="k154i" style="font-size:66px"><span class="w">ভালো</span> <span class="w">থাকবেন,</span> <span class="w">আল্লাহ</span> <span class="w">হাফেজ।</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k0i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 0.300);
+    tl.to("#k0i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 1.900);
+    tl.set("#k0i", {opacity: 0, visibility: "hidden"}, 2.000);
+    tl.fromTo("#k1i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 2.160);
+    tl.to("#k1i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 3.080);
+    tl.set("#k1i", {opacity: 0, visibility: "hidden"}, 3.180);
+    tl.fromTo("#k2i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 3.440);
+    tl.to("#k2i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 6.110);
+    tl.set("#k2i", {opacity: 0, visibility: "hidden"}, 6.210);
+    tl.fromTo("#k3i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 6.230);
+    tl.to("#k3i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 8.450);
+    tl.set("#k3i", {opacity: 0, visibility: "hidden"}, 8.550);
+    tl.fromTo("#k4i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 8.730);
+    tl.to("#k4i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 9.950);
+    tl.set("#k4i", {opacity: 0, visibility: "hidden"}, 10.050);
+    tl.fromTo("#k5i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 10.240);
+    tl.to("#k5i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 12.030);
+    tl.set("#k5i", {opacity: 0, visibility: "hidden"}, 12.130);
+    tl.fromTo("#k6i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 12.470);
+    tl.to("#k6i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 14.950);
+    tl.set("#k6i", {opacity: 0, visibility: "hidden"}, 15.050);
+    tl.fromTo("#k7i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 15.070);
+    tl.to("#k7i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 16.420);
+    tl.set("#k7i", {opacity: 0, visibility: "hidden"}, 16.520);
+    tl.fromTo("#k8i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 16.690);
+    tl.to("#k8i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 18.512);
+    tl.set("#k8i", {opacity: 0, visibility: "hidden"}, 18.612);
+    tl.fromTo("#k9i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 18.632);
+    tl.to("#k9i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 20.800);
+    tl.set("#k9i", {opacity: 0, visibility: "hidden"}, 20.900);
+    tl.fromTo("#k10i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 21.180);
+    tl.to("#k10i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 23.377);
+    tl.set("#k10i", {opacity: 0, visibility: "hidden"}, 23.477);
+    tl.fromTo("#k11i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 23.497);
+    tl.to("#k11i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 25.670);
+    tl.set("#k11i", {opacity: 0, visibility: "hidden"}, 25.770);
+    tl.fromTo("#k12i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 25.990);
+    tl.to("#k12i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 27.230);
+    tl.set("#k12i", {opacity: 0, visibility: "hidden"}, 27.330);
+    tl.fromTo("#k13i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 27.700);
+    tl.to("#k13i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 28.350);
+    tl.set("#k13i", {opacity: 0, visibility: "hidden"}, 28.450);
+    tl.fromTo("#k14i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 28.580);
+    tl.to("#k14i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 29.431);
+    tl.set("#k14i", {opacity: 0, visibility: "hidden"}, 29.531);
+    tl.fromTo("#k15i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 29.551);
+    tl.to("#k15i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 30.140);
+    tl.set("#k15i", {opacity: 0, visibility: "hidden"}, 30.240);
+    tl.fromTo("#k16i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 30.430);
+    tl.to("#k16i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 32.461);
+    tl.set("#k16i", {opacity: 0, visibility: "hidden"}, 32.561);
+    tl.fromTo("#k17i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 32.581);
+    tl.to("#k17i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 33.537);
+    tl.set("#k17i", {opacity: 0, visibility: "hidden"}, 33.637);
+    tl.fromTo("#k18i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 33.657);
+    tl.to("#k18i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 35.090);
+    tl.set("#k18i", {opacity: 0, visibility: "hidden"}, 35.190);
+    tl.fromTo("#k19i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 35.410);
+    tl.to("#k19i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 36.797);
+    tl.set("#k19i", {opacity: 0, visibility: "hidden"}, 36.897);
+    tl.fromTo("#k20i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 36.917);
+    tl.to("#k20i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 37.893);
+    tl.set("#k20i", {opacity: 0, visibility: "hidden"}, 37.993);
+    tl.fromTo("#k21i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 38.013);
+    tl.to("#k21i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 39.262);
+    tl.set("#k21i", {opacity: 0, visibility: "hidden"}, 39.362);
+    tl.fromTo("#k22i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 39.382);
+    tl.to("#k22i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 41.350);
+    tl.set("#k22i", {opacity: 0, visibility: "hidden"}, 41.450);
+    tl.fromTo("#k23i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 41.740);
+    tl.to("#k23i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 42.500);
+    tl.set("#k23i", {opacity: 0, visibility: "hidden"}, 42.600);
+    tl.fromTo("#k24i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 42.770);
+    tl.to("#k24i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 44.825);
+    tl.set("#k24i", {opacity: 0, visibility: "hidden"}, 44.925);
+    tl.fromTo("#k25i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 44.945);
+    tl.to("#k25i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 45.810);
+    tl.set("#k25i", {opacity: 0, visibility: "hidden"}, 45.910);
+    tl.fromTo("#k26i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 46.130);
+    tl.to("#k26i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 48.220);
+    tl.set("#k26i", {opacity: 0, visibility: "hidden"}, 48.320);
+    tl.fromTo("#k27i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 48.340);
+    tl.to("#k27i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 49.080);
+    tl.set("#k27i", {opacity: 0, visibility: "hidden"}, 49.180);
+    tl.fromTo("#k28i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 49.360);
+    tl.to("#k28i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 50.560);
+    tl.set("#k28i", {opacity: 0, visibility: "hidden"}, 50.660);
+    tl.fromTo("#k29i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 50.800);
+    tl.to("#k29i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 52.484);
+    tl.set("#k29i", {opacity: 0, visibility: "hidden"}, 52.584);
+    tl.fromTo("#k30i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 52.604);
+    tl.to("#k30i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 54.138);
+    tl.set("#k30i", {opacity: 0, visibility: "hidden"}, 54.238);
+    tl.fromTo("#k31i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 54.258);
+    tl.to("#k31i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 55.360);
+    tl.set("#k31i", {opacity: 0, visibility: "hidden"}, 55.460);
+    tl.fromTo("#k32i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 55.680);
+    tl.to("#k32i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 57.290);
+    tl.set("#k32i", {opacity: 0, visibility: "hidden"}, 57.390);
+    tl.fromTo("#k33i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 57.550);
+    tl.to("#k33i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 59.212);
+    tl.set("#k33i", {opacity: 0, visibility: "hidden"}, 59.312);
+    tl.fromTo("#k34i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 59.332);
+    tl.to("#k34i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 59.620);
+    tl.set("#k34i", {opacity: 0, visibility: "hidden"}, 59.720);
+    tl.fromTo("#k35i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 59.900);
+    tl.to("#k35i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 61.850);
+    tl.set("#k35i", {opacity: 0, visibility: "hidden"}, 61.950);
+    tl.fromTo("#k36i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 62.080);
+    tl.to("#k36i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 63.010);
+    tl.set("#k36i", {opacity: 0, visibility: "hidden"}, 63.110);
+    tl.fromTo("#k37i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 63.350);
+    tl.to("#k37i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 64.880);
+    tl.set("#k37i", {opacity: 0, visibility: "hidden"}, 64.980);
+    tl.fromTo("#k38i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 65.240);
+    tl.to("#k38i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 66.925);
+    tl.set("#k38i", {opacity: 0, visibility: "hidden"}, 67.025);
+    tl.fromTo("#k39i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 67.045);
+    tl.to("#k39i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 68.900);
+    tl.set("#k39i", {opacity: 0, visibility: "hidden"}, 69.000);
+    tl.fromTo("#k40i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 69.160);
+    tl.to("#k40i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 70.770);
+    tl.set("#k40i", {opacity: 0, visibility: "hidden"}, 70.870);
+    tl.fromTo("#k41i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 71.050);
+    tl.to("#k41i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 72.597);
+    tl.set("#k41i", {opacity: 0, visibility: "hidden"}, 72.697);
+    tl.fromTo("#k42i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 72.717);
+    tl.to("#k42i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 74.600);
+    tl.set("#k42i", {opacity: 0, visibility: "hidden"}, 74.700);
+    tl.fromTo("#k43i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 74.910);
+    tl.to("#k43i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 76.831);
+    tl.set("#k43i", {opacity: 0, visibility: "hidden"}, 76.931);
+    tl.fromTo("#k44i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 76.951);
+    tl.to("#k44i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 78.090);
+    tl.set("#k44i", {opacity: 0, visibility: "hidden"}, 78.190);
+    tl.fromTo("#k45i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 78.300);
+    tl.to("#k45i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 80.177);
+    tl.set("#k45i", {opacity: 0, visibility: "hidden"}, 80.277);
+    tl.fromTo("#k46i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 80.297);
+    tl.to("#k46i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 80.880);
+    tl.set("#k46i", {opacity: 0, visibility: "hidden"}, 80.980);
+    tl.fromTo("#k47i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 81.150);
+    tl.to("#k47i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 82.816);
+    tl.set("#k47i", {opacity: 0, visibility: "hidden"}, 82.916);
+    tl.fromTo("#k48i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 82.936);
+    tl.to("#k48i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 83.700);
+    tl.set("#k48i", {opacity: 0, visibility: "hidden"}, 83.800);
+    tl.fromTo("#k49i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 83.930);
+    tl.to("#k49i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 86.590);
+    tl.set("#k49i", {opacity: 0, visibility: "hidden"}, 86.690);
+    tl.fromTo("#k50i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 86.850);
+    tl.to("#k50i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 88.468);
+    tl.set("#k50i", {opacity: 0, visibility: "hidden"}, 88.568);
+    tl.fromTo("#k51i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 88.588);
+    tl.to("#k51i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 90.500);
+    tl.set("#k51i", {opacity: 0, visibility: "hidden"}, 90.600);
+    tl.fromTo("#k52i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 90.780);
+    tl.to("#k52i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 91.830);
+    tl.set("#k52i", {opacity: 0, visibility: "hidden"}, 91.930);
+    tl.fromTo("#k53i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 92.030);
+    tl.to("#k53i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 94.159);
+    tl.set("#k53i", {opacity: 0, visibility: "hidden"}, 94.259);
+    tl.fromTo("#k54i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 94.279);
+    tl.to("#k54i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 94.470);
+    tl.set("#k54i", {opacity: 0, visibility: "hidden"}, 94.570);
+    tl.fromTo("#k55i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 94.710);
+    tl.to("#k55i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 97.131);
+    tl.set("#k55i", {opacity: 0, visibility: "hidden"}, 97.231);
+    tl.fromTo("#k56i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 97.251);
+    tl.to("#k56i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 97.640);
+    tl.set("#k56i", {opacity: 0, visibility: "hidden"}, 97.740);
+    tl.fromTo("#k57i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 97.850);
+    tl.to("#k57i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 98.590);
+    tl.set("#k57i", {opacity: 0, visibility: "hidden"}, 98.690);
+    tl.fromTo("#k58i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 98.820);
+    tl.to("#k58i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 101.348);
+    tl.set("#k58i", {opacity: 0, visibility: "hidden"}, 101.448);
+    tl.fromTo("#k59i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 101.468);
+    tl.to("#k59i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 102.710);
+    tl.set("#k59i", {opacity: 0, visibility: "hidden"}, 102.810);
+    tl.fromTo("#k60i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 103.000);
+    tl.to("#k60i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 105.400);
+    tl.set("#k60i", {opacity: 0, visibility: "hidden"}, 105.500);
+    tl.fromTo("#k61i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 105.760);
+    tl.to("#k61i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 106.550);
+    tl.set("#k61i", {opacity: 0, visibility: "hidden"}, 106.650);
+    tl.fromTo("#k62i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 106.790);
+    tl.to("#k62i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 108.520);
+    tl.set("#k62i", {opacity: 0, visibility: "hidden"}, 108.620);
+    tl.fromTo("#k63i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 108.850);
+    tl.to("#k63i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 109.906);
+    tl.set("#k63i", {opacity: 0, visibility: "hidden"}, 110.006);
+    tl.fromTo("#k64i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 110.026);
+    tl.to("#k64i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 112.090);
+    tl.set("#k64i", {opacity: 0, visibility: "hidden"}, 112.190);
+    tl.fromTo("#k65i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 112.210);
+    tl.to("#k65i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 115.620);
+    tl.set("#k65i", {opacity: 0, visibility: "hidden"}, 115.720);
+    tl.fromTo("#k66i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 115.830);
+    tl.to("#k66i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 117.881);
+    tl.set("#k66i", {opacity: 0, visibility: "hidden"}, 117.981);
+    tl.fromTo("#k67i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 118.001);
+    tl.to("#k67i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 119.763);
+    tl.set("#k67i", {opacity: 0, visibility: "hidden"}, 119.863);
+    tl.fromTo("#k68i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 119.883);
+    tl.to("#k68i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 121.670);
+    tl.set("#k68i", {opacity: 0, visibility: "hidden"}, 121.770);
+    tl.fromTo("#k69i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 122.010);
+    tl.to("#k69i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 124.497);
+    tl.set("#k69i", {opacity: 0, visibility: "hidden"}, 124.597);
+    tl.fromTo("#k70i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 124.617);
+    tl.to("#k70i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 125.280);
+    tl.set("#k70i", {opacity: 0, visibility: "hidden"}, 125.380);
+    tl.fromTo("#k71i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 125.520);
+    tl.to("#k71i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 127.755);
+    tl.set("#k71i", {opacity: 0, visibility: "hidden"}, 127.855);
+    tl.fromTo("#k72i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 127.875);
+    tl.to("#k72i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 130.280);
+    tl.set("#k72i", {opacity: 0, visibility: "hidden"}, 130.380);
+    tl.fromTo("#k73i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 130.500);
+    tl.to("#k73i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 132.014);
+    tl.set("#k73i", {opacity: 0, visibility: "hidden"}, 132.114);
+    tl.fromTo("#k74i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 132.134);
+    tl.to("#k74i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 134.070);
+    tl.set("#k74i", {opacity: 0, visibility: "hidden"}, 134.170);
+    tl.fromTo("#k75i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 134.300);
+    tl.to("#k75i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 135.440);
+    tl.set("#k75i", {opacity: 0, visibility: "hidden"}, 135.540);
+    tl.fromTo("#k76i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 135.650);
+    tl.to("#k76i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 137.466);
+    tl.set("#k76i", {opacity: 0, visibility: "hidden"}, 137.566);
+    tl.fromTo("#k77i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 137.586);
+    tl.to("#k77i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 138.380);
+    tl.set("#k77i", {opacity: 0, visibility: "hidden"}, 138.480);
+    tl.fromTo("#k78i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 138.710);
+    tl.to("#k78i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 140.680);
+    tl.set("#k78i", {opacity: 0, visibility: "hidden"}, 140.780);
+    tl.fromTo("#k79i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 141.010);
+    tl.to("#k79i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 142.140);
+    tl.set("#k79i", {opacity: 0, visibility: "hidden"}, 142.240);
+    tl.fromTo("#k80i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 142.540);
+    tl.to("#k80i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 144.330);
+    tl.set("#k80i", {opacity: 0, visibility: "hidden"}, 144.430);
+    tl.fromTo("#k81i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 144.610);
+    tl.to("#k81i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 146.690);
+    tl.set("#k81i", {opacity: 0, visibility: "hidden"}, 146.790);
+    tl.fromTo("#k82i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 146.810);
+    tl.to("#k82i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 147.300);
+    tl.set("#k82i", {opacity: 0, visibility: "hidden"}, 147.400);
+    tl.fromTo("#k83i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 147.840);
+    tl.to("#k83i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 148.970);
+    tl.set("#k83i", {opacity: 0, visibility: "hidden"}, 149.070);
+    tl.fromTo("#k84i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 149.290);
+    tl.to("#k84i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 151.284);
+    tl.set("#k84i", {opacity: 0, visibility: "hidden"}, 151.384);
+    tl.fromTo("#k85i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 151.404);
+    tl.to("#k85i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 152.360);
+    tl.set("#k85i", {opacity: 0, visibility: "hidden"}, 152.460);
+    tl.fromTo("#k86i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 152.770);
+    tl.to("#k86i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 153.960);
+    tl.set("#k86i", {opacity: 0, visibility: "hidden"}, 154.060);
+    tl.fromTo("#k87i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 154.220);
+    tl.to("#k87i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 156.340);
+    tl.set("#k87i", {opacity: 0, visibility: "hidden"}, 156.440);
+    tl.fromTo("#k88i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 156.560);
+    tl.to("#k88i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 157.810);
+    tl.set("#k88i", {opacity: 0, visibility: "hidden"}, 157.910);
+    tl.fromTo("#k89i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 158.230);
+    tl.to("#k89i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 160.331);
+    tl.set("#k89i", {opacity: 0, visibility: "hidden"}, 160.431);
+    tl.fromTo("#k90i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 160.451);
+    tl.to("#k90i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 160.640);
+    tl.set("#k90i", {opacity: 0, visibility: "hidden"}, 160.740);
+    tl.fromTo("#k91i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 160.920);
+    tl.to("#k91i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 162.660);
+    tl.set("#k91i", {opacity: 0, visibility: "hidden"}, 162.760);
+    tl.fromTo("#k92i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 163.080);
+    tl.to("#k92i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 165.239);
+    tl.set("#k92i", {opacity: 0, visibility: "hidden"}, 165.339);
+    tl.fromTo("#k93i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 165.359);
+    tl.to("#k93i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 167.080);
+    tl.set("#k93i", {opacity: 0, visibility: "hidden"}, 167.180);
+    tl.fromTo("#k94i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 167.460);
+    tl.to("#k94i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 169.480);
+    tl.set("#k94i", {opacity: 0, visibility: "hidden"}, 169.580);
+    tl.fromTo("#k95i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 169.840);
+    tl.to("#k95i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 172.178);
+    tl.set("#k95i", {opacity: 0, visibility: "hidden"}, 172.278);
+    tl.fromTo("#k96i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 172.298);
+    tl.to("#k96i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 172.840);
+    tl.set("#k96i", {opacity: 0, visibility: "hidden"}, 172.940);
+    tl.fromTo("#k97i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 173.170);
+    tl.to("#k97i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 174.720);
+    tl.set("#k97i", {opacity: 0, visibility: "hidden"}, 174.820);
+    tl.fromTo("#k98i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 175.070);
+    tl.to("#k98i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 177.152);
+    tl.set("#k98i", {opacity: 0, visibility: "hidden"}, 177.252);
+    tl.fromTo("#k99i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 177.272);
+    tl.to("#k99i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 177.460);
+    tl.set("#k99i", {opacity: 0, visibility: "hidden"}, 177.560);
+    tl.fromTo("#k100i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 177.850);
+    tl.to("#k100i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 179.210);
+    tl.set("#k100i", {opacity: 0, visibility: "hidden"}, 179.310);
+    tl.fromTo("#k101i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 179.610);
+    tl.to("#k101i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 180.950);
+    tl.set("#k101i", {opacity: 0, visibility: "hidden"}, 181.050);
+    tl.fromTo("#k102i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 181.190);
+    tl.to("#k102i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 182.530);
+    tl.set("#k102i", {opacity: 0, visibility: "hidden"}, 182.630);
+    tl.fromTo("#k103i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 182.940);
+    tl.to("#k103i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 183.420);
+    tl.set("#k103i", {opacity: 0, visibility: "hidden"}, 183.520);
+    tl.fromTo("#k104i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 183.730);
+    tl.to("#k104i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 187.080);
+    tl.set("#k104i", {opacity: 0, visibility: "hidden"}, 187.180);
+    tl.fromTo("#k105i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 187.450);
+    tl.to("#k105i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 189.720);
+    tl.set("#k105i", {opacity: 0, visibility: "hidden"}, 189.820);
+    tl.fromTo("#k106i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 190.130);
+    tl.to("#k106i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 191.990);
+    tl.set("#k106i", {opacity: 0, visibility: "hidden"}, 192.090);
+    tl.fromTo("#k107i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 192.110);
+    tl.to("#k107i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 193.150);
+    tl.set("#k107i", {opacity: 0, visibility: "hidden"}, 193.250);
+    tl.fromTo("#k108i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 193.500);
+    tl.to("#k108i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 195.531);
+    tl.set("#k108i", {opacity: 0, visibility: "hidden"}, 195.631);
+    tl.fromTo("#k109i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 195.651);
+    tl.to("#k109i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 195.820);
+    tl.set("#k109i", {opacity: 0, visibility: "hidden"}, 195.920);
+    tl.fromTo("#k110i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 196.180);
+    tl.to("#k110i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 198.741);
+    tl.set("#k110i", {opacity: 0, visibility: "hidden"}, 198.841);
+    tl.fromTo("#k111i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 198.861);
+    tl.to("#k111i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 200.550);
+    tl.set("#k111i", {opacity: 0, visibility: "hidden"}, 200.650);
+    tl.fromTo("#k112i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 200.950);
+    tl.to("#k112i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 202.960);
+    tl.set("#k112i", {opacity: 0, visibility: "hidden"}, 203.060);
+    tl.fromTo("#k113i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 203.560);
+    tl.to("#k113i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 204.480);
+    tl.set("#k113i", {opacity: 0, visibility: "hidden"}, 204.580);
+    tl.fromTo("#k114i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 204.850);
+    tl.to("#k114i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 205.700);
+    tl.set("#k114i", {opacity: 0, visibility: "hidden"}, 205.800);
+    tl.fromTo("#k115i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 206.130);
+    tl.to("#k115i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 207.310);
+    tl.set("#k115i", {opacity: 0, visibility: "hidden"}, 207.410);
+    tl.fromTo("#k116i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 207.620);
+    tl.to("#k116i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 208.900);
+    tl.set("#k116i", {opacity: 0, visibility: "hidden"}, 209.000);
+    tl.fromTo("#k117i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 209.120);
+    tl.to("#k117i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 210.220);
+    tl.set("#k117i", {opacity: 0, visibility: "hidden"}, 210.320);
+    tl.fromTo("#k118i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 210.490);
+    tl.to("#k118i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 211.470);
+    tl.set("#k118i", {opacity: 0, visibility: "hidden"}, 211.570);
+    tl.fromTo("#k119i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 211.810);
+    tl.to("#k119i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 213.380);
+    tl.set("#k119i", {opacity: 0, visibility: "hidden"}, 213.480);
+    tl.fromTo("#k120i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 213.690);
+    tl.to("#k120i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 217.000);
+    tl.set("#k120i", {opacity: 0, visibility: "hidden"}, 217.100);
+    tl.fromTo("#k121i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 217.310);
+    tl.to("#k121i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 218.585);
+    tl.set("#k121i", {opacity: 0, visibility: "hidden"}, 218.685);
+    tl.fromTo("#k122i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 218.705);
+    tl.to("#k122i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 220.150);
+    tl.set("#k122i", {opacity: 0, visibility: "hidden"}, 220.250);
+    tl.fromTo("#k123i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 220.570);
+    tl.to("#k123i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 221.210);
+    tl.set("#k123i", {opacity: 0, visibility: "hidden"}, 221.310);
+    tl.fromTo("#k124i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 221.550);
+    tl.to("#k124i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 223.530);
+    tl.set("#k124i", {opacity: 0, visibility: "hidden"}, 223.630);
+    tl.fromTo("#k125i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 223.920);
+    tl.to("#k125i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 225.195);
+    tl.set("#k125i", {opacity: 0, visibility: "hidden"}, 225.295);
+    tl.fromTo("#k126i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 225.315);
+    tl.to("#k126i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 226.450);
+    tl.set("#k126i", {opacity: 0, visibility: "hidden"}, 226.550);
+    tl.fromTo("#k127i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 226.720);
+    tl.to("#k127i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 228.300);
+    tl.set("#k127i", {opacity: 0, visibility: "hidden"}, 228.400);
+    tl.fromTo("#k128i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 228.670);
+    tl.to("#k128i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 230.210);
+    tl.set("#k128i", {opacity: 0, visibility: "hidden"}, 230.310);
+    tl.fromTo("#k129i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 230.470);
+    tl.to("#k129i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 231.350);
+    tl.set("#k129i", {opacity: 0, visibility: "hidden"}, 231.450);
+    tl.fromTo("#k130i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 231.790);
+    tl.to("#k130i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 232.540);
+    tl.set("#k130i", {opacity: 0, visibility: "hidden"}, 232.640);
+    tl.fromTo("#k131i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 232.880);
+    tl.to("#k131i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 234.190);
+    tl.set("#k131i", {opacity: 0, visibility: "hidden"}, 234.290);
+    tl.fromTo("#k132i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 234.550);
+    tl.to("#k132i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 236.919);
+    tl.set("#k132i", {opacity: 0, visibility: "hidden"}, 237.019);
+    tl.fromTo("#k133i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 237.039);
+    tl.to("#k133i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 238.250);
+    tl.set("#k133i", {opacity: 0, visibility: "hidden"}, 238.350);
+    tl.fromTo("#k134i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 238.710);
+    tl.to("#k134i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 239.390);
+    tl.set("#k134i", {opacity: 0, visibility: "hidden"}, 239.490);
+    tl.fromTo("#k135i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 239.740);
+    tl.to("#k135i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 241.380);
+    tl.set("#k135i", {opacity: 0, visibility: "hidden"}, 241.480);
+    tl.fromTo("#k136i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 241.780);
+    tl.to("#k136i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 244.180);
+    tl.set("#k136i", {opacity: 0, visibility: "hidden"}, 244.280);
+    tl.fromTo("#k137i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 244.430);
+    tl.to("#k137i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 245.760);
+    tl.set("#k137i", {opacity: 0, visibility: "hidden"}, 245.860);
+    tl.fromTo("#k138i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 246.090);
+    tl.to("#k138i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 248.149);
+    tl.set("#k138i", {opacity: 0, visibility: "hidden"}, 248.249);
+    tl.fromTo("#k139i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 248.269);
+    tl.to("#k139i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 249.310);
+    tl.set("#k139i", {opacity: 0, visibility: "hidden"}, 249.410);
+    tl.fromTo("#k140i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 249.740);
+    tl.to("#k140i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 250.370);
+    tl.set("#k140i", {opacity: 0, visibility: "hidden"}, 250.470);
+    tl.fromTo("#k141i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 250.650);
+    tl.to("#k141i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 253.130);
+    tl.set("#k141i", {opacity: 0, visibility: "hidden"}, 253.230);
+    tl.fromTo("#k142i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 253.490);
+    tl.to("#k142i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 254.990);
+    tl.set("#k142i", {opacity: 0, visibility: "hidden"}, 255.090);
+    tl.fromTo("#k143i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 255.260);
+    tl.to("#k143i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 257.162);
+    tl.set("#k143i", {opacity: 0, visibility: "hidden"}, 257.262);
+    tl.fromTo("#k144i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 257.282);
+    tl.to("#k144i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 258.090);
+    tl.set("#k144i", {opacity: 0, visibility: "hidden"}, 258.190);
+    tl.fromTo("#k145i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 258.310);
+    tl.to("#k145i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 259.166);
+    tl.set("#k145i", {opacity: 0, visibility: "hidden"}, 259.266);
+    tl.fromTo("#k146i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 259.286);
+    tl.to("#k146i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 260.870);
+    tl.set("#k146i", {opacity: 0, visibility: "hidden"}, 260.970);
+    tl.fromTo("#k147i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 261.150);
+    tl.to("#k147i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 261.890);
+    tl.set("#k147i", {opacity: 0, visibility: "hidden"}, 261.990);
+    tl.fromTo("#k148i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 262.210);
+    tl.to("#k148i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 263.936);
+    tl.set("#k148i", {opacity: 0, visibility: "hidden"}, 264.036);
+    tl.fromTo("#k149i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 264.056);
+    tl.to("#k149i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 265.460);
+    tl.set("#k149i", {opacity: 0, visibility: "hidden"}, 265.560);
+    tl.fromTo("#k150i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 265.820);
+    tl.to("#k150i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 267.570);
+    tl.set("#k150i", {opacity: 0, visibility: "hidden"}, 267.670);
+    tl.fromTo("#k151i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 267.800);
+    tl.to("#k151i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 270.051);
+    tl.set("#k151i", {opacity: 0, visibility: "hidden"}, 270.151);
+    tl.fromTo("#k152i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 270.171);
+    tl.to("#k152i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 270.640);
+    tl.set("#k152i", {opacity: 0, visibility: "hidden"}, 270.740);
+    tl.fromTo("#k153i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 270.950);
+    tl.to("#k153i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 272.454);
+    tl.set("#k153i", {opacity: 0, visibility: "hidden"}, 272.554);
+    tl.fromTo("#k154i", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.14, ease: "power2.out"}, 272.574);
+    tl.to("#k154i", {opacity: 0, duration: 0.1, ease: "power2.in"}, 274.264);
+    tl.set("#k154i", {opacity: 0, visibility: "hidden"}, 274.364);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

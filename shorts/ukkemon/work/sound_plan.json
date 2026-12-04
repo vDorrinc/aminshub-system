@@ -1,0 +1,33 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [{"start": 423.4, "end": 424.05, "why": "silence before the main payoff 'এমন কোনো নিশ্চয়তা নেই'"}],
+ "music": [
+  {"label": "A hook + intro (curious, dark pad)", "start": 0.0, "end": 59.0, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.0, "xfade": 2.0},
+  {"label": "B what is the UK, diversity (informational pulse)", "start": 59.0, "end": 138.9, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C jobs and pay (smooth ambient)", "start": 138.9, "end": 213.0, "file": "event_horizon.mp3", "src_in": 20.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "D cost of living (informational pulse)", "start": 213.0, "end": 292.5, "file": "level.mp3", "src_in": 80.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "E NHS + weather (smooth ambient)", "start": 292.5, "end": 381.2, "file": "event_horizon.mp3", "src_in": 100.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "F pros vs cons, reality check (dark pad)", "start": 381.2, "end": 474.4, "file": "nebula.mp3", "src_in": 80.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "G question + outro (warm)", "start": 474.4, "end": 505.966, "file": "level.mp3", "src_in": 20.0, "fade_in": 2.5, "xfade": 0.0}
+ ],
+ "ambience": [
+  {"name": "amb_city_light_traffic", "start": 0.0, "end": 6.5, "rel_lu": -27, "fade": 1.0, "why": "London bus opening shot"},
+  {"name": "amb_wind_hum", "start": 353.8, "end": 370.0, "rel_lu": -27, "fade": 1.2, "why": "winter / cold weather section"}
+ ],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 29.35, "rel_lu": -12, "why": "red block: 'কিন্তু আসলেই কি UK এতটা সুন্দর?'"},
+  {"name": "trans_small_sweep", "at": 59.0, "rel_lu": -17, "why": "chapter: UK মানে কী?"},
+  {"name": "acc_short_bass_hit", "at": 65.05, "rel_lu": -13, "why": "red block: England ≠ UK"},
+  {"name": "trans_small_sweep", "at": 138.9, "rel_lu": -17, "why": "chapter: চাকরি ও বেতন"},
+  {"name": "acc_short_bass_hit", "at": 151.25, "rel_lu": -13, "why": "red block: reality is different"},
+  {"name": "acc_deep_impact", "at": 182.05, "rel_lu": -13, "why": "red block: minimum ≠ average"},
+  {"name": "trans_small_sweep", "at": 213.0, "rel_lu": -17, "why": "chapter: Cost of Living"},
+  {"name": "trans_small_sweep", "at": 292.5, "rel_lu": -17, "why": "chapter: NHS"},
+  {"name": "acc_short_bass_hit", "at": 314.45, "rel_lu": -13, "why": "red block: not all free"},
+  {"name": "trans_air_woosh", "at": 333.2, "rel_lu": -17, "why": "chapter: weather"},
+  {"name": "acc_reverse_impact", "at": 424.1, "rel_lu": -12, "max_len": 4.0, "fade_out": 1.0, "align": "hit", "why": "main payoff: no guarantee (after dropout)"}
+ ],
+ "music_eq": "highpass=f=90,equalizer=f=180:t=q:w=1:g=-3,equalizer=f=2800:t=q:w=1.2:g=-4"
+}

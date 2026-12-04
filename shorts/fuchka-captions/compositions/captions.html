@@ -1,0 +1,588 @@
+<template>
+  <style>
+    @font-face { font-family: "Baloo Da 2"; src: url("assets/fonts/BalooDa2-wght.ttf") format("truetype"); font-weight: 400 800; font-style: normal; }
+    #root { position: absolute; inset: 0; overflow: visible; }
+    .cap-group { position: absolute; left: 0; width: 100%; top: 1500px; text-align: center; overflow: visible; }
+    .cap-in { display: inline-block; font-family: "Baloo Da 2", sans-serif; font-weight: 800; font-size: 96px; line-height: 1.35; color: #fff8ea;
+      -webkit-text-stroke: 12px #1a120d; paint-order: stroke fill; text-shadow: 0 9px 0 rgba(26, 18, 13, 0.55); }
+    .cap-w { display: inline-block; margin: 0 0.13em; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap0" class="clip cap-group" data-start="0.150" data-duration="1.355" data-track-index="0"><span class="cap-in" id="cap0in" style="font-size: 96px"><span class="cap-w" id="cap0w0">বাংলাদেশের</span> <span class="cap-w" id="cap0w1">মানুষের</span> <span class="cap-w" id="cap0w2">এত</span></span></div>
+    <div id="cap1" class="clip cap-group" data-start="1.505" data-duration="1.123" data-track-index="0"><span class="cap-in" id="cap1in" style="font-size: 96px"><span class="cap-w" id="cap1w0">প্রিয়</span> <span class="cap-w" id="cap1w1">এই</span> <span class="cap-w" id="cap1w2">খাবারের</span></span></div>
+    <div id="cap2" class="clip cap-group" data-start="2.628" data-duration="0.962" data-track-index="0"><span class="cap-in" id="cap2in" style="font-size: 96px"><span class="cap-w" id="cap2w0">শুরু</span> <span class="cap-w" id="cap2w1">কোথায়?</span></span></div>
+    <div id="cap3" class="clip cap-group" data-start="3.920" data-duration="0.840" data-track-index="0"><span class="cap-in" id="cap3in" style="font-size: 96px"><span class="cap-w" id="cap3w0">ফুচকা!</span></span></div>
+    <div id="cap4" class="clip cap-group" data-start="5.050" data-duration="0.905" data-track-index="0"><span class="cap-in" id="cap4in" style="font-size: 96px"><span class="cap-w" id="cap4w0">নাম</span> <span class="cap-w" id="cap4w1">শুনলেই</span> <span class="cap-w" id="cap4w2">কি</span></span></div>
+    <div id="cap5" class="clip cap-group" data-start="5.955" data-duration="0.518" data-track-index="0"><span class="cap-in" id="cap5in" style="font-size: 96px"><span class="cap-w" id="cap5w0">জিভে</span> <span class="cap-w" id="cap5w1">পানি</span></span></div>
+    <div id="cap6" class="clip cap-group" data-start="6.473" data-duration="0.777" data-track-index="0"><span class="cap-in" id="cap6in" style="font-size: 96px"><span class="cap-w" id="cap6w0">চলে</span> <span class="cap-w" id="cap6w1">আসে?</span></span></div>
+    <div id="cap7" class="clip cap-group" data-start="7.490" data-duration="0.970" data-track-index="0"><span class="cap-in" id="cap7in" style="font-size: 96px"><span class="cap-w" id="cap7w0">কিন্তু</span> <span class="cap-w" id="cap7w1">জানো</span> <span class="cap-w" id="cap7w2">কি,</span></span></div>
+    <div id="cap8" class="clip cap-group" data-start="8.610" data-duration="0.996" data-track-index="0"><span class="cap-in" id="cap8in" style="font-size: 96px"><span class="cap-w" id="cap8w0">এই</span> <span class="cap-w" id="cap8w1">ফুচকার</span> <span class="cap-w" id="cap8w2">নাম</span></span></div>
+    <div id="cap9" class="clip cap-group" data-start="9.606" data-duration="0.853" data-track-index="0"><span class="cap-in" id="cap9in" style="font-size: 96px"><span class="cap-w" id="cap9w0">একেক</span> <span class="cap-w" id="cap9w1">জায়গায়</span></span></div>
+    <div id="cap10" class="clip cap-group" data-start="10.459" data-duration="0.971" data-track-index="0"><span class="cap-in" id="cap10in" style="font-size: 96px"><span class="cap-w" id="cap10w0">একেক</span> <span class="cap-w" id="cap10w1">রকম?</span></span></div>
+    <div id="cap11" class="clip cap-group" data-start="11.720" data-duration="1.125" data-track-index="0"><span class="cap-in" id="cap11in" style="font-size: 96px"><span class="cap-w" id="cap11w0">কোথাও</span> <span class="cap-w" id="cap11w1">পানিপুরি,</span></span></div>
+    <div id="cap12" class="clip cap-group" data-start="12.845" data-duration="1.385" data-track-index="0"><span class="cap-in" id="cap12in" style="font-size: 96px"><span class="cap-w" id="cap12w0">কোথাও</span> <span class="cap-w" id="cap12w1">গোলগাপ্পা,</span></span></div>
+    <div id="cap13" class="clip cap-group" data-start="14.250" data-duration="1.240" data-track-index="0"><span class="cap-in" id="cap13in" style="font-size: 96px"><span class="cap-w" id="cap13w0">আবার</span> <span class="cap-w" id="cap13w1">কোথাও</span> <span class="cap-w" id="cap13w2">পুচকা!</span></span></div>
+    <div id="cap14" class="clip cap-group" data-start="15.780" data-duration="0.660" data-track-index="0"><span class="cap-in" id="cap14in" style="font-size: 96px"><span class="cap-w" id="cap14w0">তাহলে</span> <span class="cap-w" id="cap14w1">প্রশ্ন</span></span></div>
+    <div id="cap15" class="clip cap-group" data-start="16.440" data-duration="0.590" data-track-index="0"><span class="cap-in" id="cap15in" style="font-size: 96px"><span class="cap-w" id="cap15w0">হলো...</span></span></div>
+    <div id="cap16" class="clip cap-group" data-start="17.230" data-duration="0.648" data-track-index="0"><span class="cap-in" id="cap16in" style="font-size: 96px"><span class="cap-w" id="cap16w0">ফুচকার</span> <span class="cap-w" id="cap16w1">জন্ম</span></span></div>
+    <div id="cap17" class="clip cap-group" data-start="17.878" data-duration="1.232" data-track-index="0"><span class="cap-in" id="cap17in" style="font-size: 96px"><span class="cap-w" id="cap17w0">আসলে</span> <span class="cap-w" id="cap17w1">কোথায়?</span></span></div>
+    <div id="cap18" class="clip cap-group" data-start="19.610" data-duration="1.441" data-track-index="0"><span class="cap-in" id="cap18in" style="font-size: 96px"><span class="cap-w" id="cap18w0">ফুচকার</span> <span class="cap-w" id="cap18w1">ইতিহাস</span> <span class="cap-w" id="cap18w2">খুঁজতে</span></span></div>
+    <div id="cap19" class="clip cap-group" data-start="21.051" data-duration="1.153" data-track-index="0"><span class="cap-in" id="cap19in" style="font-size: 96px"><span class="cap-w" id="cap19w0">গেলে</span> <span class="cap-w" id="cap19w1">আমাদের</span> <span class="cap-w" id="cap19w2">যেতে</span></span></div>
+    <div id="cap20" class="clip cap-group" data-start="22.204" data-duration="0.865" data-track-index="0"><span class="cap-in" id="cap20in" style="font-size: 96px"><span class="cap-w" id="cap20w0">হবে</span> <span class="cap-w" id="cap20w1">পুরো</span> <span class="cap-w" id="cap20w2">দক্ষিণ</span></span></div>
+    <div id="cap21" class="clip cap-group" data-start="23.069" data-duration="1.153" data-track-index="0"><span class="cap-in" id="cap21in" style="font-size: 96px"><span class="cap-w" id="cap21w0">এশিয়ার</span> <span class="cap-w" id="cap21w1">খাবারের</span></span></div>
+    <div id="cap22" class="clip cap-group" data-start="24.222" data-duration="0.548" data-track-index="0"><span class="cap-in" id="cap22in" style="font-size: 96px"><span class="cap-w" id="cap22w0">জগতে।</span></span></div>
+    <div id="cap23" class="clip cap-group" data-start="25.090" data-duration="1.276" data-track-index="0"><span class="cap-in" id="cap23in" style="font-size: 96px"><span class="cap-w" id="cap23w0">এই</span> <span class="cap-w" id="cap23w1">খাবারের</span> <span class="cap-w" id="cap23w2">উৎপত্তি</span></span></div>
+    <div id="cap24" class="clip cap-group" data-start="26.366" data-duration="0.709" data-track-index="0"><span class="cap-in" id="cap24in" style="font-size: 96px"><span class="cap-w" id="cap24w0">নিয়ে</span> <span class="cap-w" id="cap24w1">রয়েছে</span></span></div>
+    <div id="cap25" class="clip cap-group" data-start="27.075" data-duration="0.685" data-track-index="0"><span class="cap-in" id="cap25in" style="font-size: 96px"><span class="cap-w" id="cap25w0">নানা</span> <span class="cap-w" id="cap25w1">গল্প।</span></span></div>
+    <div id="cap26" class="clip cap-group" data-start="27.960" data-duration="0.760" data-track-index="0"><span class="cap-in" id="cap26in" style="font-size: 96px"><span class="cap-w" id="cap26w0">কেউ</span> <span class="cap-w" id="cap26w1">বলেন,</span></span></div>
+    <div id="cap27" class="clip cap-group" data-start="28.820" data-duration="1.120" data-track-index="0"><span class="cap-in" id="cap27in" style="font-size: 96px"><span class="cap-w" id="cap27w0">প্রাচীন</span> <span class="cap-w" id="cap27w1">মগধ</span> <span class="cap-w" id="cap27w2">অঞ্চলে</span></span></div>
+    <div id="cap28" class="clip cap-group" data-start="29.940" data-duration="1.120" data-track-index="0"><span class="cap-in" id="cap28in" style="font-size: 96px"><span class="cap-w" id="cap28w0">নাকি</span> <span class="cap-w" id="cap28w1">এর</span> <span class="cap-w" id="cap28w2">পূর্বসূরি</span></span></div>
+    <div id="cap29" class="clip cap-group" data-start="31.060" data-duration="0.960" data-track-index="0"><span class="cap-in" id="cap29in" style="font-size: 96px"><span class="cap-w" id="cap29w0">তৈরি</span> <span class="cap-w" id="cap29w1">হয়েছিল।</span></span></div>
+    <div id="cap30" class="clip cap-group" data-start="32.170" data-duration="1.183" data-track-index="0"><span class="cap-in" id="cap30in" style="font-size: 96px"><span class="cap-w" id="cap30w0">আবার</span> <span class="cap-w" id="cap30w1">একটি</span> <span class="cap-w" id="cap30w2">জনপ্রিয়</span></span></div>
+    <div id="cap31" class="clip cap-group" data-start="33.353" data-duration="0.917" data-track-index="0"><span class="cap-in" id="cap31in" style="font-size: 96px"><span class="cap-w" id="cap31w0">গল্পে</span> <span class="cap-w" id="cap31w1">বলা</span> <span class="cap-w" id="cap31w2">হয়,</span></span></div>
+    <div id="cap32" class="clip cap-group" data-start="34.340" data-duration="1.222" data-track-index="0"><span class="cap-in" id="cap32in" style="font-size: 96px"><span class="cap-w" id="cap32w0">মহাভারতের</span> <span class="cap-w" id="cap32w1">দ্রৌপদী</span></span></div>
+    <div id="cap33" class="clip cap-group" data-start="35.562" data-duration="0.917" data-track-index="0"><span class="cap-in" id="cap33in" style="font-size: 96px"><span class="cap-w" id="cap33w0">নাকি</span> <span class="cap-w" id="cap33w1">অল্প</span> <span class="cap-w" id="cap33w2">কিছু</span></span></div>
+    <div id="cap34" class="clip cap-group" data-start="36.479" data-duration="1.374" data-track-index="0"><span class="cap-in" id="cap34in" style="font-size: 96px"><span class="cap-w" id="cap34w0">উপকরণ</span> <span class="cap-w" id="cap34w1">দিয়ে</span> <span class="cap-w" id="cap34w2">পানিপুরি</span></span></div>
+    <div id="cap35" class="clip cap-group" data-start="37.853" data-duration="1.177" data-track-index="0"><span class="cap-in" id="cap35in" style="font-size: 96px"><span class="cap-w" id="cap35w0">তৈরি</span> <span class="cap-w" id="cap35w1">করেছিলেন।</span></span></div>
+    <div id="cap36" class="clip cap-group" data-start="39.240" data-duration="0.551" data-track-index="0"><span class="cap-in" id="cap36in" style="font-size: 96px"><span class="cap-w" id="cap36w0">কিন্তু</span> <span class="cap-w" id="cap36w1">মজার</span></span></div>
+    <div id="cap37" class="clip cap-group" data-start="39.791" data-duration="0.949" data-track-index="0"><span class="cap-in" id="cap37in" style="font-size: 96px"><span class="cap-w" id="cap37w0">ব্যাপার</span> <span class="cap-w" id="cap37w1">হলো...</span></span></div>
+    <div id="cap38" class="clip cap-group" data-start="40.850" data-duration="0.932" data-track-index="0"><span class="cap-in" id="cap38in" style="font-size: 96px"><span class="cap-w" id="cap38w0">এই</span> <span class="cap-w" id="cap38w1">গল্পের</span> <span class="cap-w" id="cap38w2">পক্ষে</span></span></div>
+    <div id="cap39" class="clip cap-group" data-start="41.782" data-duration="0.621" data-track-index="0"><span class="cap-in" id="cap39in" style="font-size: 96px"><span class="cap-w" id="cap39w0">নির্ভরযোগ্য</span></span></div>
+    <div id="cap40" class="clip cap-group" data-start="42.403" data-duration="1.086" data-track-index="0"><span class="cap-in" id="cap40in" style="font-size: 96px"><span class="cap-w" id="cap40w0">ঐতিহাসিক</span> <span class="cap-w" id="cap40w1">প্রমাণ</span></span></div>
+    <div id="cap41" class="clip cap-group" data-start="43.489" data-duration="0.571" data-track-index="0"><span class="cap-in" id="cap41in" style="font-size: 96px"><span class="cap-w" id="cap41w0">নেই।</span></span></div>
+    <div id="cap42" class="clip cap-group" data-start="44.270" data-duration="0.700" data-track-index="0"><span class="cap-in" id="cap42in" style="font-size: 96px"><span class="cap-w" id="cap42w0">কারণ</span></span></div>
+    <div id="cap43" class="clip cap-group" data-start="44.970" data-duration="0.720" data-track-index="0"><span class="cap-in" id="cap43in" style="font-size: 96px"><span class="cap-w" id="cap43w0">আলু</span> <span class="cap-w" id="cap43w1">ভারতীয়</span></span></div>
+    <div id="cap44" class="clip cap-group" data-start="45.690" data-duration="1.152" data-track-index="0"><span class="cap-in" id="cap44in" style="font-size: 96px"><span class="cap-w" id="cap44w0">উপমহাদেশে</span> <span class="cap-w" id="cap44w1">এসেছে</span></span></div>
+    <div id="cap45" class="clip cap-group" data-start="46.842" data-duration="1.296" data-track-index="0"><span class="cap-in" id="cap45in" style="font-size: 96px"><span class="cap-w" id="cap45w0">ইউরোপীয়</span> <span class="cap-w" id="cap45w1">বণিকদের</span></span></div>
+    <div id="cap46" class="clip cap-group" data-start="48.138" data-duration="0.692" data-track-index="0"><span class="cap-in" id="cap46in" style="font-size: 96px"><span class="cap-w" id="cap46w0">মাধ্যমে,</span></span></div>
+    <div id="cap47" class="clip cap-group" data-start="49.010" data-duration="0.800" data-track-index="0"><span class="cap-in" id="cap47in" style="font-size: 96px"><span class="cap-w" id="cap47w0">বহু</span> <span class="cap-w" id="cap47w1">পরে।</span></span></div>
+    <div id="cap48" class="clip cap-group" data-start="50.020" data-duration="1.108" data-track-index="0"><span class="cap-in" id="cap48in" style="font-size: 96px"><span class="cap-w" id="cap48w0">তাই</span> <span class="cap-w" id="cap48w1">ফুচকার</span> <span class="cap-w" id="cap48w2">আসল</span></span></div>
+    <div id="cap49" class="clip cap-group" data-start="51.128" data-duration="0.949" data-track-index="0"><span class="cap-in" id="cap49in" style="font-size: 96px"><span class="cap-w" id="cap49w0">জন্মস্থান</span> <span class="cap-w" id="cap49w1">আজও</span></span></div>
+    <div id="cap50" class="clip cap-group" data-start="52.077" data-duration="1.108" data-track-index="0"><span class="cap-in" id="cap50in" style="font-size: 96px"><span class="cap-w" id="cap50w0">নিশ্চিতভাবে</span> <span class="cap-w" id="cap50w1">জানা</span></span></div>
+    <div id="cap51" class="clip cap-group" data-start="53.185" data-duration="0.735" data-track-index="0"><span class="cap-in" id="cap51in" style="font-size: 96px"><span class="cap-w" id="cap51w0">যায়নি।</span></span></div>
+    <div id="cap52" class="clip cap-group" data-start="54.110" data-duration="0.991" data-track-index="0"><span class="cap-in" id="cap52in" style="font-size: 96px"><span class="cap-w" id="cap52w0">তবে</span> <span class="cap-w" id="cap52w1">সময়ের</span> <span class="cap-w" id="cap52w2">সঙ্গে</span></span></div>
+    <div id="cap53" class="clip cap-group" data-start="55.101" data-duration="0.991" data-track-index="0"><span class="cap-in" id="cap53in" style="font-size: 96px"><span class="cap-w" id="cap53w0">সঙ্গে</span> <span class="cap-w" id="cap53w1">এই</span> <span class="cap-w" id="cap53w2">খাবার</span></span></div>
+    <div id="cap54" class="clip cap-group" data-start="56.092" data-duration="0.708" data-track-index="0"><span class="cap-in" id="cap54in" style="font-size: 96px"><span class="cap-w" id="cap54w0">ছড়িয়ে</span> <span class="cap-w" id="cap54w1">পড়ে</span></span></div>
+    <div id="cap55" class="clip cap-group" data-start="56.800" data-duration="1.110" data-track-index="0"><span class="cap-in" id="cap55in" style="font-size: 96px"><span class="cap-w" id="cap55w0">বিভিন্ন</span> <span class="cap-w" id="cap55w1">অঞ্চলে।</span></span></div>
+    <div id="cap56" class="clip cap-group" data-start="58.030" data-duration="1.009" data-track-index="0"><span class="cap-in" id="cap56in" style="font-size: 96px"><span class="cap-w" id="cap56w0">আর</span> <span class="cap-w" id="cap56w1">প্রতিটি</span> <span class="cap-w" id="cap56w2">অঞ্চল</span></span></div>
+    <div id="cap57" class="clip cap-group" data-start="59.039" data-duration="1.008" data-track-index="0"><span class="cap-in" id="cap57in" style="font-size: 96px"><span class="cap-w" id="cap57w0">নিজের</span> <span class="cap-w" id="cap57w1">মতো</span> <span class="cap-w" id="cap57w2">করে</span></span></div>
+    <div id="cap58" class="clip cap-group" data-start="60.047" data-duration="0.577" data-track-index="0"><span class="cap-in" id="cap58in" style="font-size: 96px"><span class="cap-w" id="cap58w0">বদলে</span> <span class="cap-w" id="cap58w1">নেয়</span></span></div>
+    <div id="cap59" class="clip cap-group" data-start="60.624" data-duration="0.836" data-track-index="0"><span class="cap-in" id="cap59in" style="font-size: 96px"><span class="cap-w" id="cap59w0">এর</span> <span class="cap-w" id="cap59w1">স্বাদ।</span></span></div>
+    <div id="cap60" class="clip cap-group" data-start="61.700" data-duration="1.218" data-track-index="0"><span class="cap-in" id="cap60in" style="font-size: 96px"><span class="cap-w" id="cap60w0">বাংলায়</span> <span class="cap-w" id="cap60w1">এসে</span> <span class="cap-w" id="cap60w2">এটি</span></span></div>
+    <div id="cap61" class="clip cap-group" data-start="62.918" data-duration="1.218" data-track-index="0"><span class="cap-in" id="cap61in" style="font-size: 96px"><span class="cap-w" id="cap61w0">পরিচিত</span> <span class="cap-w" id="cap61w1">হয়</span> <span class="cap-w" id="cap61w2">ফুচকা</span></span></div>
+    <div id="cap62" class="clip cap-group" data-start="64.136" data-duration="1.304" data-track-index="0"><span class="cap-in" id="cap62in" style="font-size: 96px"><span class="cap-w" id="cap62w0">বা</span> <span class="cap-w" id="cap62w1">পুচকা</span> <span class="cap-w" id="cap62w2">নামে।</span></span></div>
+    <div id="cap63" class="clip cap-group" data-start="65.620" data-duration="1.050" data-track-index="0"><span class="cap-in" id="cap63in" style="font-size: 96px"><span class="cap-w" id="cap63w0">এখানকার</span> <span class="cap-w" id="cap63w1">ফুচকার</span></span></div>
+    <div id="cap64" class="clip cap-group" data-start="66.670" data-duration="0.860" data-track-index="0"><span class="cap-in" id="cap64in" style="font-size: 96px"><span class="cap-w" id="cap64w0">বিশেষত্ব</span> <span class="cap-w" id="cap64w1">কী?</span></span></div>
+    <div id="cap65" class="clip cap-group" data-start="67.750" data-duration="1.837" data-track-index="0"><span class="cap-in" id="cap65in" style="font-size: 96px"><span class="cap-w" id="cap65w0">মচমচে</span> <span class="cap-w" id="cap65w1">পুরির</span> <span class="cap-w" id="cap65w2">ভেতরে</span></span></div>
+    <div id="cap66" class="clip cap-group" data-start="69.587" data-duration="1.430" data-track-index="0"><span class="cap-in" id="cap66in" style="font-size: 96px"><span class="cap-w" id="cap66w0">আলু,</span> <span class="cap-w" id="cap66w1">ছোলা,</span> <span class="cap-w" id="cap66w2">পেঁয়াজ,</span></span></div>
+    <div id="cap67" class="clip cap-group" data-start="71.017" data-duration="1.893" data-track-index="0"><span class="cap-in" id="cap67in" style="font-size: 96px"><span class="cap-w" id="cap67w0">কাঁচামরিচ</span> <span class="cap-w" id="cap67w1">আর</span> <span class="cap-w" id="cap67w2">মসলা।</span></span></div>
+    <div id="cap68" class="clip cap-group" data-start="73.050" data-duration="0.960" data-track-index="0"><span class="cap-in" id="cap68in" style="font-size: 96px"><span class="cap-w" id="cap68w0">আর</span> <span class="cap-w" id="cap68w1">সবশেষে</span> <span class="cap-w" id="cap68w2">টক</span></span></div>
+    <div id="cap69" class="clip cap-group" data-start="74.010" data-duration="1.220" data-track-index="0"><span class="cap-in" id="cap69in" style="font-size: 96px"><span class="cap-w" id="cap69w0">তেঁতুলের</span> <span class="cap-w" id="cap69w1">পানি!</span></span></div>
+    <div id="cap70" class="clip cap-group" data-start="75.440" data-duration="0.897" data-track-index="0"><span class="cap-in" id="cap70in" style="font-size: 96px"><span class="cap-w" id="cap70w0">অন্যদিকে</span> <span class="cap-w" id="cap70w1">উত্তর</span></span></div>
+    <div id="cap71" class="clip cap-group" data-start="76.337" data-duration="1.345" data-track-index="0"><span class="cap-in" id="cap71in" style="font-size: 96px"><span class="cap-w" id="cap71w0">ভারতের</span> <span class="cap-w" id="cap71w1">অনেক</span> <span class="cap-w" id="cap71w2">জায়গায়</span></span></div>
+    <div id="cap72" class="clip cap-group" data-start="77.682" data-duration="1.196" data-track-index="0"><span class="cap-in" id="cap72in" style="font-size: 96px"><span class="cap-w" id="cap72w0">পানিপুরিতে</span> <span class="cap-w" id="cap72w1">ব্যবহার</span></span></div>
+    <div id="cap73" class="clip cap-group" data-start="78.878" data-duration="0.896" data-track-index="0"><span class="cap-in" id="cap73in" style="font-size: 96px"><span class="cap-w" id="cap73w0">করা</span> <span class="cap-w" id="cap73w1">হয়</span> <span class="cap-w" id="cap73w2">পুদিনা</span></span></div>
+    <div id="cap74" class="clip cap-group" data-start="79.774" data-duration="0.598" data-track-index="0"><span class="cap-in" id="cap74in" style="font-size: 96px"><span class="cap-w" id="cap74w0">ও</span> <span class="cap-w" id="cap74w1">মসলার</span></span></div>
+    <div id="cap75" class="clip cap-group" data-start="80.372" data-duration="0.858" data-track-index="0"><span class="cap-in" id="cap75in" style="font-size: 96px"><span class="cap-w" id="cap75w0">ঝাল</span> <span class="cap-w" id="cap75w1">পানি।</span></span></div>
+    <div id="cap76" class="clip cap-group" data-start="81.390" data-duration="0.860" data-track-index="0"><span class="cap-in" id="cap76in" style="font-size: 96px"><span class="cap-w" id="cap76w0">অর্থাৎ,</span> <span class="cap-w" id="cap76w1">একই</span></span></div>
+    <div id="cap77" class="clip cap-group" data-start="82.250" data-duration="0.690" data-track-index="0"><span class="cap-in" id="cap77in" style="font-size: 96px"><span class="cap-w" id="cap77w0">খাবার...</span></span></div>
+    <div id="cap78" class="clip cap-group" data-start="82.990" data-duration="1.004" data-track-index="0"><span class="cap-in" id="cap78in" style="font-size: 96px"><span class="cap-w" id="cap78w0">কিন্তু</span> <span class="cap-w" id="cap78w1">অঞ্চলভেদে</span></span></div>
+    <div id="cap79" class="clip cap-group" data-start="83.994" data-duration="1.096" data-track-index="0"><span class="cap-in" id="cap79in" style="font-size: 96px"><span class="cap-w" id="cap79w0">স্বাদ</span> <span class="cap-w" id="cap79w1">আলাদা!</span></span></div>
+    <div id="cap80" class="clip cap-group" data-start="85.500" data-duration="0.755" data-track-index="0"><span class="cap-in" id="cap80in" style="font-size: 96px"><span class="cap-w" id="cap80w0">এবার</span> <span class="cap-w" id="cap80w1">আসি</span></span></div>
+    <div id="cap81" class="clip cap-group" data-start="86.255" data-duration="1.015" data-track-index="0"><span class="cap-in" id="cap81in" style="font-size: 96px"><span class="cap-w" id="cap81w0">চটপটির</span> <span class="cap-w" id="cap81w1">গল্পে।</span></span></div>
+    <div id="cap82" class="clip cap-group" data-start="87.530" data-duration="0.976" data-track-index="0"><span class="cap-in" id="cap82in" style="font-size: 96px"><span class="cap-w" id="cap82w0">চটপটির</span> <span class="cap-w" id="cap82w1">নির্দিষ্ট</span></span></div>
+    <div id="cap83" class="clip cap-group" data-start="88.506" data-duration="1.139" data-track-index="0"><span class="cap-in" id="cap83in" style="font-size: 96px"><span class="cap-w" id="cap83w0">উৎপত্তির</span> <span class="cap-w" id="cap83w1">সাল</span> <span class="cap-w" id="cap83w2">বা</span></span></div>
+    <div id="cap84" class="clip cap-group" data-start="89.645" data-duration="0.814" data-track-index="0"><span class="cap-in" id="cap84in" style="font-size: 96px"><span class="cap-w" id="cap84w0">জায়গা</span> <span class="cap-w" id="cap84w1">জানা</span></span></div>
+    <div id="cap85" class="clip cap-group" data-start="90.459" data-duration="0.911" data-track-index="0"><span class="cap-in" id="cap85in" style="font-size: 96px"><span class="cap-w" id="cap85w0">না</span> <span class="cap-w" id="cap85w1">গেলেও,</span></span></div>
+    <div id="cap86" class="clip cap-group" data-start="91.460" data-duration="1.526" data-track-index="0"><span class="cap-in" id="cap86in" style="font-size: 96px"><span class="cap-w" id="cap86w0">এটি</span> <span class="cap-w" id="cap86w1">বাংলাদেশের</span> <span class="cap-w" id="cap86w2">শহুরে</span></span></div>
+    <div id="cap87" class="clip cap-group" data-start="92.986" data-duration="1.068" data-track-index="0"><span class="cap-in" id="cap87in" style="font-size: 96px"><span class="cap-w" id="cap87w0">স্ট্রিট</span> <span class="cap-w" id="cap87w1">ফুড</span> <span class="cap-w" id="cap87w2">সংস্কৃতির</span></span></div>
+    <div id="cap88" class="clip cap-group" data-start="94.054" data-duration="0.763" data-track-index="0"><span class="cap-in" id="cap88in" style="font-size: 96px"><span class="cap-w" id="cap88w0">খুব</span> <span class="cap-w" id="cap88w1">পরিচিত</span></span></div>
+    <div id="cap89" class="clip cap-group" data-start="94.817" data-duration="1.023" data-track-index="0"><span class="cap-in" id="cap89in" style="font-size: 96px"><span class="cap-w" id="cap89w0">একটি</span> <span class="cap-w" id="cap89w1">অংশ।</span></span></div>
+    <div id="cap90" class="clip cap-group" data-start="95.970" data-duration="1.230" data-track-index="0"><span class="cap-in" id="cap90in" style="font-size: 96px"><span class="cap-w" id="cap90w0">সেদ্ধ</span> <span class="cap-w" id="cap90w1">মটর,</span></span></div>
+    <div id="cap91" class="clip cap-group" data-start="97.200" data-duration="1.189" data-track-index="0"><span class="cap-in" id="cap91in" style="font-size: 96px"><span class="cap-w" id="cap91w0">আলু,</span> <span class="cap-w" id="cap91w1">পেঁয়াজ,</span></span></div>
+    <div id="cap92" class="clip cap-group" data-start="98.389" data-duration="1.211" data-track-index="0"><span class="cap-in" id="cap92in" style="font-size: 96px"><span class="cap-w" id="cap92w0">কাঁচামরিচ,</span></span></div>
+    <div id="cap93" class="clip cap-group" data-start="99.610" data-duration="1.589" data-track-index="0"><span class="cap-in" id="cap93in" style="font-size: 96px"><span class="cap-w" id="cap93w0">ধনেপাতা,</span> <span class="cap-w" id="cap93w1">মসলা</span> <span class="cap-w" id="cap93w2">আর</span></span></div>
+    <div id="cap94" class="clip cap-group" data-start="101.199" data-duration="1.651" data-track-index="0"><span class="cap-in" id="cap94in" style="font-size: 96px"><span class="cap-w" id="cap94w0">টক</span> <span class="cap-w" id="cap94w1">তেঁতুলের</span> <span class="cap-w" id="cap94w2">মিশ্রণ।</span></span></div>
+    <div id="cap95" class="clip cap-group" data-start="103.040" data-duration="1.270" data-track-index="0"><span class="cap-in" id="cap95in" style="font-size: 96px"><span class="cap-w" id="cap95w0">উপরে</span> <span class="cap-w" id="cap95w1">ডিম</span> <span class="cap-w" id="cap95w2">কুচি</span></span></div>
+    <div id="cap96" class="clip cap-group" data-start="104.330" data-duration="1.210" data-track-index="0"><span class="cap-in" id="cap96in" style="font-size: 96px"><span class="cap-w" id="cap96w0">আর</span> <span class="cap-w" id="cap96w1">ভাঙা</span> <span class="cap-w" id="cap96w2">ফুচকা!</span></span></div>
+    <div id="cap97" class="clip cap-group" data-start="105.740" data-duration="0.746" data-track-index="0"><span class="cap-in" id="cap97in" style="font-size: 96px"><span class="cap-w" id="cap97w0">এই</span> <span class="cap-w" id="cap97w1">সাধারণ</span></span></div>
+    <div id="cap98" class="clip cap-group" data-start="106.486" data-duration="0.747" data-track-index="0"><span class="cap-in" id="cap98in" style="font-size: 96px"><span class="cap-w" id="cap98w0">উপকরণগুলো</span></span></div>
+    <div id="cap99" class="clip cap-group" data-start="107.233" data-duration="1.194" data-track-index="0"><span class="cap-in" id="cap99in" style="font-size: 96px"><span class="cap-w" id="cap99w0">একসঙ্গে</span> <span class="cap-w" id="cap99w1">মিশেই</span> <span class="cap-w" id="cap99w2">তৈরি</span></span></div>
+    <div id="cap100" class="clip cap-group" data-start="108.427" data-duration="0.896" data-track-index="0"><span class="cap-in" id="cap100in" style="font-size: 96px"><span class="cap-w" id="cap100w0">করে</span> <span class="cap-w" id="cap100w1">অসাধারণ</span></span></div>
+    <div id="cap101" class="clip cap-group" data-start="109.323" data-duration="0.857" data-track-index="0"><span class="cap-in" id="cap101in" style="font-size: 96px"><span class="cap-w" id="cap101w0">এক</span> <span class="cap-w" id="cap101w1">স্বাদ।</span></span></div>
+    <div id="cap102" class="clip cap-group" data-start="110.430" data-duration="0.570" data-track-index="0"><span class="cap-in" id="cap102in" style="font-size: 96px"><span class="cap-w" id="cap102w0">আর</span> <span class="cap-w" id="cap102w1">মজার</span></span></div>
+    <div id="cap103" class="clip cap-group" data-start="111.000" data-duration="0.830" data-track-index="0"><span class="cap-in" id="cap103in" style="font-size: 96px"><span class="cap-w" id="cap103w0">বিষয়</span> <span class="cap-w" id="cap103w1">হলো,</span></span></div>
+    <div id="cap104" class="clip cap-group" data-start="111.900" data-duration="1.332" data-track-index="0"><span class="cap-in" id="cap104in" style="font-size: 96px"><span class="cap-w" id="cap104w0">ফুচকা</span> <span class="cap-w" id="cap104w1">আর</span> <span class="cap-w" id="cap104w2">চটপটি</span></span></div>
+    <div id="cap105" class="clip cap-group" data-start="113.232" data-duration="0.666" data-track-index="0"><span class="cap-in" id="cap105in" style="font-size: 96px"><span class="cap-w" id="cap105w0">যেন</span> <span class="cap-w" id="cap105w1">একে</span></span></div>
+    <div id="cap106" class="clip cap-group" data-start="113.898" data-duration="1.092" data-track-index="0"><span class="cap-in" id="cap106in" style="font-size: 96px"><span class="cap-w" id="cap106w0">অপরের</span> <span class="cap-w" id="cap106w1">সঙ্গী।</span></span></div>
+    <div id="cap107" class="clip cap-group" data-start="115.190" data-duration="0.965" data-track-index="0"><span class="cap-in" id="cap107in" style="font-size: 96px"><span class="cap-w" id="cap107w0">স্কুল-কলেজের</span></span></div>
+    <div id="cap108" class="clip cap-group" data-start="116.155" data-duration="1.350" data-track-index="0"><span class="cap-in" id="cap108in" style="font-size: 96px"><span class="cap-w" id="cap108w0">সামনে,</span> <span class="cap-w" id="cap108w1">পার্কে</span> <span class="cap-w" id="cap108w2">কিংবা</span></span></div>
+    <div id="cap109" class="clip cap-group" data-start="117.505" data-duration="1.225" data-track-index="0"><span class="cap-in" id="cap109in" style="font-size: 96px"><span class="cap-w" id="cap109w0">রাস্তার</span> <span class="cap-w" id="cap109w1">মোড়ে—</span></span></div>
+    <div id="cap110" class="clip cap-group" data-start="118.820" data-duration="1.260" data-track-index="0"><span class="cap-in" id="cap110in" style="font-size: 96px"><span class="cap-w" id="cap110w0">দুটো</span> <span class="cap-w" id="cap110w1">খাবারই</span> <span class="cap-w" id="cap110w2">জমিয়ে</span></span></div>
+    <div id="cap111" class="clip cap-group" data-start="120.080" data-duration="0.820" data-track-index="0"><span class="cap-in" id="cap111in" style="font-size: 96px"><span class="cap-w" id="cap111w0">তোলে</span> <span class="cap-w" id="cap111w1">আড্ডা।</span></span></div>
+    <div id="cap112" class="clip cap-group" data-start="121.130" data-duration="1.191" data-track-index="0"><span class="cap-in" id="cap112in" style="font-size: 96px"><span class="cap-w" id="cap112w0">আসলে</span> <span class="cap-w" id="cap112w1">ফুচকা</span> <span class="cap-w" id="cap112w2">আর</span></span></div>
+    <div id="cap113" class="clip cap-group" data-start="122.321" data-duration="0.744" data-track-index="0"><span class="cap-in" id="cap113in" style="font-size: 96px"><span class="cap-w" id="cap113w0">চটপটি</span> <span class="cap-w" id="cap113w1">শুধু</span></span></div>
+    <div id="cap114" class="clip cap-group" data-start="123.065" data-duration="0.855" data-track-index="0"><span class="cap-in" id="cap114in" style="font-size: 96px"><span class="cap-w" id="cap114w0">খাবার</span> <span class="cap-w" id="cap114w1">নয়।</span></span></div>
+    <div id="cap115" class="clip cap-group" data-start="124.070" data-duration="0.893" data-track-index="0"><span class="cap-in" id="cap115in" style="font-size: 96px"><span class="cap-w" id="cap115w0">বন্ধুদের</span> <span class="cap-w" id="cap115w1">সঙ্গে</span></span></div>
+    <div id="cap116" class="clip cap-group" data-start="124.963" data-duration="1.072" data-track-index="0"><span class="cap-in" id="cap116in" style="font-size: 96px"><span class="cap-w" id="cap116w0">আড্ডা,</span> <span class="cap-w" id="cap116w1">বিকেলের</span></span></div>
+    <div id="cap117" class="clip cap-group" data-start="126.035" data-duration="0.975" data-track-index="0"><span class="cap-in" id="cap117in" style="font-size: 96px"><span class="cap-w" id="cap117w0">ঘোরাঘুরি,</span></span></div>
+    <div id="cap118" class="clip cap-group" data-start="127.060" data-duration="0.933" data-track-index="0"><span class="cap-in" id="cap118in" style="font-size: 96px"><span class="cap-w" id="cap118w0">আর</span> <span class="cap-w" id="cap118w1">ছোট</span> <span class="cap-w" id="cap118w2">ছোট</span></span></div>
+    <div id="cap119" class="clip cap-group" data-start="127.993" data-duration="1.037" data-track-index="0"><span class="cap-in" id="cap119in" style="font-size: 96px"><span class="cap-w" id="cap119w0">আনন্দের</span> <span class="cap-w" id="cap119w1">স্মৃতি।</span></span></div>
+    <div id="cap120" class="clip cap-group" data-start="129.240" data-duration="0.766" data-track-index="0"><span class="cap-in" id="cap120in" style="font-size: 96px"><span class="cap-w" id="cap120w0">তাই</span> <span class="cap-w" id="cap120w1">পরের</span> <span class="cap-w" id="cap120w2">বার</span></span></div>
+    <div id="cap121" class="clip cap-group" data-start="130.006" data-duration="0.893" data-track-index="0"><span class="cap-in" id="cap121in" style="font-size: 96px"><span class="cap-w" id="cap121w0">ফুচকা</span> <span class="cap-w" id="cap121w1">খেতে</span> <span class="cap-w" id="cap121w2">গেলে</span></span></div>
+    <div id="cap122" class="clip cap-group" data-start="130.899" data-duration="0.771" data-track-index="0"><span class="cap-in" id="cap122in" style="font-size: 96px"><span class="cap-w" id="cap122w0">মনে</span> <span class="cap-w" id="cap122w1">রেখো...</span></span></div>
+    <div id="cap123" class="clip cap-group" data-start="131.770" data-duration="1.153" data-track-index="0"><span class="cap-in" id="cap123in" style="font-size: 96px"><span class="cap-w" id="cap123w0">এই</span> <span class="cap-w" id="cap123w1">ছোট্ট</span> <span class="cap-w" id="cap123w2">মচমচে</span></span></div>
+    <div id="cap124" class="clip cap-group" data-start="132.923" data-duration="1.647" data-track-index="0"><span class="cap-in" id="cap124in" style="font-size: 96px"><span class="cap-w" id="cap124w0">পুরির</span> <span class="cap-w" id="cap124w1">পেছনেও</span> <span class="cap-w" id="cap124w2">লুকিয়ে</span></span></div>
+    <div id="cap125" class="clip cap-group" data-start="134.570" data-duration="1.153" data-track-index="0"><span class="cap-in" id="cap125in" style="font-size: 96px"><span class="cap-w" id="cap125w0">আছে</span> <span class="cap-w" id="cap125w1">এক</span> <span class="cap-w" id="cap125w2">বিশাল</span></span></div>
+    <div id="cap126" class="clip cap-group" data-start="135.723" data-duration="1.152" data-track-index="0"><span class="cap-in" id="cap126in" style="font-size: 96px"><span class="cap-w" id="cap126w0">খাবারের</span> <span class="cap-w" id="cap126w1">সংস্কৃতির</span></span></div>
+    <div id="cap127" class="clip cap-group" data-start="136.875" data-duration="0.425" data-track-index="0"><span class="cap-in" id="cap127in" style="font-size: 96px"><span class="cap-w" id="cap127w0">গল্প।</span></span></div>
+    <div id="cap128" class="clip cap-group" data-start="137.530" data-duration="0.900" data-track-index="0"><span class="cap-in" id="cap128in" style="font-size: 96px"><span class="cap-w" id="cap128w0">তুমি</span> <span class="cap-w" id="cap128w1">কোন</span> <span class="cap-w" id="cap128w2">দলে?</span></span></div>
+    <div id="cap129" class="clip cap-group" data-start="138.570" data-duration="1.660" data-track-index="0"><span class="cap-in" id="cap129in" style="font-size: 96px"><span class="cap-w" id="cap129w0">ফুচকা,</span> <span class="cap-w" id="cap129w1">নাকি</span> <span class="cap-w" id="cap129w2">চটপটি?</span></span></div>
+    <div id="cap130" class="clip cap-group" data-start="140.260" data-duration="1.150" data-track-index="0"><span class="cap-in" id="cap130in" style="font-size: 96px"><span class="cap-w" id="cap130w0">কমেন্টে</span> <span class="cap-w" id="cap130w1">জানাও!</span></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const grp = (sel, s, e) => {
+      tl.fromTo(sel, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.1, ease: "back.out(2)" }, s);
+      tl.to(sel, { opacity: 0, duration: 0.06, ease: "power2.in" }, e - 0.06);
+      tl.set(sel, { opacity: 0 }, e);
+    };
+    const word = (sel, s, e) => {
+      tl.set(sel, { color: "#ffd24a" }, s);
+      tl.fromTo(sel, { scale: 1 }, { scale: 1.1, duration: 0.07, ease: "power2.out" }, s);
+      tl.to(sel, { scale: 1, duration: 0.08, ease: "power2.in" }, Math.max(s + 0.07, e - 0.08));
+      tl.set(sel, { color: "#fff8ea" }, e);
+    };
+    grp("#cap0in", 0.150, 1.505);
+    word("#cap0w0", 0.150, 0.702);
+    word("#cap0w1", 0.702, 1.264);
+    word("#cap0w2", 1.264, 1.505);
+    grp("#cap1in", 1.505, 2.628);
+    word("#cap1w0", 1.545, 1.825);
+    word("#cap1w1", 1.825, 2.106);
+    word("#cap1w2", 2.106, 2.628);
+    grp("#cap2in", 2.628, 3.590);
+    word("#cap2w0", 2.668, 2.949);
+    word("#cap2w1", 2.949, 3.370);
+    grp("#cap3in", 3.920, 4.760);
+    word("#cap3w0", 3.960, 4.540);
+    grp("#cap4in", 5.050, 5.955);
+    word("#cap4w0", 5.090, 5.349);
+    word("#cap4w1", 5.349, 5.866);
+    word("#cap4w2", 5.866, 5.955);
+    grp("#cap5in", 5.955, 6.473);
+    word("#cap5w0", 5.995, 6.254);
+    word("#cap5w1", 6.254, 6.473);
+    grp("#cap6in", 6.473, 7.250);
+    word("#cap6w0", 6.513, 6.771);
+    word("#cap6w1", 6.771, 7.030);
+    grp("#cap7in", 7.490, 8.460);
+    word("#cap7w0", 7.530, 7.814);
+    word("#cap7w1", 7.814, 8.098);
+    word("#cap7w2", 8.098, 8.240);
+    grp("#cap8in", 8.610, 9.606);
+    word("#cap8w0", 8.650, 8.934);
+    word("#cap8w1", 8.934, 9.361);
+    word("#cap8w2", 9.361, 9.606);
+    grp("#cap9in", 9.606, 10.459);
+    word("#cap9w0", 9.646, 10.072);
+    word("#cap9w1", 10.072, 10.459);
+    grp("#cap10in", 10.459, 11.430);
+    word("#cap10w0", 10.499, 10.926);
+    word("#cap10w1", 10.926, 11.210);
+    grp("#cap11in", 11.720, 12.845);
+    word("#cap11w0", 11.760, 12.242);
+    word("#cap11w1", 12.242, 12.845);
+    grp("#cap12in", 12.845, 14.230);
+    word("#cap12w0", 12.885, 13.367);
+    word("#cap12w1", 13.367, 14.010);
+    grp("#cap13in", 14.250, 15.490);
+    word("#cap13w0", 14.290, 14.617);
+    word("#cap13w1", 14.617, 14.943);
+    word("#cap13w2", 14.943, 15.270);
+    grp("#cap14in", 15.780, 16.440);
+    word("#cap14w0", 15.820, 16.315);
+    word("#cap14w1", 16.315, 16.440);
+    grp("#cap15in", 16.440, 17.030);
+    word("#cap15w0", 16.480, 16.810);
+    grp("#cap16in", 17.230, 17.878);
+    word("#cap16w0", 17.270, 17.756);
+    word("#cap16w1", 17.756, 17.878);
+    grp("#cap17in", 17.878, 19.110);
+    word("#cap17w0", 17.918, 18.404);
+    word("#cap17w1", 18.404, 18.890);
+    grp("#cap18in", 19.610, 21.051);
+    word("#cap18w0", 19.650, 20.082);
+    word("#cap18w1", 20.082, 20.659);
+    word("#cap18w2", 20.659, 21.051);
+    grp("#cap19in", 21.051, 22.204);
+    word("#cap19w0", 21.091, 21.379);
+    word("#cap19w1", 21.379, 21.956);
+    word("#cap19w2", 21.956, 22.204);
+    grp("#cap20in", 22.204, 23.069);
+    word("#cap20w0", 22.244, 22.532);
+    word("#cap20w1", 22.532, 22.821);
+    word("#cap20w2", 22.821, 23.069);
+    grp("#cap21in", 23.069, 24.222);
+    word("#cap21w0", 23.109, 23.685);
+    word("#cap21w1", 23.685, 24.222);
+    grp("#cap22in", 24.222, 24.770);
+    word("#cap22w0", 24.262, 24.550);
+    grp("#cap23in", 25.090, 26.366);
+    word("#cap23w0", 25.130, 25.414);
+    word("#cap23w1", 25.414, 25.981);
+    word("#cap23w2", 25.981, 26.366);
+    grp("#cap24in", 26.366, 27.075);
+    word("#cap24w0", 26.406, 26.689);
+    word("#cap24w1", 26.689, 27.075);
+    grp("#cap25in", 27.075, 27.760);
+    word("#cap25w0", 27.115, 27.398);
+    word("#cap25w1", 27.398, 27.540);
+    grp("#cap26in", 27.960, 28.720);
+    word("#cap26w0", 28.000, 28.250);
+    word("#cap26w1", 28.250, 28.500);
+    grp("#cap27in", 28.820, 29.940);
+    word("#cap27w0", 28.860, 29.280);
+    word("#cap27w1", 29.280, 29.560);
+    word("#cap27w2", 29.560, 29.940);
+    grp("#cap28in", 29.940, 31.060);
+    word("#cap28w0", 29.980, 30.260);
+    word("#cap28w1", 30.260, 30.540);
+    word("#cap28w2", 30.540, 31.060);
+    grp("#cap29in", 31.060, 32.020);
+    word("#cap29w0", 31.100, 31.380);
+    word("#cap29w1", 31.380, 31.800);
+    grp("#cap30in", 32.170, 33.353);
+    word("#cap30w0", 32.210, 32.604);
+    word("#cap30w1", 32.604, 32.999);
+    word("#cap30w2", 32.999, 33.353);
+    grp("#cap31in", 33.353, 34.270);
+    word("#cap31w0", 33.393, 33.656);
+    word("#cap31w1", 33.656, 33.919);
+    word("#cap31w2", 33.919, 34.050);
+    grp("#cap32in", 34.340, 35.562);
+    word("#cap32w0", 34.380, 35.144);
+    word("#cap32w1", 35.144, 35.562);
+    grp("#cap33in", 35.562, 36.479);
+    word("#cap33w0", 35.602, 35.908);
+    word("#cap33w1", 35.908, 36.213);
+    word("#cap33w2", 36.213, 36.479);
+    grp("#cap34in", 36.479, 37.853);
+    word("#cap34w0", 36.519, 36.977);
+    word("#cap34w1", 36.977, 37.282);
+    word("#cap34w2", 37.282, 37.853);
+    grp("#cap35in", 37.853, 39.030);
+    word("#cap35w0", 37.893, 38.199);
+    word("#cap35w1", 38.199, 38.810);
+    grp("#cap36in", 39.240, 39.791);
+    word("#cap36w0", 39.280, 39.556);
+    word("#cap36w1", 39.556, 39.791);
+    grp("#cap37in", 39.791, 40.740);
+    word("#cap37w0", 39.831, 40.244);
+    word("#cap37w1", 40.244, 40.520);
+    grp("#cap38in", 40.850, 41.782);
+    word("#cap38w0", 40.890, 41.201);
+    word("#cap38w1", 41.201, 41.511);
+    word("#cap38w2", 41.511, 41.782);
+    grp("#cap39in", 41.782, 42.403);
+    word("#cap39w0", 41.822, 42.403);
+    grp("#cap40in", 42.403, 43.489);
+    word("#cap40w0", 42.443, 43.219);
+    word("#cap40w1", 43.219, 43.489);
+    grp("#cap41in", 43.489, 44.060);
+    word("#cap41w0", 43.529, 43.840);
+    grp("#cap42in", 44.270, 44.970);
+    word("#cap42w0", 44.310, 44.800);
+    grp("#cap43in", 44.970, 45.690);
+    word("#cap43w0", 45.010, 45.298);
+    word("#cap43w1", 45.298, 45.690);
+    grp("#cap44in", 45.690, 46.842);
+    word("#cap44w0", 45.730, 46.450);
+    word("#cap44w1", 46.450, 46.842);
+    grp("#cap45in", 46.842, 48.138);
+    word("#cap45w0", 46.882, 47.602);
+    word("#cap45w1", 47.602, 48.138);
+    grp("#cap46in", 48.138, 48.830);
+    word("#cap46w0", 48.178, 48.610);
+    grp("#cap47in", 49.010, 49.810);
+    word("#cap47w0", 49.050, 49.320);
+    word("#cap47w1", 49.320, 49.590);
+    grp("#cap48in", 50.020, 51.128);
+    word("#cap48w0", 50.060, 50.377);
+    word("#cap48w1", 50.377, 50.851);
+    word("#cap48w2", 50.851, 51.128);
+    grp("#cap49in", 51.128, 52.077);
+    word("#cap49w0", 51.168, 51.643);
+    word("#cap49w1", 51.643, 52.077);
+    grp("#cap50in", 52.077, 53.185);
+    word("#cap50w0", 52.117, 52.909);
+    word("#cap50w1", 52.909, 53.185);
+    grp("#cap51in", 53.185, 53.920);
+    word("#cap51w0", 53.225, 53.700);
+    grp("#cap52in", 54.110, 55.101);
+    word("#cap52w0", 54.150, 54.433);
+    word("#cap52w1", 54.433, 54.858);
+    word("#cap52w2", 54.858, 55.101);
+    grp("#cap53in", 55.101, 56.092);
+    word("#cap53w0", 55.141, 55.424);
+    word("#cap53w1", 55.424, 55.708);
+    word("#cap53w2", 55.708, 56.092);
+    grp("#cap54in", 56.092, 56.800);
+    word("#cap54w0", 56.132, 56.557);
+    word("#cap54w1", 56.557, 56.800);
+    grp("#cap55in", 56.800, 57.910);
+    word("#cap55w0", 56.840, 57.265);
+    word("#cap55w1", 57.265, 57.690);
+    grp("#cap56in", 58.030, 59.039);
+    word("#cap56w0", 58.070, 58.358);
+    word("#cap56w1", 58.358, 58.790);
+    word("#cap56w2", 58.790, 59.039);
+    grp("#cap57in", 59.039, 60.047);
+    word("#cap57w0", 59.079, 59.511);
+    word("#cap57w1", 59.511, 59.799);
+    word("#cap57w2", 59.799, 60.047);
+    grp("#cap58in", 60.047, 60.624);
+    word("#cap58w0", 60.087, 60.375);
+    word("#cap58w1", 60.375, 60.624);
+    grp("#cap59in", 60.624, 61.460);
+    word("#cap59w0", 60.664, 60.952);
+    word("#cap59w1", 60.952, 61.240);
+    grp("#cap60in", 61.700, 62.918);
+    word("#cap60w0", 61.740, 62.262);
+    word("#cap60w1", 62.262, 62.610);
+    word("#cap60w2", 62.610, 62.918);
+    grp("#cap61in", 62.918, 64.136);
+    word("#cap61w0", 62.958, 63.480);
+    word("#cap61w1", 63.480, 63.654);
+    word("#cap61w2", 63.654, 64.136);
+    grp("#cap62in", 64.136, 65.440);
+    word("#cap62w0", 64.176, 64.350);
+    word("#cap62w1", 64.350, 64.872);
+    word("#cap62w2", 64.872, 65.220);
+    grp("#cap63in", 65.620, 66.670);
+    word("#cap63w0", 65.660, 66.260);
+    word("#cap63w1", 66.260, 66.670);
+    grp("#cap64in", 66.670, 67.530);
+    word("#cap64w0", 66.710, 67.160);
+    word("#cap64w1", 67.160, 67.310);
+    grp("#cap65in", 67.750, 69.587);
+    word("#cap65w0", 67.790, 68.403);
+    word("#cap65w1", 68.403, 69.015);
+    word("#cap65w2", 69.015, 69.587);
+    grp("#cap66in", 69.587, 71.017);
+    word("#cap66w0", 69.627, 70.036);
+    word("#cap66w1", 70.036, 70.444);
+    word("#cap66w2", 70.444, 71.017);
+    grp("#cap67in", 71.017, 72.910);
+    word("#cap67w0", 71.057, 71.873);
+    word("#cap67w1", 71.873, 72.282);
+    word("#cap67w2", 72.282, 72.690);
+    grp("#cap68in", 73.050, 74.010);
+    word("#cap68w0", 73.090, 73.410);
+    word("#cap68w1", 73.410, 73.890);
+    word("#cap68w2", 73.890, 74.010);
+    grp("#cap69in", 74.010, 75.230);
+    word("#cap69w0", 74.050, 74.690);
+    word("#cap69w1", 74.690, 75.010);
+    grp("#cap70in", 75.440, 76.337);
+    word("#cap70w0", 75.480, 76.078);
+    word("#cap70w1", 76.078, 76.337);
+    grp("#cap71in", 76.337, 77.682);
+    word("#cap71w0", 76.377, 76.825);
+    word("#cap71w1", 76.825, 77.274);
+    word("#cap71w2", 77.274, 77.682);
+    grp("#cap72in", 77.682, 78.878);
+    word("#cap72w0", 77.722, 78.469);
+    word("#cap72w1", 78.469, 78.878);
+    grp("#cap73in", 78.878, 79.774);
+    word("#cap73w0", 78.918, 79.216);
+    word("#cap73w1", 79.216, 79.366);
+    word("#cap73w2", 79.366, 79.774);
+    grp("#cap74in", 79.774, 80.372);
+    word("#cap74w0", 79.814, 79.964);
+    word("#cap74w1", 79.964, 80.372);
+    grp("#cap75in", 80.372, 81.230);
+    word("#cap75w0", 80.412, 80.711);
+    word("#cap75w1", 80.711, 81.010);
+    grp("#cap76in", 81.390, 82.250);
+    word("#cap76w0", 81.430, 81.860);
+    word("#cap76w1", 81.860, 82.250);
+    grp("#cap77in", 82.250, 82.940);
+    word("#cap77w0", 82.290, 82.720);
+    grp("#cap78in", 82.990, 83.994);
+    word("#cap78w0", 83.030, 83.365);
+    word("#cap78w1", 83.365, 83.994);
+    grp("#cap79in", 83.994, 85.090);
+    word("#cap79w0", 84.034, 84.368);
+    word("#cap79w1", 84.368, 84.870);
+    grp("#cap80in", 85.500, 86.255);
+    word("#cap80w0", 85.540, 85.993);
+    word("#cap80w1", 85.993, 86.255);
+    grp("#cap81in", 86.255, 87.270);
+    word("#cap81w0", 86.295, 86.748);
+    word("#cap81w1", 86.748, 87.050);
+    grp("#cap82in", 87.530, 88.506);
+    word("#cap82w0", 87.570, 88.058);
+    word("#cap82w1", 88.058, 88.506);
+    grp("#cap83in", 88.506, 89.645);
+    word("#cap83w0", 88.546, 89.197);
+    word("#cap83w1", 89.197, 89.523);
+    word("#cap83w2", 89.523, 89.645);
+    grp("#cap84in", 89.645, 90.459);
+    word("#cap84w0", 89.685, 90.174);
+    word("#cap84w1", 90.174, 90.459);
+    grp("#cap85in", 90.459, 91.370);
+    word("#cap85w0", 90.499, 90.662);
+    word("#cap85w1", 90.662, 91.150);
+    grp("#cap86in", 91.460, 92.986);
+    word("#cap86w0", 91.500, 91.805);
+    word("#cap86w1", 91.805, 92.568);
+    word("#cap86w2", 92.568, 92.986);
+    grp("#cap87in", 92.986, 94.054);
+    word("#cap87w0", 93.026, 93.331);
+    word("#cap87w1", 93.331, 93.636);
+    word("#cap87w2", 93.636, 94.054);
+    grp("#cap88in", 94.054, 94.817);
+    word("#cap88w0", 94.094, 94.399);
+    word("#cap88w1", 94.399, 94.817);
+    grp("#cap89in", 94.817, 95.840);
+    word("#cap89w0", 94.857, 95.315);
+    word("#cap89w1", 95.315, 95.620);
+    grp("#cap90in", 95.970, 97.200);
+    word("#cap90w0", 96.010, 96.495);
+    word("#cap90w1", 96.495, 96.980);
+    grp("#cap91in", 97.200, 98.389);
+    word("#cap91w0", 97.240, 97.716);
+    word("#cap91w1", 97.716, 98.389);
+    grp("#cap92in", 98.389, 99.600);
+    word("#cap92w0", 98.429, 99.380);
+    grp("#cap93in", 99.610, 101.199);
+    word("#cap93w0", 99.650, 100.445);
+    word("#cap93w1", 100.445, 100.842);
+    word("#cap93w2", 100.842, 101.199);
+    grp("#cap94in", 101.199, 102.850);
+    word("#cap94w0", 101.239, 101.438);
+    word("#cap94w1", 101.438, 102.233);
+    word("#cap94w2", 102.233, 102.630);
+    grp("#cap95in", 103.040, 104.310);
+    word("#cap95w0", 103.080, 103.513);
+    word("#cap95w1", 103.513, 103.801);
+    word("#cap95w2", 103.801, 104.090);
+    grp("#cap96in", 104.330, 105.540);
+    word("#cap96w0", 104.370, 104.641);
+    word("#cap96w1", 104.641, 104.913);
+    word("#cap96w2", 104.913, 105.320);
+    grp("#cap97in", 105.740, 106.486);
+    word("#cap97w0", 105.780, 106.079);
+    word("#cap97w1", 106.079, 106.486);
+    grp("#cap98in", 106.486, 107.233);
+    word("#cap98w0", 106.526, 107.233);
+    grp("#cap99in", 107.233, 108.427);
+    word("#cap99w0", 107.273, 107.721);
+    word("#cap99w1", 107.721, 108.169);
+    word("#cap99w2", 108.169, 108.427);
+    grp("#cap100in", 108.427, 109.323);
+    word("#cap100w0", 108.467, 108.766);
+    word("#cap100w1", 108.766, 109.323);
+    grp("#cap101in", 109.323, 110.180);
+    word("#cap101w0", 109.363, 109.661);
+    word("#cap101w1", 109.661, 109.960);
+    grp("#cap102in", 110.430, 111.000);
+    word("#cap102w0", 110.470, 110.755);
+    word("#cap102w1", 110.755, 111.000);
+    grp("#cap103in", 111.000, 111.830);
+    word("#cap103w0", 111.040, 111.325);
+    word("#cap103w1", 111.325, 111.610);
+    grp("#cap104in", 111.900, 113.232);
+    word("#cap104w0", 111.940, 112.439);
+    word("#cap104w1", 112.439, 112.772);
+    word("#cap104w2", 112.772, 113.232);
+    grp("#cap105in", 113.232, 113.898);
+    word("#cap105w0", 113.272, 113.605);
+    word("#cap105w1", 113.605, 113.898);
+    grp("#cap106in", 113.898, 114.990);
+    word("#cap106w0", 113.938, 114.437);
+    word("#cap106w1", 114.437, 114.770);
+    grp("#cap107in", 115.190, 116.155);
+    word("#cap107w0", 115.230, 116.155);
+    grp("#cap108in", 116.155, 117.505);
+    word("#cap108w0", 116.195, 116.774);
+    word("#cap108w1", 116.774, 117.159);
+    word("#cap108w2", 117.159, 117.505);
+    grp("#cap109in", 117.505, 118.730);
+    word("#cap109w0", 117.545, 118.124);
+    word("#cap109w1", 118.124, 118.510);
+    grp("#cap110in", 118.820, 120.080);
+    word("#cap110w0", 118.860, 119.140);
+    word("#cap110w1", 119.140, 119.700);
+    word("#cap110w2", 119.700, 120.080);
+    grp("#cap111in", 120.080, 120.900);
+    word("#cap111w0", 120.120, 120.400);
+    word("#cap111w1", 120.400, 120.680);
+    grp("#cap112in", 121.130, 122.321);
+    word("#cap112w0", 121.170, 121.616);
+    word("#cap112w1", 121.616, 122.063);
+    word("#cap112w2", 122.063, 122.321);
+    grp("#cap113in", 122.321, 123.065);
+    word("#cap113w0", 122.361, 122.807);
+    word("#cap113w1", 122.807, 123.065);
+    grp("#cap114in", 123.065, 123.920);
+    word("#cap114w0", 123.105, 123.551);
+    word("#cap114w1", 123.551, 123.700);
+    grp("#cap115in", 124.070, 124.963);
+    word("#cap115w0", 124.110, 124.646);
+    word("#cap115w1", 124.646, 124.963);
+    grp("#cap116in", 124.963, 126.035);
+    word("#cap116w0", 125.003, 125.361);
+    word("#cap116w1", 125.361, 126.035);
+    grp("#cap117in", 126.035, 127.010);
+    word("#cap117w0", 126.075, 126.790);
+    grp("#cap118in", 127.060, 127.993);
+    word("#cap118w0", 127.100, 127.411);
+    word("#cap118w1", 127.411, 127.722);
+    word("#cap118w2", 127.722, 127.993);
+    grp("#cap119in", 127.993, 129.030);
+    word("#cap119w0", 128.033, 128.499);
+    word("#cap119w1", 128.499, 128.810);
+    grp("#cap120in", 129.240, 130.006);
+    word("#cap120w0", 129.280, 129.535);
+    word("#cap120w1", 129.535, 129.791);
+    word("#cap120w2", 129.791, 130.006);
+    grp("#cap121in", 130.006, 130.899);
+    word("#cap121w0", 130.046, 130.429);
+    word("#cap121w1", 130.429, 130.684);
+    word("#cap121w2", 130.684, 130.899);
+    grp("#cap122in", 130.899, 131.670);
+    word("#cap122w0", 130.939, 131.195);
+    word("#cap122w1", 131.195, 131.450);
+    grp("#cap123in", 131.770, 132.923);
+    word("#cap123w0", 131.810, 132.139);
+    word("#cap123w1", 132.139, 132.469);
+    word("#cap123w2", 132.469, 132.923);
+    grp("#cap124in", 132.923, 134.570);
+    word("#cap124w0", 132.963, 133.457);
+    word("#cap124w1", 133.457, 134.116);
+    word("#cap124w2", 134.116, 134.570);
+    grp("#cap125in", 134.570, 135.723);
+    word("#cap125w0", 134.610, 134.939);
+    word("#cap125w1", 134.939, 135.268);
+    word("#cap125w2", 135.268, 135.723);
+    grp("#cap126in", 135.723, 136.875);
+    word("#cap126w0", 135.763, 136.421);
+    word("#cap126w1", 136.421, 136.875);
+    grp("#cap127in", 136.875, 137.300);
+    word("#cap127w0", 136.915, 137.080);
+    grp("#cap128in", 137.530, 138.430);
+    word("#cap128w0", 137.570, 137.783);
+    word("#cap128w1", 137.783, 137.997);
+    word("#cap128w2", 137.997, 138.210);
+    grp("#cap129in", 138.570, 140.230);
+    word("#cap129w0", 138.610, 139.135);
+    word("#cap129w1", 139.135, 139.485);
+    word("#cap129w2", 139.485, 140.010);
+    grp("#cap130in", 140.260, 141.410);
+    word("#cap130w0", 140.300, 140.800);
+    word("#cap130w1", 140.800, 141.300);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

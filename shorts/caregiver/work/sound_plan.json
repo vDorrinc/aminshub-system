@@ -1,0 +1,27 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [{"start": 5.9, "end": 6.6, "why": "silence before the hook payoff 'দরজাটাই বন্ধ!'"}],
+ "music": [
+  {"label": "A hook (tension, dark pad)", "start": 0.0, "end": 14.7, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.0, "xfade": 2.0},
+  {"label": "B intro + UK (informational pulse)", "start": 14.7, "end": 78.8, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C Japan (smooth ambient)", "start": 78.8, "end": 129.5, "file": "event_horizon.mp3", "src_in": 100.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "D course + Europe (informational pulse)", "start": 129.5, "end": 198.9, "file": "level.mp3", "src_in": 70.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "E checklist + outro (warm)", "start": 198.9, "end": 243.069, "file": "event_horizon.mp3", "src_in": 30.0, "fade_in": 2.5, "xfade": 0.0}
+ ],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 6.6, "rel_lu": -12, "why": "red block: 'দরজাটাই বন্ধ!'"},
+  {"name": "trans_small_sweep", "at": 31.66, "rel_lu": -17, "why": "UK chapter title"},
+  {"name": "acc_short_bass_hit", "at": 74.15, "rel_lu": -13, "why": "red block: old or false info"},
+  {"name": "trans_small_sweep", "at": 78.94, "rel_lu": -17, "why": "Japan chapter title"},
+  {"name": "acc_deep_impact", "at": 96.15, "rel_lu": -13, "why": "red block: no shortcut"},
+  {"name": "trans_small_sweep", "at": 129.58, "rel_lu": -17, "why": "course chapter title"},
+  {"name": "acc_short_bass_hit", "at": 153.15, "rel_lu": -13, "why": "red block: no guarantee"},
+  {"name": "trans_air_woosh", "at": 175.7, "rel_lu": -17, "why": "Europe chapter title"},
+  {"name": "acc_short_bass_hit", "at": 181.05, "rel_lu": -13, "why": "red block: no single visa"},
+  {"name": "foley_page_turn", "at": 199.05, "rel_lu": -16, "why": "checklist clipboard lands"}
+ ],
+ "music_eq": "highpass=f=90,equalizer=f=180:t=q:w=1:g=-3,equalizer=f=2800:t=q:w=1.2:g=-4"
+}

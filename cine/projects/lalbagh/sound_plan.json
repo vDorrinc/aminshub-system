@@ -1,0 +1,32 @@
+{
+ "voice": "C:/Meftahul Amin/shorts/lalbagh/voice.mp3",
+ "voice_in": 0.0, "voice_out": 267.729, "tail": 0.6,
+ "out": "C:/Meftahul Amin/cine/projects/lalbagh/work/audio",
+ "music_dir": "C:/Meftahul Amin/shorts/nz/music",
+ "music_under_voice_lu": 22, "music_gap_lift_db": 5, "music_end_fade": 1.4,
+ "music": [
+  {"label": "A night legend, tunnel rumour, turn, title, four questions (dark curious pad)", "start": 0.0, "end": 52.1, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.0, "xfade": 1.4},
+  {"label": "B documented Mughal history: Azam, Shaista Khan, Pari Bibi, the three buildings (warm ambient)", "start": 51.9, "end": 158.7, "file": "event_horizon.mp3", "src_in": 10.0, "fade_in": 1.6, "xfade": 1.4},
+  {"label": "C tunnel legends vs excavation, 1857 (mystery returns)", "start": 158.5, "end": 216.2, "file": "nebula.mp3", "src_in": 85.0, "fade_in": 1.2, "xfade": 0.8},
+  {"label": "D payoff (Kella Aurangabad), verdict, CTA (resolution)", "start": 216.3, "end": 268.33, "file": "level.mp3", "src_in": 10.0, "fade_in": 1.2, "xfade": 0.0}
+ ],
+ "music_dropouts": [
+  {"start": 100.9, "end": 101.35, "why": "hush before '১৬৮৪… হঠাৎ পরী বিবি মারা যান' (the turn of the story)"},
+  {"start": 215.85, "end": 216.35, "why": "hush before the payoff fact 'কেল্লা আওরঙ্গাবাদ'"}
+ ],
+ "ambience": [
+  {"name": "amb_wind_hum", "start": 0.0, "end": 22.0, "rel_lu": -27, "fade": 1.5, "why": "night air under the moonlit-tomb hook; gone when the turn starts"}
+ ],
+ "sfx": [
+  {"name": "acc_heartbeat_impact", "at": 6.5, "rel_lu": -14, "max_len": 2.0, "fade_out": 0.5, "why": "'কবর' lands in vermilion: the hook's single accent"},
+  {"name": "trans_air_woosh", "at": 7.25, "rel_lu": -19, "max_len": 1.0, "why": "paper transition: hearsay card rises over the wall"},
+  {"name": "acc_reverse_impact", "at": 33.85, "rel_lu": -16, "align": "hit", "max_len": 2.5, "fade_out": 0.6, "why": "'কেন?' resolves into the title card"},
+  {"name": "acc_deep_impact", "at": 101.35, "rel_lu": -14, "max_len": 2.5, "fade_out": 0.8, "why": "১৬৮৪ after the hush: Pari Bibi's death"},
+  {"name": "acc_short_bass_hit", "at": 109.6, "rel_lu": -17, "max_len": 1.0, "why": "'কাজ বন্ধ' stamp hits the frame"},
+  {"name": "foley_page_turn", "at": 118.75, "rel_lu": -16, "why": "paper transition to the historians' dispute note"},
+  {"name": "trans_windy_swoosh", "at": 158.4, "rel_lu": -19, "max_len": 1.2, "why": "lamp-out into the tunnel sketch map"},
+  {"name": "foley_page_turn", "at": 182.25, "rel_lu": -17, "why": "map sheet returns for 'no proof'"},
+  {"name": "acc_heartbeat_impact", "at": 208.15, "rel_lu": -16, "max_len": 2.0, "fade_out": 0.5, "why": "'সংঘর্ষ' (1857 clash)"},
+  {"name": "acc_riser_short", "at": 223.35, "rel_lu": -17, "align": "hit", "max_len": 3.0, "why": "rise into the plaque 'কেল্লা আওরঙ্গাবাদ' (payoff)"}
+ ]
+}

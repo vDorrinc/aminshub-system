@@ -1,0 +1,181 @@
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/000.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/001.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/002.png'
+duration 1.771838
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/003.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/004.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/005.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/006.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/007.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/008.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/009.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/010.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/011.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/012.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/013.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/014.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/015.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/016.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/017.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/018.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/019.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/020.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/021.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/022.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/023.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/024.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/025.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/026.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/027.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/028.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/029.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/030.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/031.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/032.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/033.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/034.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/035.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/036.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/037.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/038.png'
+duration 1.771838
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/039.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/040.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/041.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/042.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/043.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/044.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/045.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/046.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/047.png'
+duration 1.771838
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/048.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/049.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/050.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/051.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/052.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/053.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/054.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/055.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/056.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/057.png'
+duration 2.214798
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/058.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/059.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/060.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/061.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/062.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/063.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/064.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/065.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/066.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/067.png'
+duration 1.771838
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/068.png'
+duration 1.771838
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/069.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/070.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/071.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/072.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/073.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/074.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/075.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/076.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/077.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/078.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/079.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/080.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/081.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/082.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/083.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/084.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/085.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/086.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/087.png'
+duration 2.657757
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/088.png'
+duration 3.100717
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/089.png'
+duration 0.885919
+file 'C:/Meftahul Amin/youtube/desh-deulia/captioned/089.png'

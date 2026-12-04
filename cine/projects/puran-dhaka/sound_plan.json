@@ -1,0 +1,32 @@
+{
+ "voice": "C:/Meftahul Amin/shorts/puran-dhaka/voice.mp3",
+ "voice_in": 0.0, "voice_out": 285.884, "tail": 0.6,
+ "out": "C:/Meftahul Amin/cine/projects/puran-dhaka/work/audio",
+ "music_dir": "C:/Meftahul Amin/shorts/nz/music",
+ "music_under_voice_lu": 22, "music_gap_lift_db": 5, "music_end_fade": 1.4,
+ "music": [
+  {"label": "A hook: one lane, 400 years, why 'puran'? title (curious pad)", "start": 0.0, "end": 30.5, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.0, "xfade": 1.4},
+  {"label": "B documented history: Binat Bibi, 1610, trade mahallas, katras (warm ambient)", "start": 30.3, "end": 131.9, "file": "event_horizon.mp3", "src_in": 10.0, "fade_in": 1.6, "xfade": 0.6},
+  {"label": "C the blow: capital moves to Murshidabad (tension)", "start": 131.87, "end": 150.3, "file": "nebula.mp3", "src_in": 85.0, "fade_in": 0.8, "xfade": 1.2},
+  {"label": "D trade city: Armenians, Nawabs, food (warm again)", "start": 150.1, "end": 215.5, "file": "event_horizon.mp3", "src_in": 120.0, "fade_in": 1.4, "xfade": 0.6},
+  {"label": "E the answer: 1905, Ramna, city grows north, 'puran', CTA (resolution)", "start": 215.47, "end": 286.484, "file": "level.mp3", "src_in": 10.0, "fade_in": 1.2, "xfade": 0.0}
+ ],
+ "music_dropouts": [
+  {"start": 131.35, "end": 131.87, "why": "hush before 'কিন্তু তারপর গল্পে আসে একটা ধাক্কা' (the turn)"},
+  {"start": 214.95, "end": 215.47, "why": "hush before 'তো এবার সেই প্রশ্নের উত্তর' (the payoff)"}
+ ],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_heartbeat_impact", "at": 17.55, "rel_lu": -16, "max_len": 2.0, "fade_out": 0.5, "why": "'পুরান' lands in vermilion: the hook question"},
+  {"name": "foley_page_turn", "at": 19.2, "rel_lu": -17, "why": "paper transition to Rennell's map"},
+  {"name": "acc_reverse_impact", "at": 24.85, "rel_lu": -16, "align": "hit", "max_len": 2.5, "fade_out": 0.6, "why": "title card 'পুরান ঢাকা'"},
+  {"name": "foley_page_turn", "at": 58.95, "rel_lu": -17, "why": "paper transition to the 1456–1610 timeline"},
+  {"name": "acc_short_bass_hit", "at": 64.9, "rel_lu": -18, "max_len": 1.0, "why": "odometer settles on ১৬১০"},
+  {"name": "foley_page_turn", "at": 77.7, "rel_lu": -17, "why": "paper transition to Taylor's 1840 map"},
+  {"name": "acc_deep_impact", "at": 133.05, "rel_lu": -14, "max_len": 2.5, "fade_out": 0.8, "why": "'ধাক্কা' after the hush: the capital leaves"},
+  {"name": "acc_short_bass_hit", "at": 142.6, "rel_lu": -19, "max_len": 1.0, "why": "'সাল নিয়ে মতভেদ' stamp hits the map"},
+  {"name": "acc_short_bass_hit", "at": 199.6, "rel_lu": -19, "max_len": 1.0, "why": "'জনশ্রুতি' stamp on the bakarkhani legend"},
+  {"name": "foley_page_turn", "at": 218.7, "rel_lu": -17, "why": "paper transition to 1905"},
+  {"name": "acc_riser_short", "at": 246.0, "rel_lu": -17, "align": "hit", "max_len": 3.0, "why": "rise into the 'পুরান ঢাকা' label on the old city (payoff)"}
+ ]
+}

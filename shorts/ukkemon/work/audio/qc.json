@@ -1,0 +1,31 @@
+{
+ "duration_s": 505.966,
+ "voice_lufs": -20.9,
+ "music_vs_voice_while_speaking_db": -21.6,
+ "premaster": {
+  "I": -20.9,
+  "LRA": 2.3,
+  "TP": -6.7
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.3,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "longest_silence_s": 0.04,
+ "sfx_events": 11,
+ "ambience_beds": 2,
+ "music_sections": 7,
+ "missing_assets": [],
+ "loudness_by_section": {
+  "A hook + intro (curious, dark pad)": -14.2,
+  "B what is the UK, diversity (informational pulse)": -14.1,
+  "C jobs and pay (smooth ambient)": -14.5,
+  "D cost of living (informational pulse)": -13.9,
+  "E NHS + weather (smooth ambient)": -14.0,
+  "F pros vs cons, reality check (dark pad)": -13.6,
+  "G question + outro (warm)": -13.9
+ }
+}

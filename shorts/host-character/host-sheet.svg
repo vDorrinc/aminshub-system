@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1400 900" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>
+      .ol { stroke:#241a15; stroke-width:5; stroke-linejoin:round; stroke-linecap:round; }
+      .thin { stroke:#241a15; stroke-width:3.5; stroke-linejoin:round; stroke-linecap:round; fill:none; }
+      .skin { fill:#c8926a; }
+      .skinsh { fill:#ab7650; }
+      .hair { fill:#1b1512; }
+      .beard { fill:#2b2420; }
+      .suit { fill:#3a3d44; }
+      .suitlt { fill:#4a4e56; }
+      .suitsh { fill:#2c2f35; }
+      .shirt { fill:#f6f1e4; }
+      .tie { fill:#1f5a43; }
+      .lbl { font-size:24px; fill:#241a15; font-weight:bold; text-anchor:middle; }
+      .sub { font-size:17px; fill:#5b4a3c; text-anchor:middle; font-style:italic; }
+    </style>
+
+    <!-- Head base: ears, broad round face, short swept-up hair, nose, moustache + goatee -->
+    <g id="headbase">
+      <ellipse class="skin ol" cx="-82" cy="12" rx="14" ry="22"/>
+      <ellipse class="skin ol" cx="82" cy="12" rx="14" ry="22"/>
+      <path class="skin ol" d="M-78,-28 C-78,-94 78,-94 78,-28 L78,30 C76,82 38,106 0,106 C-38,106 -76,82 -78,30 Z"/>
+      <!-- cheek / jaw shade -->
+      <path class="skinsh" d="M-74,40 C-66,84 -32,102 0,102 C32,102 66,84 74,40 C62,78 30,92 0,92 C-30,92 -62,78 -74,40 Z" opacity=".5"/>
+      <!-- styled hair: faded sides, textured quiff swept up and across -->
+      <path d="M-80,-18 C-85,-48 -80,-66 -66,-78 L-56,-62 C-68,-52 -72,-36 -74,-18 Z" fill="#4a3c34" stroke="#241a15" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M80,-18 C85,-48 82,-64 72,-76 L60,-62 C68,-52 72,-36 74,-18 Z" fill="#4a3c34" stroke="#241a15" stroke-width="3.5" stroke-linejoin="round"/>
+      <path class="hair ol" d="M-70,-62 C-80,-100 -52,-128 -12,-130 C20,-142 64,-134 80,-106 C90,-88 86,-70 74,-58 C66,-70 50,-76 30,-76 C0,-74 -30,-80 -52,-70 C-60,-66 -66,-64 -70,-62 Z"/>
+      <path d="M-50,-84 C-32,-112 10,-124 52,-114 M-22,-82 C0,-104 36,-108 64,-96 M14,-80 C30,-92 52,-92 68,-82" stroke="#4a3c34" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- nose -->
+      <path class="thin" d="M-4,6 C-12,30 -12,42 0,42 C10,42 12,38 12,34"/>
+      <!-- thin moustache -->
+      <path class="beard" d="M-36,62 C-22,48 22,48 36,62 C20,55 -20,55 -36,62 Z" stroke="#241a15" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- goatee wrapping the chin -->
+      <path class="beard" d="M-36,62 C-40,98 -20,114 0,114 C20,114 40,98 36,62 C32,82 18,90 0,90 C-18,90 -32,82 -36,62 Z" stroke="#241a15" stroke-width="3" stroke-linejoin="round"/>
+      <!-- grey flecks -->
+      <path d="M-14,100 L-12,108 M-4,102 L-3,110 M6,102 L6,110 M15,99 L13,107 M-24,92 L-22,99 M24,92 L22,99" stroke="#a39a90" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Expression: default calm, knowing -->
+    <g id="exp-calm">
+      <ellipse cx="-34" cy="-6" rx="15" ry="11" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <ellipse cx="34" cy="-6" rx="15" ry="11" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <circle cx="-31" cy="-3" r="7.5" fill="#1b1512"/>
+      <circle cx="37" cy="-3" r="7.5" fill="#1b1512"/>
+      <path class="skin" d="M-51,-7 C-51,-22 -17,-22 -17,-7 Z"/>
+      <path class="skin" d="M17,-7 C17,-22 51,-22 51,-7 Z"/>
+      <path class="thin" d="M-50,-7 L-18,-7 M18,-7 L50,-7" stroke-width="4.5"/>
+      <path class="thin" stroke-width="9" d="M-56,-30 C-44,-36 -26,-34 -16,-28"/>
+      <path class="thin" stroke-width="9" d="M16,-38 C28,-48 44,-48 56,-38"/>
+      <path class="thin" stroke-width="4.5" d="M-18,72 C-4,79 12,78 24,68"/>
+    </g>
+
+    <!-- Expression: warm smile -->
+    <g id="exp-smile">
+      <path class="thin" stroke-width="5" d="M-50,-4 C-42,-16 -26,-16 -18,-4"/>
+      <path class="thin" stroke-width="5" d="M18,-4 C26,-16 42,-16 50,-4"/>
+      <path class="thin" stroke-width="9" d="M-56,-30 C-44,-38 -26,-38 -16,-32"/>
+      <path class="thin" stroke-width="9" d="M16,-32 C26,-38 44,-38 56,-30"/>
+      <path d="M-26,64 C-10,70 10,70 26,64 C22,86 -22,86 -26,64 Z" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <path class="thin" stroke-width="2.5" d="M-22,72 C-8,76 8,76 22,72"/>
+      <path class="thin" stroke-width="3" d="M-58,22 C-54,28 -50,30 -46,30 M58,22 C54,28 50,30 46,30"/>
+    </g>
+
+    <!-- Expression: serious -->
+    <g id="exp-serious">
+      <ellipse cx="-34" cy="-6" rx="15" ry="10" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <ellipse cx="34" cy="-6" rx="15" ry="10" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <circle cx="-32" cy="-4" r="7.5" fill="#1b1512"/>
+      <circle cx="32" cy="-4" r="7.5" fill="#1b1512"/>
+      <path class="skin" d="M-52,-8 C-50,-22 -18,-20 -16,-6 Z"/>
+      <path class="skin" d="M16,-6 C18,-20 50,-22 52,-8 Z"/>
+      <path class="thin" stroke-width="9" d="M-58,-34 C-44,-32 -28,-26 -14,-18"/>
+      <path class="thin" stroke-width="9" d="M14,-18 C28,-26 44,-32 58,-34"/>
+      <path class="thin" stroke-width="4.5" d="M-18,74 C-6,71 8,71 20,74"/>
+    </g>
+
+    <!-- Expression: speaking -->
+    <g id="exp-speaking">
+      <ellipse cx="-34" cy="-6" rx="15" ry="12" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <ellipse cx="34" cy="-6" rx="15" ry="12" fill="#fbf6ea" class="ol" stroke-width="3.5"/>
+      <circle cx="-32" cy="-4" r="7.5" fill="#1b1512"/>
+      <circle cx="36" cy="-4" r="7.5" fill="#1b1512"/>
+      <path class="skin" d="M-51,-9 C-51,-22 -17,-22 -17,-9 Z"/>
+      <path class="skin" d="M17,-9 C17,-22 51,-22 51,-9 Z"/>
+      <path class="thin" d="M-50,-9 L-18,-9 M18,-9 L50,-9" stroke-width="4.5"/>
+      <path class="thin" stroke-width="9" d="M-56,-32 C-44,-38 -26,-36 -16,-30"/>
+      <path class="thin" stroke-width="9" d="M16,-36 C28,-44 44,-44 56,-36"/>
+      <path d="M-18,64 C-6,61 10,61 22,64 C18,86 -12,88 -18,64 Z" fill="#4a1f1c" class="ol" stroke-width="3.5"/>
+      <path d="M-13,66 C-4,64 8,64 17,66 L16,70 C6,68 -4,68 -12,70 Z" fill="#fbf6ea"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="900" fill="#f1e7d2"/>
+  <rect x="18" y="18" width="1364" height="864" fill="none" stroke="#241a15" stroke-width="3" rx="10"/>
+
+  <text x="700" y="68" font-size="36" font-weight="bold" fill="#241a15" text-anchor="middle">HOST CHARACTER SHEET — corporate look</text>
+  <text x="700" y="100" class="sub">Shanto, confident, shob jane — suit-tie, kintu haate lal cha</text>
+
+  <!-- ================= FULL BODY ================= -->
+  <g transform="translate(290,232) scale(0.78)">
+    <ellipse cx="0" cy="742" rx="160" ry="18" fill="#241a15" opacity=".18"/>
+
+    <!-- trousers -->
+    <path class="suit ol" d="M-88,400 L-6,400 L-14,722 L-72,722 Z"/>
+    <path class="suit ol" d="M6,400 L88,400 L72,722 L14,722 Z"/>
+    <path class="thin" stroke-width="3" d="M-44,430 L-44,712 M44,430 L44,712"/>
+    <!-- shoes -->
+    <path class="ol" fill="#1f1a18" d="M-90,722 C-90,708 -8,708 -6,722 C-4,740 -92,740 -90,722 Z"/>
+    <path class="ol" fill="#1f1a18" d="M6,722 C8,708 90,708 90,722 C92,740 4,740 6,722 Z"/>
+
+    <!-- neck -->
+    <path class="skinsh ol" d="M-30,84 L30,84 L32,136 L-32,136 Z"/>
+
+    <!-- left arm (viewer's left), hanging -->
+    <path class="suit ol" d="M-110,142 C-148,156 -154,300 -150,404 L-106,404 C-104,310 -100,230 -96,186 Z"/>
+    <path class="shirt ol" stroke-width="3.5" d="M-150,404 L-106,404 L-106,416 L-150,416 Z"/>
+    <path class="skin ol" d="M-148,416 C-152,452 -138,468 -127,468 C-116,468 -106,452 -108,416 Z"/>
+
+    <!-- jacket body -->
+    <path class="suit ol" d="M-112,140 C-70,118 -34,120 0,132 C34,120 70,118 112,140 C120,240 120,330 116,424 C60,434 -60,434 -116,424 C-120,330 -120,240 -112,140 Z"/>
+    <path class="suitsh" d="M70,150 C100,150 106,160 110,200 C116,290 116,360 113,420 C100,424 90,425 78,426 C86,330 84,240 70,150 Z" opacity=".7"/>
+
+    <!-- shirt V -->
+    <path class="shirt ol" stroke-width="4" d="M-32,120 C-12,134 12,134 32,120 L0,264 Z"/>
+    <!-- tie -->
+    <path class="tie ol" stroke-width="3.5" d="M-10,134 L10,134 L8,152 L-8,152 Z"/>
+    <path class="tie ol" stroke-width="3.5" d="M-8,152 L8,152 L13,236 L0,256 L-13,236 Z"/>
+    <path d="M-6,176 L8,190 M-8,200 L10,216" stroke="#c9a04a" stroke-width="3" fill="none"/>
+    <!-- collar points -->
+    <path class="shirt ol" stroke-width="3.5" d="M-32,120 L-10,134 L-20,156 Z"/>
+    <path class="shirt ol" stroke-width="3.5" d="M32,120 L10,134 L20,156 Z"/>
+    <!-- lapels -->
+    <path class="suitlt ol" stroke-width="4" d="M-34,120 L-68,136 L-54,202 L-34,194 L0,266 Z"/>
+    <path class="suitlt ol" stroke-width="4" d="M34,120 L68,136 L54,202 L34,194 L0,266 Z"/>
+    <!-- buttons -->
+    <circle cx="0" cy="296" r="6" fill="#1f1a18" stroke="#241a15" stroke-width="2.5"/>
+    <circle cx="0" cy="340" r="6" fill="#1f1a18" stroke="#241a15" stroke-width="2.5"/>
+    <path class="thin" stroke-width="3" d="M0,270 L0,428"/>
+    <!-- pocket square -->
+    <path d="M50,214 L60,202 L66,212 L76,204 L80,216 Z" fill="#c9a04a" stroke="#241a15" stroke-width="3" stroke-linejoin="round"/>
+    <path class="thin" stroke-width="3" d="M46,216 L84,216"/>
+    <!-- side pockets -->
+    <path class="thin" stroke-width="3" d="M-92,356 L-44,356 M48,356 L96,356"/>
+
+    <!-- right arm (viewer's right), bent, holding cha -->
+    <path class="suit ol" d="M110,142 C150,158 160,250 150,316 C130,332 98,318 72,304 L78,262 C92,272 106,276 112,272 C110,236 104,198 98,178 Z"/>
+    <path class="shirt ol" stroke-width="3.5" d="M78,262 L72,304 L62,298 L68,258 Z"/>
+    <!-- cha glass -->
+    <path class="ol" stroke-width="3.5" fill="#f6f1e4" fill-opacity=".7" d="M30,222 L66,222 L61,276 L35,276 Z"/>
+    <path fill="#a3421f" d="M33,238 L63,238 L60,273 L36,273 Z"/>
+    <path d="M40,214 C36,204 46,200 42,190 M54,214 C50,204 60,200 56,190" stroke="#8a7a66" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+    <!-- hand gripping glass -->
+    <path class="skin ol" d="M50,250 C68,244 78,252 78,270 C78,290 64,298 52,292 C44,288 44,256 50,250 Z"/>
+    <path class="thin" stroke-width="3" d="M52,262 L68,260 M52,274 L68,273"/>
+
+    <!-- head -->
+    <use xlink:href="#headbase" href="#headbase"/>
+    <use xlink:href="#exp-calm" href="#exp-calm"/>
+  </g>
+  <text x="290" y="858" class="lbl" font-size="20">Front view · charcoal suit, shobuj tie</text>
+
+  <!-- ================= EXPRESSIONS ================= -->
+  <text x="930" y="150" class="lbl" font-size="26">Expressions</text>
+
+  <g transform="translate(770,285) scale(0.85)">
+    <use xlink:href="#headbase" href="#headbase"/><use xlink:href="#exp-calm" href="#exp-calm"/>
+    <text y="152" class="lbl">Shanto (default)</text>
+    <text y="176" class="sub">ek bhuru uthano, halka hashi</text>
+  </g>
+  <g transform="translate(1090,285) scale(0.85)">
+    <use xlink:href="#headbase" href="#headbase"/><use xlink:href="#exp-smile" href="#exp-smile"/>
+    <text y="152" class="lbl">Hashi</text>
+    <text y="176" class="sub">chobir moto khola hashi</text>
+  </g>
+  <g transform="translate(770,580) scale(0.85)">
+    <use xlink:href="#headbase" href="#headbase"/><use xlink:href="#exp-serious" href="#exp-serious"/>
+    <text y="152" class="lbl">Serious</text>
+    <text y="176" class="sub">shesh line er close-up</text>
+  </g>
+  <g transform="translate(1090,580) scale(0.85)">
+    <use xlink:href="#headbase" href="#headbase"/><use xlink:href="#exp-speaking" href="#exp-speaking"/>
+    <text y="152" class="lbl">Kotha bolche</text>
+    <text y="176" class="sub">dialogue er shomoy</text>
+  </g>
+
+  <!-- ================= PALETTE ================= -->
+  <g transform="translate(560,812)">
+    <g stroke="#241a15" stroke-width="3">
+      <rect x="0" y="0" width="70" height="44" fill="#c8926a"/>
+      <rect x="100" y="0" width="70" height="44" fill="#1b1512"/>
+      <rect x="200" y="0" width="70" height="44" fill="#3a3d44"/>
+      <rect x="300" y="0" width="70" height="44" fill="#f6f1e4"/>
+      <rect x="400" y="0" width="70" height="44" fill="#1f5a43"/>
+      <rect x="500" y="0" width="70" height="44" fill="#c9a04a"/>
+      <rect x="600" y="0" width="70" height="44" fill="#a3421f"/>
+    </g>
+    <g font-size="15" fill="#241a15" text-anchor="middle">
+      <text x="35" y="62">skin</text>
+      <text x="135" y="62">chul</text>
+      <text x="235" y="62">suit</text>
+      <text x="335" y="62">shirt</text>
+      <text x="435" y="62">tie</text>
+      <text x="535" y="62">pocket sq.</text>
+      <text x="635" y="62">cha</text>
+    </g>
+  </g>
+</svg>
