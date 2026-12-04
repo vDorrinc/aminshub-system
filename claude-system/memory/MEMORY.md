@@ -12,3 +12,4 @@
 - [Cinematic Editorial system](cinematic-editorial-system.md) — museum/gallery mixed-media engine in cine/cinekit + skill cinematic-editorial; template cine/projects/moslin-sample
 - [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (5 named styles); start production as soon as user picks
 - [Bangla headline font](bangla-headline-font.md) — Li Ador Noirrit Bold for all on-screen text + thumbnails; never redistribute files; cinekit font-load fix
+- [GitHub sync](github-sync.md) — private repo vDorrinc/aminshub-system holds whole system; sync.ps1 -Pull at start, sync.ps1 at end
