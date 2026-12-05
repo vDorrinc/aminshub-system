@@ -14,3 +14,4 @@
 - [Bangla headline font](bangla-headline-font.md) — Li Ador Noirrit Bold for all on-screen text + thumbnails; never redistribute files; cinekit font-load fix
 - [GitHub sync](github-sync.md) — private repo vDorrinc/aminshub-system holds whole system; sync.ps1 -Pull at start, sync.ps1 at end
 - [Neon Explainer style](neon-explainer-style.md) — learned from Barmon Tips ref: dark canvas, lime blur-in keyword captions, node graphs, chapter cards; guide youtube/neon-explainer-style.md
+- [Script-writing system](script-writing-system.md) — learned from Aftab Khan ref: angle first, outline → fact-check → script → review pass; long-form template; guide youtube/script-writing-system.md

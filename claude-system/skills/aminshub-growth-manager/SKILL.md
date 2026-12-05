@@ -67,6 +67,8 @@ Quality, storytelling and retention come before volume.
 **Note:** on 30 Nov 2026 the user had moved the channel to long-form only, at 2 per week. Confirm with the user which cadence applies before building a calendar.
 
 ## 6. Script style
+**Process first:** follow `C:\Meftahul Amin\youtube\script-writing-system.md` for every script (ideas → outline → fact-check → script → read-aloud → review pass → lessons fed back; long-form template with re-hooks every 60–90 s, mid CTA, numbered recap).
+
 Sound like the user explaining something personally, not an AI-written article:
 - Natural conversational Bangladeshi Bangla, simple and familiar words.
 - Natural Bangla–English code-switching, explanatory and empathetic tone.
