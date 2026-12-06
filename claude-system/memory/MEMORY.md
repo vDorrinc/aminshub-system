@@ -16,3 +16,4 @@
 - [Neon Explainer style](neon-explainer-style.md) — learned from Barmon Tips ref: dark canvas, lime blur-in keyword captions, node graphs, chapter cards; guide youtube/neon-explainer-style.md
 - [Script-writing system](script-writing-system.md) — learned from Aftab Khan ref: angle first, outline → fact-check → script → review pass; long-form template; guide youtube/script-writing-system.md
 - [Ferar Ticket series](ferar-ticket-series.md) — 3-ep 2D cartoon drama; each character own ElevenLabs voice (voices.json); multi-voice pipeline; Ep1+Ep2 done
+- [Comment reply rules](comment-reply-rules.md) — facts only, no personal advice, never give phone number, invite to FB page; drafts need approval; post via Studio in Chrome
