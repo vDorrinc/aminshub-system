@@ -1,6 +1,6 @@
 ---
 name: ferar-ticket-series
-description: "Ferar Ticket 3-episode 2D cartoon drama: per-character ElevenLabs voices, multi-voice pipeline, Ep1 done 6 Dec 2026"
+description: "Ferar Ticket 3-episode 2D cartoon drama: per-character ElevenLabs voices, multi-voice pipeline, Ep1+Ep2 done 6 Dec 2026"
 metadata:
   node_type: memory
   type: project
@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-06T00:04:43.994Z
 ---
 
-"ফেরার টিকিট" (shorts/ferar-ticket) is an original 3-episode 2D cartoon story, 16:9 long-form. Ep1 rendered 6 Dec 2026 (5:04); Ep2 and Ep3 still to make.
+"ফেরার টিকিট" (shorts/ferar-ticket) is an original 3-episode 2D cartoon story, 16:9 long-form. Ep1 (5:04) and Ep2 (4:09) rendered 6 Dec 2026; Ep3 still to make. Extra voices: dalalman = Kupjoler Manush, bhai = Aslam Hasib (added with approval).
 
 The user wants **every character in their own voice** (asked 5 Dec 2026). With approval, 5 Bangladeshi-accent library voices were added to the user's ElevenLabs account. The mapping is in `shorts/ferar-ticket/voices.json`: narrator = Amin (cloned), মিতু = Israt, মা = Farzana, হাশেম সাহেব = Rakib, মজনু = Huzaifa, শাওন = Sabbir.
 

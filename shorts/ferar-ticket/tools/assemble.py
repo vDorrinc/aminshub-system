@@ -44,7 +44,7 @@ with wave.open(f'{d}/voice.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2
 N = int(round(t * FPS)); json.dump({'duration': t, 'frames': N, 'scenes': scenes, 'items': items, 'phrases': phrases}, open(f'{d}/work/timing2.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # ---- new -> old frame map, anchored on character positions inside each scene
-old = json.load(open(f'{d}/work/timing.json', encoding='utf-8'))
+old = json.load(open(f'{d}/work/timing.json', encoding='utf-8')) if os.path.exists(f'{d}/work/timing.json') else {'scenes': [{'scene': x['scene'], 'e': x['e'], 'phrases': [q for q in phrases if q['scene'] == x['scene']]} for x in scenes], 'duration': t, 'frames': N}
 def anchors(phl):
     pts = []; c = 0
     for q in phl:
