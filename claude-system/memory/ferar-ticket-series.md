@@ -5,10 +5,10 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
-  modified: 2026-12-06T00:04:43.994Z
+  modified: 2026-12-06T08:27:16.563Z
 ---
 
-"ফেরার টিকিট" (shorts/ferar-ticket) is an original 3-episode 2D cartoon story, 16:9 long-form. Ep1 (5:04) and Ep2 (4:09) rendered 6 Dec 2026; Ep3 still to make. Extra voices: dalalman = Kupjoler Manush, bhai = Aslam Hasib (added with approval).
+"ফেরার টিকিট" (shorts/ferar-ticket) is an original 3-episode 2D cartoon story, 16:9 long-form. Ep1 (5:04) and Ep2 (4:09) rendered 6 Dec 2026; Ep3 still to make. Ep1 uploaded **Private** 6 Dec 2026 (https://youtu.be/mYY6w53jaDE, playlist "ফেরার টিকিট: কার্টুন গল্প"); the user makes it public themself. Upload method: Chrome chunk upload (see youtube/upload-ferar-ticket-ep1.md). Bangla typed into Studio can garble conjuncts, so re-read the description after saving. Extra voices: dalalman = Kupjoler Manush, bhai = Aslam Hasib (added with approval).
 
 The user wants **every character in their own voice** (asked 5 Dec 2026). With approval, 5 Bangladeshi-accent library voices were added to the user's ElevenLabs account. The mapping is in `shorts/ferar-ticket/voices.json`: narrator = Amin (cloned), মিতু = Israt, মা = Farzana, হাশেম সাহেব = Rakib, মজনু = Huzaifa, শাওন = Sabbir.
 

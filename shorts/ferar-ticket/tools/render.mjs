@@ -10,7 +10,7 @@ await new Promise(r => srv.on('listening', r));
 const b = await chromium.launch({ channel: process.env.PW_CHANNEL || 'msedge', args: process.env.SOFT ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] : ['--ignore-gpu-blocklist', '--enable-gpu-rasterization'] });
 const pg = await b.newPage({ viewport: { width: +(process.env.VW||1920), height: +(process.env.VH||1080) } });
 pg.on('console', m => console.log('PAGE', m.text())); pg.on('pageerror', e => console.log('ERR', e.message));
-await pg.goto(`http://localhost:${srv.address().port}/index.html${process.env.HASH||""}`);
+await pg.goto(`http://localhost:${srv.address().port}/${process.env.PAGE||"index.html"}${process.env.HASH||""}`);
 await pg.waitForFunction(() => window.ready || window.err, null, { timeout: 180000 });
 if (await pg.evaluate(() => window.err)) { console.log('page error'); process.exit(1); }
 const t0 = Date.now();
