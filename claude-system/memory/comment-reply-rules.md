@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
-  modified: 2026-12-06T11:18:57.924Z
+  modified: 2026-12-06T11:46:03.941Z
 ---
 
 When replying to viewers' YouTube comments on Amin's Hub (asked 6 Dec 2026):
@@ -19,6 +19,12 @@ When replying to viewers' YouTube comments on Amin's Hub (asked 6 Dec 2026):
 **How to apply:**
 1. Draft the replies in `youtube/comment-replies-<date>.md`.
 2. Get the user's approval before posting. Each reply is a public message posted in the user's name.
-3. vidIQ cannot post replies for this channel (`canReply` false as of 6 Dec 2026), so post through YouTube Studio in Chrome on the Amin's Hub account.
+3. vidIQ cannot post replies for this channel (`canReply` false as of 6 Dec 2026). Post through YouTube Studio in Chrome on the Amin's Hub account (`studio.youtube.com/video/<id>/comments`).
+   - Match comments by @handle, not Bangla text: the য় Unicode differs.
+   - Remove the "Unresponded" chip and use Search for comments that are hidden or far down the list.
+   - Post at most 3 replies per JS run.
+4. Afterwards, re-fetch the comments with vidIQ to confirm each one has exactly one reply.
+
+The first batch of 37 replies was posted on 6 Dec 2026 (see youtube/comment-replies-2026-12-06.md).
 
 Related: [[youtube-growth-manager-role]], [[ferar-ticket-series]].

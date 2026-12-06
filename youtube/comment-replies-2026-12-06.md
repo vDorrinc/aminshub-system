@@ -8,7 +8,13 @@
 
 **Source:** vidIQ comment fetch, newest 50 threads, 6 Dec 2026. Only viewer comments without a channel reply are listed. Each reply below is the exact text to post.
 
-**Not posted yet.** vidIQ cannot post replies for this channel (`canReply: false`), so replies will be posted through YouTube Studio in Chrome after approval.
+**Status: all 37 approved replies were posted on 6 Dec 2026**, after the user approved them. They went out through YouTube Studio in Chrome, because vidIQ has `canReply: false`. A vidIQ re-fetch confirmed exactly one channel reply per comment, with no duplicates. E1 (@MaxedOutWhatIf) was posted too.
+
+How to post them in Studio:
+- Use `studio.youtube.com/video/<id>/comments`.
+- Comments that already have a reply, or that sit far down the list, are hidden by the "Unresponded" filter. Remove that chip and use Search.
+- Match comments by @handle, not Bangla text. The Unicode for য় differs between the page and typed text, so text matching fails.
+- Post at most 3 replies per script run (the JS times out at 45 s).
 
 ---
 
