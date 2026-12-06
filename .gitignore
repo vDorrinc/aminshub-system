@@ -43,3 +43,6 @@ desktop.ini
 # --- leftover caption frames and render logs
 youtube/desh-deulia/captioned/
 *.log
+
+# Lipighor font copies inside projects (never commit)
+**/ador.ttf
