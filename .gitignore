@@ -46,3 +46,6 @@ youtube/desh-deulia/captioned/
 
 # Lipighor font copies inside projects (never commit)
 **/ador.ttf
+
+# Personal CV / job search (user choice: keep out of GitHub)
+career/
