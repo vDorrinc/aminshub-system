@@ -1,17 +1,27 @@
 ---
 name: weekly-cartoon-story-slot
-description: "Every Thursday 6 pm Bangladesh time (12:00 GMT) one cartoon story goes public on Amin's Hub; thumbnail style = bold Bangla text left + red block, characters right"
+description: "Every Friday 3 pm Bangladesh time (09:00 GMT) one cartoon story goes public on Amin's Hub (playlist প্রবাসীর গল্প); thumbnail style = bold Bangla text left + red block, characters right"
 metadata:
   node_type: memory
   type: project
   originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
-  modified: 2026-12-07T23:47:35.027Z
+  modified: 2026-12-08T14:30:40.534Z
 ---
 
-On 7 Dec 2026 the user set a standing weekly slot: **one cartoon story every Thursday at 6:00 PM Bangladesh time**. Studio has no Dhaka zone, so schedule it as **12:00 GMT**.
+On 8 Dec 2026 the user moved the weekly cartoon slot to **every Friday at 3:00 PM Bangladesh time**. Studio has no Dhaka zone, so schedule it as **09:00 GMT**. It replaces the Thursday 6 PM slot set on 7 Dec.
 
-- **First episode:** "মায়ের ৩৭টা ভয়েস মেসেজ" (`shorts/mayer-voice`), scheduled for Thursday 10 Dec 2026.
-- **Style reference:** the user pointed to Bulbul Islam's "জানালার ওপাশের টিভি" (https://www.youtube.com/watch?v=shsa19PxaVc), an 18-minute dialect cartoon story with 1.9M views.
+**Weekly cadence is now 3 videos:**
+- Mon long-form, 09:00 GMT
+- Thu long-form, 09:00 GMT
+- Fri cartoon story, 09:00 GMT
+
+See `youtube/content-calendar-dec-2026.md`.
+
+**Episodes and playlist:**
+- First episode: "মায়ের ৩৭টা ভয়েস মেসেজ" (https://youtu.be/I47hHMm03sY), scheduled Fri 11 Dec 2026.
+- Every story goes in the public playlist **প্রবাসীর গল্প**, created 8 Dec.
+
+**Style reference:** the user pointed to Bulbul Islam's "জানালার ওপাশের টিভি" (https://www.youtube.com/watch?v=shsa19PxaVc), an 18-minute dialect cartoon story with 1.9M views.
 
 **Thumbnail style the user asked for.** It follows a reference image they sent: a garments-girl story.
 - Left side: two or three lines of very bold Bangla text. The first lines are white with a dark outline; the last line is white on a red block.
@@ -22,8 +32,9 @@ On 7 Dec 2026 the user set a standing weekly slot: **one cartoon story every Thu
 **Why:** a fixed weekly time builds returning viewers.
 
 **How to apply:**
-- Have each week's story rendered and uploaded before Thursday.
-- Schedule it for 12:00 GMT Thursday.
+- Have each week's story rendered and uploaded before Friday.
+- Schedule it for 09:00 GMT Friday and add it to the প্রবাসীর গল্প playlist.
 - Approval rules for uploads still apply. The user authorised this schedule in advance, but they still see the final video first if time allows.
+- **ElevenLabs credits:** Creator tier, resets on the 20th of each month. On 8 Dec only 11,812 characters were left. Check `/v1/user/subscription` before writing a script.
 
-Related: [[ferar-ticket-series]], [[bangla-cartoon-video-style]], [[aminshub-master-brief]].
+Related: [[ferar-ticket-series]], [[bangla-cartoon-video-style]], [[aminshub-master-brief]], [[mayer-voice-project]].

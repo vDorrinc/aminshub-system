@@ -35,6 +35,6 @@ cat base.js shots.js > main.js && sed -i "2s/drawHead, CAST }/drawHead, CAST, cu
 - **Edge:** Edge (msedge channel) works from PowerShell.
 - **Bindi:** the rig draws a bindi for `hair: 'bun'`. Set `noDot: true` on Muslim-family characters; the fix is in `ep1/web/rig.js` line 83.
 
-**Status (8 Dec 2026):** uploaded as https://youtu.be/I47hHMm03sY and scheduled for Thu 10 Dec 2026 12:00 GMT. Upload package: `youtube/upload-mayer-37-voice.md`.
+**Status (8 Dec 2026):** uploaded as https://youtu.be/I47hHMm03sY and scheduled for Fri 11 Dec 2026 09:00 GMT (3 PM BD), in playlist প্রবাসীর গল্প. Upload package: `youtube/upload-mayer-37-voice.md`.
 
 Related: [[weekly-cartoon-story-slot]], [[ferar-ticket-series]].

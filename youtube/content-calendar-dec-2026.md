@@ -1,6 +1,19 @@
 # Amin's Hub: content calendar, 1–31 Dec 2026 (long-form only)
 
-**Cadence (user decision, 1 Dec):** 2 long videos a week, Mon and Thu at 9:00 AM GMT (3:00 pm in Bangladesh).
+**Cadence (updated 8 Dec): 3 videos a week**, all at 9:00 AM GMT (3:00 pm in Bangladesh):
+- **Mon:** long-form video (user decision, 1 Dec).
+- **Thu:** long-form video (user decision, 1 Dec).
+- **Fri:** cartoon story, "প্রবাসীর গল্প" playlist (user decision, 8 Dec; this replaces the Thursday 6 pm slot set on 7 Dec).
+
+## Weekly cartoon story: every Friday, 3:00 pm BD (09:00 GMT)
+Style: 2D cartoon on the Ferar Ticket rig, about 6 minutes, with the bold-text-left / red-block thumbnail. Each story gets one ElevenLabs voice per character. **Credits are tight:** 11,812 characters were left on 8 Dec, and the quota resets 20 Dec.
+
+| Date | Story | Status | Voice (TTS) due |
+|---|---|---|---|
+| Fri 11 Dec | মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো | ✅ Scheduled 09:00 GMT (I47hHMm03sY), playlist প্রবাসীর গল্প | Done |
+| Fri 18 Dec | Story #2: topic to pick from `probashi-story-ideas-research.md` | Idea. Keep the script under ~11k characters, or top up credits | Mon 14 Dec |
+| Fri 25 Dec | Story #3 | Idea. Credits reset 20 Dec | Mon 21 Dec |
+| Fri 1 Jan 2027 | Story #4 | Idea | Mon 28 Dec |
 
 **Voice deadline:** record each voice at least 3 days before its slot, so I have time to edit, mix, run QC and set up metadata.
 

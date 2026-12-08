@@ -7,7 +7,7 @@
     - Left: bold text "মায়ের ৩৭টা ভয়েস / শোনা হয়নি… / তারপর যা হলো", with the last line on a red block.
     - Pill label: "প্রবাসীর গল্প".
     - Right: Sohel crying with his phone, the ৩৭ badge, and Ammi sending a voice message.
-- **Schedule:** Thursday 10 Dec 2026, 12:00 GMT (6:00 PM Bangladesh). This is the user's weekly slot: every Thursday, 6 PM BD.
+- **Schedule:** Friday 11 Dec 2026, 09:00 GMT (3:00 PM Bangladesh). Weekly cartoon slot: every Friday, 3 PM BD (changed from Thursday 6 PM on 8 Dec).
 - **Style reference:** Bulbul Islam, "জানালার ওপাশের টিভি" (https://www.youtube.com/watch?v=shsa19PxaVc), 1.94M views, checked 7 Dec 2026.
   - From it we used the pacing (3–8 s cuts), top-banner labels for times and numbers, split screens for contrast, and a comment-CTA ending.
   - We used none of its story, lines or art.
@@ -65,12 +65,12 @@
 - **Altered or synthetic content:** No. It is animated fiction, and the AI voices are credited in the description.
 - **Monetization:** On. Ad suitability: "None of the above".
 - **Pinned comment:** "আপনার ফোনে এখন কয়টা না-শোনা ভয়েস আছে? শুধু সংখ্যাটা লিখুন 👇"
-- **Playlist:** none yet. Making a "প্রবাসীর গল্প" playlist for the weekly slot needs the user's OK.
+- **Playlist:** প্রবাসীর গল্প (created 8 Dec).
 
 ## Status
 - [x] Render (6:08, 1080p)
 - [x] QA
 - [x] Upload: https://youtu.be/I47hHMm03sY (uploaded 8 Dec 2026, title option 1, all settings above applied, checks passed with no issues)
-- [x] Scheduled for Thu 10 Dec 2026, 12:00 PM GMT (6 PM BD)
+- [x] Scheduled for Fri 11 Dec 2026, 09:00 GMT (3 PM BD); moved from Thu 10 Dec on 8 Dec
 - [ ] Pinned comment (needs user OK)
-- [ ] "প্রবাসীর গল্প" playlist (needs user OK)
+- [x] Playlist "প্রবাসীর গল্প" created (public) and video added, 8 Dec

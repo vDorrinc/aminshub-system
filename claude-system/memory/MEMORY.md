@@ -5,7 +5,7 @@
 - [Sound design standard](sound-design-standard.md) — audio follows 3 user skills (sound-engineer, audio-post-production, informational profile): ambient music 20–25 dB under voice, very few SFX, −14 LUFS
 - [Reference style guide](reference-style-guide.md) — 6 reference reels analysed: kinetic word-by-word text, cut-out props, colour blocks (visuals); sound overridden by the informational audio profile; read youtube/reference-style-guide.md
 - [SFX kit](sfx-kit.md) — 17 licensed Mixkit SFX at C:\Meftahul Amin\sfx-kit with loudness index + sfxkit.py helper; use for all SFX, never delete
-- [Amin's Hub master brief](aminshub-master-brief.md) — brief saved as skill aminshub-growth-manager; cadence = long-only 2/week (user choice 1 Dec)
+- [Amin's Hub master brief](aminshub-master-brief.md) — brief saved as skill aminshub-growth-manager; cadence = 3/week: Mon+Thu long + Fri cartoon (8 Dec)
 - [Paper Grid style](paper-grid-style.md) — user-named editing style (grid paper, word-by-word text, photo cards, red blocks); build files in shorts/ukkemon/work
 - [Footage Explainer style](footage-explainer-style.md) — user-named earlier style (Pexels video B-roll, cartoon host green screen, playbook effects, one-line captions); template shorts/bidesh/work/build.py
 - [Story Film style](story-film-style.md) — user-named storytelling style from Reference/story telling.mp4 (period photo scenes, grain, speech bubbles, newspaper props, small centred captions, talking-head CTA)
@@ -18,5 +18,5 @@
 - [Ferar Ticket series](ferar-ticket-series.md) — 3-ep 2D cartoon drama; each character own ElevenLabs voice (voices.json); multi-voice pipeline; Ep1+Ep2 done
 - [Comment reply rules](comment-reply-rules.md) — facts only, no personal advice, never give phone number, invite to FB page; drafts need approval; post via Studio in Chrome
 - [Job search on Indeed](job-search-indeed.md) — eCommerce/Shopify remote part-time ≥£25/hr; CV in career/; approve each application
-- [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Thursday 6 pm BD (12:00 GMT) one cartoon story; bold-text-left thumbnail style
+- [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Friday 3 pm BD (09:00 GMT) one cartoon story, playlist প্রবাসীর গল্প; week = Mon+Thu long + Fri cartoon
 - [Mayer 37 voice project](mayer-voice-project.md) — 6-min cartoon in shorts/mayer-voice; render via PowerShell; rig bindi noDot fix
