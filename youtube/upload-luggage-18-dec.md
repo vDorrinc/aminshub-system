@@ -1,7 +1,7 @@
 # Upload package: ৩২ কেজির লাগেজ (weekly cartoon story #2)
 
 ## Files and schedule
-- **Video:** `shorts/luggage/ep1/out/Luggage-32kg.mp4` (4:40, 1080p, 16:9).
+- **Video:** `shorts/luggage/ep1/out/Luggage-32kg-v2.mp4` (4:40, 1080p, 16:9).
 - **Thumbnail:** `shorts/luggage/ep1/thumb-ep1.jpg` (1280×720). Source: `ep1/web/shots.js` → `drawThumb`.
   - Left: "৩২ কেজির লাগেজে / সবার জিনিস… / নিজের জন্য ছেঁড়া শার্ট" (last line on a red block) and the pill "প্রবাসীর গল্প".
   - Right: Mizan in tears, Abba sewing the shirt by the lantern, and the suitcase.
@@ -58,7 +58,9 @@ Category Film & Animation · Language Bangla · Made for kids: No · Altered or 
 
 ## Status
 - [x] Render + QA (4:40, 1080p, −1.0 dBFS peak, no black/frozen spans except a 0.5 s card hold)
-- [x] Upload: https://youtu.be/cGYOMUc67Tc (8 Dec 2026, title option 1, thumbnail, tags, all settings above; rated "Safe for ads")
+- [x] Upload: https://youtu.be/R0cnkbfu8g0 (8 Dec 2026, title option 1, thumbnail, tags, all settings above; rated "Safe for ads")
 - [x] Scheduled Fri 18 Dec 2026, 09:00 GMT (3 PM BD)
 - [x] Added to playlist প্রবাসীর গল্প
 - [ ] Pinned comment after it goes public (needs user OK)
+
+- [x] 8 Dec: audio remixed (narrator was too quiet; music −18 dB under voice, master −14 LUFS) and re-uploaded; the old upload was deleted with user OK. Current ID is above.

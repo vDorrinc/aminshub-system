@@ -21,4 +21,4 @@
 - [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Friday 3 pm BD (09:00 GMT) one cartoon story, playlist প্রবাসীর গল্প; week = Mon+Thu long + Fri cartoon
 - [Mayer 37 voice project](mayer-voice-project.md) — 6-min cartoon in shorts/mayer-voice; render via PowerShell; rig bindi noDot fix
 - [AI Presenter style](ai-presenter-style.md) — 7th style: AI host Amina talks to camera; bible + lock prompt at shorts/ai-host/character/AMINA.md
-- [Luggage 32kg project](luggage-32kg-project.md) — cartoon #2 cGYOMUc67Tc scheduled Fri 18 Dec; >10MB chunked Studio upload trick
+- [Luggage 32kg project](luggage-32kg-project.md) — cartoon #2 R0cnkbfu8g0 scheduled Fri 18 Dec; >10MB chunked Studio upload trick

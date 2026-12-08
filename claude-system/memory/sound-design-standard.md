@@ -35,4 +35,6 @@ Load all three for any work that creates, edits or replaces video audio. The pro
 - keep the small deliverables (final mix as compressed audio, blueprint, asset list, QC report)
 - still delete frames, stock clips and uncaptioned video copies
 
+**8 Dec 2026 user complaint:** "amin er voice onek kom shona jasse". The cartoon projects (mayer-voice, luggage) had still used the old mix.py (music −6 dB, no master), giving −18 to −20 LUFS with the narrator buried. Fixed with `shorts/luggage/tools/mix2.py`: voice chain + music ducked −18 dB under speech / −11 in gaps + SFX −14, then volume + alimiter to −14 LUFS. **Every cartoon must be mixed with mix2.py, never mix.py.** Both videos were re-uploaded; the old ones were deleted with user OK.
+
 This replaces the older house rule (music at 0.5× voice ≈ −6 dB, no ducking, synthesized SFX from mix.py/audio.py). Related: [[reference-style-guide]], [[editing-effects-playbook]].

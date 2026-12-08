@@ -1,2 +1,0 @@
-PAGE Failed to load resource: the server responded with a status of 404 (Not Found)
-done 2757 frames, 0.14 s/frame

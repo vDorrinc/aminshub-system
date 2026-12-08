@@ -18,7 +18,7 @@ On 8 Dec 2026 the user moved the weekly cartoon slot to **every Friday at 3:00 P
 See `youtube/content-calendar-dec-2026.md`.
 
 **Episodes and playlist:**
-- First episode: "মায়ের ৩৭টা ভয়েস মেসেজ" (https://youtu.be/I47hHMm03sY), scheduled Fri 11 Dec 2026.
+- First episode: "মায়ের ৩৭টা ভয়েস মেসেজ" (https://youtu.be/CplUA3pKVa0), scheduled Fri 11 Dec 2026.
 - Every story goes in the public playlist **প্রবাসীর গল্প**, created 8 Dec.
 
 **Style reference:** the user pointed to Bulbul Islam's "জানালার ওপাশের টিভি" (https://www.youtube.com/watch?v=shsa19PxaVc), an 18-minute dialect cartoon story with 1.9M views.
@@ -37,6 +37,6 @@ See `youtube/content-calendar-dec-2026.md`.
 - Approval rules for uploads still apply. The user authorised this schedule in advance, but they still see the final video first if time allows.
 - **ElevenLabs credits:** Creator tier, resets on the 20th of each month. On 8 Dec only 11,812 characters were left. Check `/v1/user/subscription` before writing a script.
 
-**Done so far:** 11 Dec মায়ের ৩৭টা (I47hHMm03sY); 18 Dec ৩২ কেজির লাগেজ (cGYOMUc67Tc). Next: Fri 25 Dec story #3.
+**Done so far:** 11 Dec মায়ের ৩৭টা (CplUA3pKVa0); 18 Dec ৩২ কেজির লাগেজ (R0cnkbfu8g0). Next: Fri 25 Dec story #3.
 
 Related: [[luggage-32kg-project]], [[ferar-ticket-series]], [[bangla-cartoon-video-style]], [[aminshub-master-brief]], [[mayer-voice-project]].

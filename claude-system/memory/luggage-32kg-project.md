@@ -14,11 +14,13 @@ metadata:
 - Runtime is 4:40, shorter than the 6 minutes planned. The user accepted the script as it was.
 
 **Status:**
-- Uploaded as https://youtu.be/cGYOMUc67Tc.
+- Uploaded as https://youtu.be/R0cnkbfu8g0.
 - Scheduled for Fri 18 Dec 2026, 09:00 GMT.
 - In playlist প্রবাসীর গল্প.
 - Package: `youtube/upload-luggage-18-dec.md`.
 - The pinned comment still needs user OK once the video is public.
+
+**Audio fix (8 Dec):** the first upload used mix.py and the narrator was too quiet. It was remixed with `tools/mix2.py` (−13.8 LUFS) and re-uploaded as R0cnkbfu8g0; the old one was deleted. Use "Reuse details" in the upload dialog to copy metadata from the earlier video.
 
 **Pipeline gotchas:**
 - **Upload:** files over 10 MB can't go through `file_upload` in one call.

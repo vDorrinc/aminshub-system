@@ -1,7 +1,7 @@
 # Upload package: মায়ের ৩৭টা ভয়েস মেসেজ (weekly cartoon story #1)
 
 ## Files and schedule
-- **Video:** `shorts/mayer-voice/ep1/out/Mayer-37-Voice.mp4` (about 6:08, 1080p, 16:9).
+- **Video:** `shorts/mayer-voice/ep1/out/Mayer-37-Voice-v2.mp4` (about 6:08, 1080p, 16:9).
 - **Thumbnail:** `shorts/mayer-voice/ep1/thumb-ep1.jpg` (1280×720). Source: `ep1/web/shots.js` → `drawThumb`.
   - Style: as the user asked, after the garments-girl reference.
     - Left: bold text "মায়ের ৩৭টা ভয়েস / শোনা হয়নি… / তারপর যা হলো", with the last line on a red block.
@@ -70,7 +70,9 @@
 ## Status
 - [x] Render (6:08, 1080p)
 - [x] QA
-- [x] Upload: https://youtu.be/I47hHMm03sY (uploaded 8 Dec 2026, title option 1, all settings above applied, checks passed with no issues)
+- [x] Upload: https://youtu.be/CplUA3pKVa0 (uploaded 8 Dec 2026, title option 1, all settings above applied, checks passed with no issues)
 - [x] Scheduled for Fri 11 Dec 2026, 09:00 GMT (3 PM BD); moved from Thu 10 Dec on 8 Dec
 - [ ] Pinned comment (needs user OK)
 - [x] Playlist "প্রবাসীর গল্প" created (public) and video added, 8 Dec
+
+- [x] 8 Dec: audio remixed (narrator was too quiet; music −18 dB under voice, master −14 LUFS) and re-uploaded; the old upload was deleted with user OK. Current ID is above.
