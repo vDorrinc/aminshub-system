@@ -113,7 +113,8 @@ def main():
           f"[0:a]highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=5:release=80[vo];"
           f"[vo][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
     run(["ffmpeg", "-v", "error", "-y", "-i", "joined.mov", "-i", "music.wav", "-filter_complex", fc,
-         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "slow",
+         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-preset", "slow",
+         "-maxrate", "14M", "-bufsize", "28M",
          "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-movflags", "+faststart", "../amina-test-01.mp4"], cwd=WORK)
     print("done -> amina-test-01.mp4")
