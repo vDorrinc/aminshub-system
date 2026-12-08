@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Li Ador Noirrit,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,0,6,1,110,60,490,1
+Style: Tag,Li Ador Noirrit,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,0,3,9,0,40,450,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.30,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}বিদেশ যাওয়ার আগে এই\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}তিনটা ভুল
+Dialogue: 0,0:00:02.30,0:00:04.47,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}করলে,\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}সব হারাবেন
+Dialogue: 0,0:00:04.55,0:00:05.80,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}এক নম্বর
+Dialogue: 0,0:00:05.80,0:00:08.50,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}দালালের মুখের কথায়\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}টাকা দেবেন না
+Dialogue: 0,0:00:08.50,0:00:11.11,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}রসিদ ছাড়া\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}এক টাকাও না
+Dialogue: 0,0:00:11.11,0:00:12.00,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}দুই
+Dialogue: 0,0:00:12.00,0:00:15.41,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}পাসপোর্ট আর\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}আসল কাগজ\N{\fs54\fscx100\fscy100}কারো হাতে দেবেন না
+Dialogue: 0,0:00:15.41,0:00:16.20,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}তিন
+Dialogue: 0,0:00:16.20,0:00:18.92,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}কন্ট্রাক্ট\N{\fs54\fscx100\fscy100}না পড়ে সই করবেন না
+Dialogue: 0,0:00:18.92,0:00:21.40,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}বেতন, কাজ,\N{\fs54\fscx100\fscy100}থাকার জায়গা
+Dialogue: 0,0:00:21.40,0:00:23.75,Cap,,0,0,0,,{\fad(90,60)}{\fs54\fscx100\fscy100}সব লেখা আছে কিনা\N{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}দেখে নিন
+Dialogue: 0,0:00:23.75,0:00:25.05,Cap,,0,0,0,,{\fad(90,60)}{\fs104\fscx70\fscy70\t(0,160,\fscx100\fscy100)}Amin's Hub\N{\fs54\fscx100\fscy100}ফলো করুন
+Dialogue: 0,0:00:00.00,0:00:25.05,Tag,,0,0,0,,{\alpha&H40&}AI উপস্থাপক
