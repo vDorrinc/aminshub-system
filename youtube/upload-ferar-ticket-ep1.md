@@ -62,3 +62,7 @@
 - **Left:** the older, bearded Shawon at the airport, sad.
 - **Right:** the glowing red radio.
 - **Text:** big "ফেরার টিকিট" in Li Ador Noirrit, plus "পর্ব ১" and the hook "রেডিওর ভেতরে চিঠি…". Keep it minimal and readable on mobile.
+
+## Thumbnail v2 (8 Dec 2026)
+Redesigned at the user's request in the new cartoon-story style: bold text on the left (white, yellow, red block), a pill "ফেরার টিকিট • পর্ব 1", and two character close-ups on the right. Uploaded to Studio on 8 Dec. Source: `shorts/ferar-ticket/ep1/web/thumb2.js` (template `tools/thumb2.tpl.js`). The old thumbnail is kept as `thumb-ep1-v1.jpg`.
+- Ep1 text: বিদেশ যাওয়ার আগের রাতে / একটা প্রমিস… / [রেডিওর ভেতরে চিঠি]

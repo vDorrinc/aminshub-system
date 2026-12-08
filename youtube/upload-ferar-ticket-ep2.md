@@ -58,3 +58,7 @@
 - **Ad suitability:** the arrest is shown without violence (door knock, handcuffs, no injury). Rate honestly at upload.
 - **Pinned comment:** "শাওন কি মিতুকে সত্যিটা বলবে? পর্ব ৩-এ উত্তর… আপনার কী মনে হয়?"
 - **Note:** Ep1 is still Private. Make Ep1 public before Ep2 goes live, or the Ep1 link in this description won't open for viewers.
+
+## Thumbnail v2 (8 Dec 2026)
+Redesigned at the user's request in the new cartoon-story style: bold text on the left (white, yellow, red block), a pill "ফেরার টিকিট • পর্ব 2", and two character close-ups on the right. Uploaded to Studio on 8 Dec. Source: `shorts/ferar-ticket/ep2/web/thumb2.js` (template `tools/thumb2.tpl.js`). The old thumbnail is kept as `thumb-ep2-v1.jpg`.
+- Ep2 text: বিদেশে গিয়ে জানলো / ভিসাটাই মিথ্যা! / [আজ আমার গায়ে হলুদ…]

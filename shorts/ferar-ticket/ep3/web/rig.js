@@ -80,7 +80,7 @@ export function drawHead(ctx, c, e = {}) {
     P(ctx, 'M80,-10 C88,-46 82,-62 70,-72 L62,-52 C70,-40 74,-26 74,-10 Z', hc, 3.5);
   } else if (h === 'bun' || h === 'long') {
     P(ctx, 'M-82,-6 C-98,-96 -30,-122 0,-108 C30,-122 98,-96 82,-6 C74,-50 40,-76 0,-80 C-40,-76 -74,-50 -82,-6 Z', hc);
-    if (h === 'bun') circ(ctx, 0, -46, 5, '#9a2b24', 0);
+    if (h === 'bun' && !c.noDot) circ(ctx, 0, -46, 5, '#9a2b24', 0);
   }
   if (h === 'hat') { // sola topi
     P(ctx, 'M-92,-56 C-88,-140 88,-140 92,-56 Z', '#e6dcc0');
@@ -334,7 +334,7 @@ Object.assign(CAST, {
   shawon:    { skin: '#a8744e', skinsh: '#8f5f3e', hair: 'part', hairCol: '#1b1512', facial: 'none', faceW: 0.94, nose: 'small', top: 'shirt', topCol: '#4f7ab0', sleeve: 'long', cuff: '#3f6a9a', bottom: 'trousers', pants: '#3a3f4a', shoes: '#2a2220' },
   shawonOld: { skin: '#93603e', skinsh: '#7a4e32', hair: 'part', hairCol: '#1b1512', facial: 'beard', beardCol: '#231c18', faceW: 0.9, nose: 'small', top: 'shirt', topCol: '#7a8494', sleeve: 'long', bottom: 'trousers', pants: '#3a3a3e', shoes: '#2a2220' },
   mitu:      { skin: '#b07a52', skinsh: '#946240', hair: 'long', hairCol: '#16110f', facial: 'none', faceW: 0.88, nose: 'small', brow: 6, top: 'kameez', topCol: '#e8b83a', orna: '#3f8a5a', trim: '#fff3c8', sleeve: 'short', sleeveCol: '#e8b83a', bottom: 'trousers', pants: '#3f8a5a', shoes: 'sandal' },
-  ma:        { skin: '#a8744e', skinsh: '#8f5f3e', hair: 'bun', hairCol: '#8a8580', faceW: 0.92, nose: 'small', brow: 6, top: 'saree', topCol: '#f2eee4', blouse: '#c9c4b6', sleeve: 'short', sleeveCol: '#c9c4b6', bottom: 'saree', pants: '#f2eee4', border: '#4f6a9a' },
+  ma:        { noDot: true, skin: '#a8744e', skinsh: '#8f5f3e', hair: 'bun', hairCol: '#8a8580', faceW: 0.92, nose: 'small', brow: 6, top: 'saree', topCol: '#f2eee4', blouse: '#c9c4b6', sleeve: 'short', sleeveCol: '#c9c4b6', bottom: 'saree', pants: '#f2eee4', border: '#4f6a9a' },
   hashem:    { skin: '#b9825a', skinsh: '#9c6a46', hair: 'part', hairCol: '#5a5450', facial: 'moustache', beardCol: '#4a4440', faceW: 1.0, top: 'panjabi', topCol: '#a8a49c', sleeve: 'long', bottom: 'trousers', pants: '#e6e0d0', shoes: 'sandal' },
   majnu:     { skin: '#9c6a46', skinsh: '#835838', hair: 'short', hairCol: '#16110f', facial: 'moustache', beardCol: '#16110f', faceW: 1.04, top: 'panjabi', topCol: '#faf8f2', sleeve: 'long', bottom: 'trousers', pants: '#faf8f2', shoes: '#3a2a1e' },
   shawonT:   { skin:'#9c6a46', skinsh:'#835838', hair:'part', hairCol:'#1b1512', facial:'chin', beardCol:'#2a201a', faceW:0.92, nose:'small', top:'shirt', topCol:'#8a8478', sleeve:'long', bottom:'trousers', pants:'#4a4640', shoes:'#2a2220' },
@@ -342,9 +342,9 @@ Object.assign(CAST, {
   bhai:      { skin:'#a9714b', skinsh:'#8f5b3a', hair:'short', hairCol:'#3a3430', facial:'beard', beardCol:'#4a4440', faceW:1.0, top:'shirt', topCol:'#5a7a6a', sleeve:'short', bottom:'trousers', pants:'#4a4a52', shoes:'sandal' },
   guard:     { skin:'#b9825a', skinsh:'#9c6a46', hair:'hat', hairCol:'#1f2a44', faceW:1.0, top:'shirt', topCol:'#2f3f66', sleeve:'short', bottom:'trousers', pants:'#1f2a44', shoes:'#111' },
   rashed:    { skin:'#a8744e', skinsh:'#8f5f3e', hair:'part', hairCol:'#1b1512', facial:'none', faceW:0.96, top:'panjabi', topCol:'#cfe0c8', sleeve:'long', bottom:'trousers', pants:'#e6e0d0', shoes:'sandal' },
-  mituH:     { skin:'#b07a52', skinsh:'#946240', hair:'long', hairCol:'#16110f', facial:'none', faceW:0.88, nose:'small', brow:6, top:'saree', topCol:'#f2c21a', blouse:'#3f8a5a', sleeve:'short', sleeveCol:'#3f8a5a', bottom:'saree', pants:'#f2c21a', border:'#d8432a' },
-  mituS:     { skin:'#b07a52', skinsh:'#946240', hair:'bun', hairCol:'#16110f', facial:'none', faceW:0.88, nose:'small', brow:6, top:'saree', topCol:'#f2ece0', blouse:'#c0392b', sleeve:'short', sleeveCol:'#c0392b', bottom:'saree', pants:'#f2ece0', border:'#c0392b' },
-  maOld:     { skin:'#a8744e', skinsh:'#8f5f3e', hair:'bun', hairCol:'#dcd8d0', faceW:0.92, nose:'small', brow:6, top:'saree', topCol:'#f2eee4', blouse:'#c9c4b6', sleeve:'short', sleeveCol:'#c9c4b6', bottom:'saree', pants:'#f2eee4', border:'#4f6a9a' },
+  mituH:     { noDot: true, skin:'#b07a52', skinsh:'#946240', hair:'long', hairCol:'#16110f', facial:'none', faceW:0.88, nose:'small', brow:6, top:'saree', topCol:'#f2c21a', blouse:'#3f8a5a', sleeve:'short', sleeveCol:'#3f8a5a', bottom:'saree', pants:'#f2c21a', border:'#d8432a' },
+  mituS:     { noDot: true, skin:'#b07a52', skinsh:'#946240', hair:'bun', hairCol:'#16110f', facial:'none', faceW:0.88, nose:'small', brow:6, top:'saree', topCol:'#f2ece0', blouse:'#c0392b', sleeve:'short', sleeveCol:'#c0392b', bottom:'saree', pants:'#f2ece0', border:'#c0392b' },
+  maOld:     { noDot: true, skin:'#a8744e', skinsh:'#8f5f3e', hair:'bun', hairCol:'#dcd8d0', faceW:0.92, nose:'small', brow:6, top:'saree', topCol:'#f2eee4', blouse:'#c9c4b6', sleeve:'short', sleeveCol:'#c9c4b6', bottom:'saree', pants:'#f2eee4', border:'#4f6a9a' },
   kid:       { skin:'#a8744e', skinsh:'#8f5f3e', hair:'short', facial:'none', faceW:1.25, faceH:1.25, nose:'small', top:'shirt', topCol:'#e8b83a', sleeve:'short', bottom:'trousers', pants:'#4a5a8a', shoes:'sandal' },
   w1:        { skin:'#8f5b3a', skinsh:'#774a2e', hair:'short', faceW:0.95, top:'genji', topCol:'#e8e2d0', sleeve:'none', bottom:'lungi', pants:'#4f6a7a' },
   w2:        { skin:'#a9714b', skinsh:'#8f5b3a', hair:'part', facial:'moustache', faceW:0.92, top:'shirt', topCol:'#a85a3a', sleeve:'short', bottom:'trousers', pants:'#3a3a40' },

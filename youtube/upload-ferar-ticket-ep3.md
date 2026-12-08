@@ -58,3 +58,7 @@
 - **Playlist:** "ফেরার টিকিট: কার্টুন গল্প".
 - **Pinned comment:** "আপনি শাওন হলে কী করতেন: সত্যিটা বলতেন, নাকি মিথ্যাটা? 👇"
 - **After it goes live:** add Ep3 to the end screens of Ep1 and Ep2.
+
+## Thumbnail v2 (8 Dec 2026)
+Redesigned at the user's request in the new cartoon-story style: bold text on the left (white, yellow, red block), a pill "ফেরার টিকিট • পর্ব 3", and two character close-ups on the right. Uploaded to Studio on 8 Dec. Source: `shorts/ferar-ticket/ep3/web/thumb2.js` (template `tools/thumb2.tpl.js`). The old thumbnail is kept as `thumb-ep3-v1.jpg`.
+- Ep3 text: ৫ বছর পর ফিরে এসে / সবচেয়ে কঠিন মিথ্যা… / [শেষ পর্ব]. Mitu no longer has a bindi (rig noDot fix).

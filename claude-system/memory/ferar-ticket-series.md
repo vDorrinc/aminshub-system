@@ -22,3 +22,5 @@ The user wants **every character in their own voice** (asked 5 Dec 2026). With a
 In `main.js`, idle motion must use `NF` (the real frame); story cues use the mapped `f`. Otherwise the image freezes during long pauses.
 
 Related: [[bangla-cartoon-video-style]], [[sound-design-standard]].
+
+**Thumbnails v2 (8 Dec 2026):** all 3 episodes were redesigned in the new bold-text-left style (`thumb2.js` per episode, template `tools/thumb2.tpl.js`) and uploaded. The rig.js files in all episodes now honour `noDot`; ma, maOld, mituS and mituH have `noDot: true`, because this is a Muslim family and they should not have a bindi. The rendered Ep1–3 MP4s still contain the old bindi frames: a re-render is needed to remove them from the videos.
