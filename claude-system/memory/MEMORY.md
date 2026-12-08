@@ -18,3 +18,5 @@
 - [Ferar Ticket series](ferar-ticket-series.md) — 3-ep 2D cartoon drama; each character own ElevenLabs voice (voices.json); multi-voice pipeline; Ep1+Ep2 done
 - [Comment reply rules](comment-reply-rules.md) — facts only, no personal advice, never give phone number, invite to FB page; drafts need approval; post via Studio in Chrome
 - [Job search on Indeed](job-search-indeed.md) — eCommerce/Shopify remote part-time ≥£25/hr; CV in career/; approve each application
+- [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Thursday 6 pm BD (12:00 GMT) one cartoon story; bold-text-left thumbnail style
+- [Mayer 37 voice project](mayer-voice-project.md) — 6-min cartoon in shorts/mayer-voice; render via PowerShell; rig bindi noDot fix
