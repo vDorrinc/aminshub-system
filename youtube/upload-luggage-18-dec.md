@@ -57,7 +57,8 @@ Category Film & Animation · Language Bangla · Made for kids: No · Altered or 
 - **Pinned comment (needs user OK, after it goes public):** "আপনি শেষ কবে জিজ্ঞেস করেছেন, 'তুমি কেমন আছো?' 👇"
 
 ## Status
-- [ ] Render + QA
-- [ ] Upload
-- [ ] Scheduled Fri 18 Dec 2026, 09:00 GMT
-- [ ] Added to playlist প্রবাসীর গল্প
+- [x] Render + QA (4:40, 1080p, −1.0 dBFS peak, no black/frozen spans except a 0.5 s card hold)
+- [x] Upload: https://youtu.be/cGYOMUc67Tc (8 Dec 2026, title option 1, thumbnail, tags, all settings above; rated "Safe for ads")
+- [x] Scheduled Fri 18 Dec 2026, 09:00 GMT (3 PM BD)
+- [x] Added to playlist প্রবাসীর গল্প
+- [ ] Pinned comment after it goes public (needs user OK)

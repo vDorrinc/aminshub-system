@@ -37,4 +37,6 @@ See `youtube/content-calendar-dec-2026.md`.
 - Approval rules for uploads still apply. The user authorised this schedule in advance, but they still see the final video first if time allows.
 - **ElevenLabs credits:** Creator tier, resets on the 20th of each month. On 8 Dec only 11,812 characters were left. Check `/v1/user/subscription` before writing a script.
 
-Related: [[ferar-ticket-series]], [[bangla-cartoon-video-style]], [[aminshub-master-brief]], [[mayer-voice-project]].
+**Done so far:** 11 Dec মায়ের ৩৭টা (I47hHMm03sY); 18 Dec ৩২ কেজির লাগেজ (cGYOMUc67Tc). Next: Fri 25 Dec story #3.
+
+Related: [[luggage-32kg-project]], [[ferar-ticket-series]], [[bangla-cartoon-video-style]], [[aminshub-master-brief]], [[mayer-voice-project]].

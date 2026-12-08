@@ -11,7 +11,7 @@ Style: 2D cartoon on the Ferar Ticket rig, about 6 minutes, with the bold-text-l
 | Date | Story | Status | Voice (TTS) due |
 |---|---|---|---|
 | Fri 11 Dec | মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো | ✅ Scheduled 09:00 GMT (I47hHMm03sY), playlist প্রবাসীর গল্প | Done |
-| Fri 18 Dec | Story #2: topic to pick from `probashi-story-ideas-research.md` | Idea. Keep the script under ~11k characters, or top up credits | Mon 14 Dec |
+| Fri 18 Dec | Story #2: **৩২ কেজির লাগেজ** (package: upload-luggage-18-dec.md) | Scheduled 18 Dec 9:00 GMT (cGYOMUc67Tc), playlist প্রবাসীর গল্প, 4:40 | Done 8 Dec |
 | Fri 25 Dec | Story #3 | Idea. Credits reset 20 Dec | Mon 21 Dec |
 | Fri 1 Jan 2027 | Story #4 | Idea | Mon 28 Dec |
 
