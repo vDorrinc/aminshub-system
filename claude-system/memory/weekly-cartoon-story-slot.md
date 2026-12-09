@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
-  modified: 2026-12-09T19:20:00.559Z
+  modified: 2026-12-09T20:08:18.767Z
 ---
 
 On 8 Dec 2026 the user moved the weekly cartoon slot to **every Friday at 3:00 PM Bangladesh time**. Studio has no Dhaka zone, so schedule it as **09:00 GMT**. It replaces the Thursday 6 PM slot set on 7 Dec.
@@ -37,7 +37,13 @@ See `youtube/content-calendar-dec-2026.md`.
 - Approval rules for uploads still apply. The user authorised this schedule in advance, but they still see the final video first if time allows.
 - **ElevenLabs credits:** Creator tier, resets on the 20th of each month. On 8 Dec only 11,812 characters were left. Check `/v1/user/subscription` before writing a script.
 
-**Done so far:** 11 Dec মায়ের ৩৭টা (CplUA3pKVa0); 18 Dec ৩২ কেজির লাগেজ (R0cnkbfu8g0). Next: Fri 25 Dec story #3 "মালয়েশিয়ার রান্নাঘর". Script v1 (461 words, about 4:25) was written 9 Dec in `shorts/malaysia-kitchen/script.md`, with voices.json reusing existing voices. It is waiting for the user's read-through. Voices are due Mon 21 Dec, after the credit reset.
+**Done so far:** 11 Dec মায়ের ৩৭টা (CplUA3pKVa0); 18 Dec ৩২ কেজির লাগেজ (R0cnkbfu8g0). Next: Fri 25 Dec story #3 "মালয়েশিয়ার রান্নাঘর".
+- Built on 9 Dec in `shorts/malaysia-kitchen/ep1`, using a copy of the luggage pipeline and node_modules as a junction to ferar-ticket.
+- Voices: ElevenLabs had 10.5K characters left on 9 Dec, so there was no need to wait for the reset.
+- Output: out/Malaysia-Kitchen.mp4 (3:58, mix2 + limiter master at −13.8 LUFS) and thumb-ep1.jpg.
+- Package: `youtube/upload-malaysia-kitchen-25-dec.md`.
+- Not uploaded yet: the user watches it first.
+- Cast overlays: `tupi()` and `ghomta()` helpers in its shots.js. The rig has no head cover or cap, so draw these after who().
 
 **Retention lesson (Studio, 9 Dec):** ফেরার টিকিট Ep1 kept only 23% of viewers and Ep2 31%. Keep stories at 4–5 minutes and put the emotional hook in the first 10 seconds. The user returns to production after 20 Dec.
 
