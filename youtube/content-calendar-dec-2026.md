@@ -12,7 +12,7 @@ Style: 2D cartoon on the Ferar Ticket rig, about 6 minutes, with the bold-text-l
 |---|---|---|---|
 | Fri 11 Dec | মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো | ✅ Scheduled 09:00 GMT (CplUA3pKVa0), playlist প্রবাসীর গল্প | Done |
 | Fri 18 Dec | Story #2: **৩২ কেজির লাগেজ** (package: upload-luggage-18-dec.md) | Scheduled 18 Dec 9:00 GMT (R0cnkbfu8g0), playlist প্রবাসীর গল্প, 4:40 | Done 8 Dec |
-| Fri 25 Dec | Story #3 | Idea. Credits reset 20 Dec | Mon 21 Dec |
+| Fri 25 Dec | Story #3: **মালয়েশিয়ার রান্নাঘর** (script v1: `shorts/malaysia-kitchen/script.md`, 9 Dec) | Script written, waiting for your read-through. Credits reset 20 Dec | Mon 21 Dec |
 | Fri 1 Jan 2027 | Story #4 | Idea | Mon 28 Dec |
 
 **Voice deadline:** record each voice at least 3 days before its slot, so I have time to edit, mix, run QC and set up metadata.
@@ -33,7 +33,7 @@ Immigration stays at least ⅓ because it is the proven subscriber engine (audit
 | Date | Pillar · series | Video | Status | Voice due |
 |---|---|---|---|---|
 | Mon 7 Dec | Immigration · বিদেশে যাওয়ার বাস্তব গাইড | বিদেশ যেতে কি কি লাগে? সম্পূর্ণ চেকলিস্ট | ✅ Scheduled with metadata | Done |
-| Thu 10 Dec | Immigration · বিদেশে যাওয়ার বাস্তব গাইড | কেয়ার গিভার কোর্স কোথায় করব? জাপান, UK নাকি ইউরোপ | ✅ Rendered, metadata ready, **upload pending** | Done |
+| Thu 10 Dec | Immigration · বিদেশে যাওয়ার বাস্তব গাইড | কেয়ার গিভার কোর্স কোথায় করব? জাপান, UK নাকি ইউরোপ | ✅ Scheduled (checked in Studio 9 Dec) | Done |
 | Mon 14 Dec | History · **খাবারের পেছনের গল্প** ep 1 | বাঙালি একসময় চা খেত না! চায়ের ইতিহাস, ফুচকা আর রসগোল্লার আসল গল্প | ✍️ **Full script below** | **Fri 11 Dec** |
 | Thu 17 Dec | History · **বাংলাদেশের অজানা ইতিহাস** | লালবাগ কেল্লার রহস্য: সুড়ঙ্গ, পরী বিবি আর ৩৫০ বছরের অসম্পূর্ণ দুর্গ | **Rendered + QC passed** (4 Dec); package `upload-lalbagh-17-dec.md` | Mon 14 Dec |
 | Mon 21 Dec | History · **বাংলাদেশের অজানা ইতিহাস** | পুরান ঢাকার ইতিহাস: ৪০০ বছরের শহর, যার গলির নামেই লুকিয়ে আছে গল্প (package: upload-puran-dhaka-21-dec.md) | Scheduled 21 Dec 9:00 GMT (7z-KluRjmcY), end screen = Lalbagh + Subscribe | Fri 18 Dec |
