@@ -42,7 +42,7 @@ See `youtube/content-calendar-dec-2026.md`.
 - Voices: ElevenLabs had 10.5K characters left on 9 Dec, so there was no need to wait for the reset.
 - Output: out/Malaysia-Kitchen.mp4 (3:58, mix2 + limiter master at −13.8 LUFS) and thumb-ep1.jpg.
 - Package: `youtube/upload-malaysia-kitchen-25-dec.md`.
-- Not uploaded yet: the user watches it first.
+- Uploaded 9 Dec as jK9fn6xRFBM, scheduled Fri 25 Dec 09:00 GMT, playlist প্রবাসীর গল্প. Pinned comment still needs user OK after it goes public.
 - Cast overlays: `tupi()` and `ghomta()` helpers in its shots.js. The rig has no head cover or cap, so draw these after who().
 
 **Retention lesson (Studio, 9 Dec):** ফেরার টিকিট Ep1 kept only 23% of viewers and Ep2 31%. Keep stories at 4–5 minutes and put the emotional hook in the first 10 seconds. The user returns to production after 20 Dec.

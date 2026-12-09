@@ -12,7 +12,7 @@ Style: 2D cartoon on the Ferar Ticket rig, about 6 minutes, with the bold-text-l
 |---|---|---|---|
 | Fri 11 Dec | মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো | ✅ Scheduled 09:00 GMT (CplUA3pKVa0), playlist প্রবাসীর গল্প | Done |
 | Fri 18 Dec | Story #2: **৩২ কেজির লাগেজ** (package: upload-luggage-18-dec.md) | Scheduled 18 Dec 9:00 GMT (R0cnkbfu8g0), playlist প্রবাসীর গল্প, 4:40 | Done 8 Dec |
-| Fri 25 Dec | Story #3: **মালয়েশিয়ার রান্নাঘর** (package: upload-malaysia-kitchen-25-dec.md) | Rendered 9 Dec (3:58), waiting for your watch-through before upload | Done 9 Dec |
+| Fri 25 Dec | Story #3: **মালয়েশিয়ার রান্নাঘর** (package: upload-malaysia-kitchen-25-dec.md) | ✅ Scheduled 9 Dec: https://youtu.be/jK9fn6xRFBM | Done 9 Dec |
 | Fri 1 Jan 2027 | Story #4 | Idea | Mon 28 Dec |
 
 **Voice deadline:** record each voice at least 3 days before its slot, so I have time to edit, mix, run QC and set up metadata.

@@ -9,7 +9,7 @@
 - **Playlist:** প্রবাসীর গল্প.
 
 ## Title options
-1. **বিদেশে প্রথম রাতে খেতে পারেনি নাঈম… তারপর ৮ জন অচেনা মানুষ যা করল | প্রবাসীর গল্প | বাংলা কার্টুন গল্প** ← recommended
+1. **বিদেশে প্রথম রাতে খেতে পারেনি নাঈম… তারপর ৮ জন অচেনা মানুষ যা করল | প্রবাসীর গল্প** ← used (the full version was 102 chars, over the 100 limit, so "| বাংলা কার্টুন গল্প" was dropped; it stays in the tags)
 2. মালয়েশিয়ার এক রুমে ৮ জন প্রবাসী আর একটা ভাতের হাঁড়ি | বাংলা কার্টুন গল্প
 3. "খাইছি মা" — প্রবাসে ছেলের প্রথম মিথ্যা | প্রবাসীর গল্প
 
@@ -56,6 +56,8 @@ Category Film & Animation · Language Bangla · Made for kids: No · Altered or 
 ## Status
 - [x] Script v1 (9 Dec), voices (ElevenLabs, existing voices only), animation, mix2.py mix, master −13.8 LUFS
 - [x] Render + QA (9 Dec: 3:58, 1080p30, −13.8 LUFS, −1.3 dBTP; no black spans; only short holds on title/CTA cards)
-- [ ] User watches the final video before upload
-- [ ] Upload, schedule Fri 25 Dec 09:00 GMT, playlist প্রবাসীর গল্প
+- [x] User OK to upload (9 Dec)
+- [x] Upload: https://youtu.be/jK9fn6xRFBM (9 Dec; title option 1 short form, thumbnail, tags, Not made for kids, monetization On, rated "Safe for ads")
+- [x] Scheduled Fri 25 Dec 2026, 09:00 GMT (3 PM BD)
+- [x] Added to playlist প্রবাসীর গল্প
 - [ ] Pinned comment after it goes public (needs user OK)
