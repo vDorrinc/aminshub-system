@@ -26,3 +26,4 @@
 - [Cross-platform marketing](cross-platform-marketing.md) — market every YouTube video on FB + Quora, Pinterest, X, Reddit using FB system; playbook youtube/cross-platform-marketing-system.md
 - [YouTube agent skill pack](youtube-agent-skill-pack.md) — 11 yt-* skills from GitHub (MIT) installed 10 Dec; voice file youtube/voice.md; scorers English-only
 - [Bangla Orbit channel](banglaorbit-channel.md) — 2nd channel: Bangla history documentaries; system in banglaorbit/, 4 owner gates, E01 Jackpot outline awaiting G2
+- [Bangla Orbit Shorts](bangla-orbit-shorts.md) — cartoon Shorts go to the other channel @Banglaorbit, not Amin's Hub; builder shorts/cartoon-shorts
