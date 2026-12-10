@@ -2,6 +2,7 @@
 
 **Account:** quora.com/profile/Amins-Hub · **Language:** English (the questions and readers are English; the answer says the video is in Bangla)
 **Rule:** useful answer first, link at the end, say it is our own channel. Post only after approval.
+**Status:** #1 and #2 posted 10 Dec 2026 (live on profile). #3 waits for the Lalbagh link (17 Dec).
 
 ---
 

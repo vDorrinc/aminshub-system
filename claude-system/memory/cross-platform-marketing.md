@@ -27,3 +27,16 @@ The playbook is **`youtube/cross-platform-marketing-system.md`**. Read it before
 - Never put a link where the platform punishes it; on Facebook it goes in the first comment.
 
 Facebook specifics: [[facebook-page-posting]]. Related: [[youtube-growth-manager-role]], [[comment-reply-rules]].
+
+**Quora (started 10 Dec 2026):**
+- Account: quora.com/profile/Amins-Hub ("Amin's Hub", 0 followers, no credential yet). Answer in English, saying the video is in Bangla.
+- Posted 10 Dec, both linking https://youtu.be/6gE1jMOglL0:
+  - "Is the UK care worker visa still open or closed?"
+  - "How do I apply as a caregiver to Japan?"
+- Held for 17 Dec, after the Lalbagh release: the Lalbagh tunnel answer in `youtube/quora-batch1-drafts.md`.
+- Finding questions: Quora search needs short keywords. Read the results from the DOM: links whose text ends in "?". A fetch() of the search page returns nothing.
+- Editor gotchas:
+  - Typing a long answer freezes the tab for about 2 min. Just wait; it finishes.
+  - Typing "1. " starts an auto list, so type later items WITHOUT numbers. Otherwise you get "2. 2.". Fix: Home + Delete x3.
+  - Pasted URLs turn into page-title links.
+  - After Post, a "Choose answer credential" dialog opens. Press Done; there's no credential until the user approves one.
