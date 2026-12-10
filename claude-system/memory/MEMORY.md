@@ -24,3 +24,4 @@
 - [Facebook Page posting](facebook-page-posting.md) — FB Page = meftahulofficial; post via Chrome with per-post approval; vidIQ only sees SSEmbroidery (never post there)
 - [Luggage 32kg project](luggage-32kg-project.md) — cartoon #2 R0cnkbfu8g0 scheduled Fri 18 Dec; >10MB chunked Studio upload trick
 - [Cross-platform marketing](cross-platform-marketing.md) — market every YouTube video on FB + Quora, Pinterest, X, Reddit using FB system; playbook youtube/cross-platform-marketing-system.md
+- [YouTube agent skill pack](youtube-agent-skill-pack.md) — 11 yt-* skills from GitHub (MIT) installed 10 Dec; voice file youtube/voice.md; scorers English-only
