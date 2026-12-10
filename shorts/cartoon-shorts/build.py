@@ -12,6 +12,7 @@ import json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SH = os.path.dirname(ROOT)
+BRAND = "Bangla Orbit • প্রবাসীর গল্প"  # these Shorts go to the Bangla Orbit channel (user, 10 Dec)
 
 SHORTS = [
     dict(id="m1", ep="mayer-voice", mp4="Mayer-37-Voice-v2.mp4", a=0.0, b=26.4,
@@ -65,7 +66,7 @@ def captions(ep, a, b):
 def build(sp):
     wd = f"{ROOT}/work/{sp['id']}"; os.makedirs(wd, exist_ok=True); os.makedirs(f"{ROOT}/out", exist_ok=True)
     caps = captions(sp["ep"], sp["a"], sp["b"])
-    specs = [dict(kind="title", t1=sp["t1"], t2=sp["t2"], file=f"{wd}/title.png")]
+    specs = [dict(kind="title", t1=sp["t1"], t2=sp["t2"], brand=BRAND, file=f"{wd}/title.png")]
     specs += [dict(kind="cap", text=t, file=f"{wd}/c{i:02d}.png") for i, (_, _, t) in enumerate(caps)]
     json.dump(specs, open(f"{wd}/specs.json", "w", encoding="utf-8"), ensure_ascii=False)
     subprocess.run(["node", "overlays.mjs", f"work/{sp['id']}/specs.json"], cwd=ROOT, check=True)

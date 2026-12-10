@@ -16,6 +16,7 @@ Run `.\sync.ps1`. It snapshots `~/.claude` skills and memory into `claude-system
 | `cine/cinekit` | Cinematic Editorial engine (Python + FFmpeg; Bangla typesetting via Edge/Playwright) |
 | `cine/projects/*` | One folder per cinekit video: `build.py`, `sound_plan.json`, `STORYBOARD.md` |
 | `shorts/*` | Other styles: HyperFrames caption projects (`*-captions`, `*-edit`), Footage Explainer (`bidesh`), Paper Grid (`ukkemon`), cartoon shorts. Also voices, scripts and image assets. |
+| `banglaorbit/` | Second channel Bangla Orbit: documentary production system, calendar, tracker, one folder per episode |
 | `youtube/` | Growth docs: calendars, upload/SEO packages, audits, editing-effects playbook, reference style guide |
 | `sfx-kit/` | 17 licensed Mixkit SFX + `sfxkit.py` (never delete) |
 | `Audio/` | The user's original voice recordings (never delete) |

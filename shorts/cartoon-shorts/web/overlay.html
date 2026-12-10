@@ -9,7 +9,7 @@ function fit(t,size,maxW){x.font=`bold ${size}px Ador`;while(x.measureText(t).wi
 window.draw=(s)=>{x.clearRect(0,0,1080,1920);
  if(s.kind==='title'){
   // channel pill
-  x.font='bold 34px Ador';const p="Amin's Hub • প্রবাসীর গল্প";const w=x.measureText(p).width+56;
+  x.font='bold 34px Ador';const p=s.brand||"Amin's Hub • প্রবাসীর গল্প";const w=x.measureText(p).width+56;
   rr(540-w/2,250,w,62,31);x.fillStyle='#d62f2f';x.fill();txt(p,540,283,34,'#fff');
   const a=fit(s.t1,92,980),b=fit(s.t2,92,980);
   txt(s.t1,540,400,a,'#ffffff','#111');txt(s.t2,540,505,b,'#ffd84a','#111');

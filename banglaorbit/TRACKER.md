@@ -1,0 +1,25 @@
+# BanglaOrbit episode tracker
+
+Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · ✅ done · ⛔ on hold
+
+| Ep | Topic | Pillar | Planned publish | G1 topic | Research | G2 outline | Script / G3 | VO | Edit | G4 / QA | Published | 24h | 7d | 28d |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| E01 | Operation Jackpot | H | Sat 2 Jan 2027 | ✅ (brief) | ✅ round 1 (round 2 books pending) | ⏸ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E10 | তারামন বিবি | P | Sat 9 Jan | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| C1 | জামদানি | C | Sat 16 Jan | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E03 | ১৯৪৩-এর দুর্ভিক্ষ | H | Sat 23 Jan | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E07 | খান জাহান আলী | M | Sat 30 Jan | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E05 | নীল বিদ্রোহ | H | Sat 6 Feb | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| C2 | পাট: সোনালি আঁশ | E | Sat 13 Feb | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E09 | মুক্তিযুদ্ধে বই ও লাইব্রেরি | H | Sat 20 Feb | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E02 | WWI-এ বাংলার সৈনিক | H | Sat 27 Feb | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E06 | রাজা প্রতাপাদিত্য | P/M | Sat 6 Mar | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| C3 | food history (owner picks) | C | Sat 13 Mar | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E04 | দেশভাগ ১৯৪৭ | H | next cycle | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E08 | ১৯৭১ স্টিমার ঘটনা | H | ~26 Mar if verified | ⛔ needs 2 sources | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+
+## Open items
+- [ ] Pick and lock the ElevenLabs Bangla female documentary voice (`voice-preset.md`).
+- [ ] Amina master portrait (`shorts/ai-host/character/amina-master-*.png`) for the 16:9 studio framing.
+- [ ] Decide what happens to the 6 cartoon Shorts planned for Bangla Orbit, 12–29 Dec (see the calendar).
+- [ ] Owner signs in to the Bangla Orbit YouTube channel in Chrome when it is time to upload.
