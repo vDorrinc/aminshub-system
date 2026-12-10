@@ -1,0 +1,20 @@
+[
+  {
+    "id": "caregiver-uk",
+    "src": "shorts/caregiver-edit/renders/Caregiver-Course.mp4",
+    "hook": "কেয়ারগিভার কোর্স করে UK যাবেন? আগে এটা জানুন",
+    "segments": [[0.0, 14.6], [37.15, 78.75]]
+  },
+  {
+    "id": "uk-cost",
+    "src": "shorts/ukkemon-edit/renders/UK-Kemon-Desh.mp4",
+    "hook": "UK-তে বেতন বেশি, কিন্তু মাস শেষে হাতে কত থাকে?",
+    "segments": [[29.25, 32.38], [223.2, 260.4], [276.65, 291.7]]
+  },
+  {
+    "id": "bidesh-3-bhul",
+    "src": "shorts/bidesh-edit/renders/Bidesh-Jete-Ki-Lage.mp4",
+    "hook": "বিদেশ যাওয়ার আগে এই ৩টা ভুল করবেন না",
+    "segments": [[0.0, 12.2], [217.1, 249.5]]
+  }
+]
