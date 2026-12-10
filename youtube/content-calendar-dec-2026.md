@@ -37,9 +37,11 @@ Immigration stays at least ⅓ because it is the proven subscriber engine (audit
 | Mon 14 Dec | History · **খাবারের পেছনের গল্প** ep 1 | বাঙালি একসময় চা খেত না! চায়ের ইতিহাস, ফুচকা আর রসগোল্লার আসল গল্প | ✍️ **Full script below** | **Fri 11 Dec** |
 | Thu 17 Dec | History · **বাংলাদেশের অজানা ইতিহাস** | লালবাগ কেল্লার রহস্য: সুড়ঙ্গ, পরী বিবি আর ৩৫০ বছরের অসম্পূর্ণ দুর্গ | **Rendered + QC passed** (4 Dec); package `upload-lalbagh-17-dec.md` | Mon 14 Dec |
 | Mon 21 Dec | History · **বাংলাদেশের অজানা ইতিহাস** | পুরান ঢাকার ইতিহাস: ৪০০ বছরের শহর, যার গলির নামেই লুকিয়ে আছে গল্প (package: upload-puran-dhaka-21-dec.md) | Scheduled 21 Dec 9:00 GMT (7z-KluRjmcY), end screen = Lalbagh + Subscribe | Fri 18 Dec |
-| Thu 24 Dec | Money · **টাকার গল্প** | টাকার মান কমে কেন? ১০০ টাকার বাজার দিয়ে মুদ্রাস্ফীতি বোঝা | Concept | Mon 21 Dec |
+| Thu 24 Dec | **Open** (Immigration, proposed) | ~~টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি?~~ → **moved to Bangla Orbit** (owner decision, 10 Dec). Proposed replacement: ২০২৬-এ বিদেশে কাজের নিয়মে ৫টা বড় পরিবর্তন | Awaiting OK | Mon 21 Dec |
 | Mon 28 Dec | Human / expat · **প্রবাসীর গল্প** | UK-তে প্রবাস জীবনের প্রথম বছর: যা কেউ আগে বলে না | Concept; **needs your own experiences** | Fri 25 Dec |
-| Thu 31 Dec | History · **বাংলাদেশের অজানা ইতিহাস** | সুন্দরবনের রহস্য (Lalbagh's ending promises it as the next episode; changed 4 Dec) | Idea | Mon 28 Dec |
+| Thu 31 Dec | **Open** (Immigration, proposed) | ~~সুন্দরবনের রহস্য~~ → **moved to Bangla Orbit** (owner decision, 10 Dec). Proposed replacement: ২০২৭-এ বিদেশ যেতে চাইলে: কোন দেশে সুযোগ বাড়ছে, কোথায় কমছে | Awaiting OK | Mon 28 Dec |
+
+**10 Dec:** Amin's Hub is moving to a প্রবাসী and immigration focus (`immigration-focus-research-2026-12-10.md`). The history and money topics go to Bangla Orbit.
 
 **Backup topic** if a slot slips: "২০২৬-এ বিদেশে কাজের নিয়মে ৫টা বড় পরিবর্তন" (immigration, year-end). It needs an official-source fact check.
 

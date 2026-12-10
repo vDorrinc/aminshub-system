@@ -39,7 +39,7 @@ vidIQ monthly searches: lalbagh fort ≈15.3K · lalbagh kella ≈13.4K · ল�
 • প্রত্নতত্ত্ব অধিদপ্তর, বাংলাদেশ: http://www.archaeology.gov.bd
 
 আপনি কি লালবাগ কেল্লায় গিয়েছেন? কোন সুড়ঙ্গের গল্প শুনেছেন? কমেন্টে লিখুন।
-পরের পর্ব: সুন্দরবনের রহস্য।
+সুন্দরবনের রহস্য আসছে আমাদের ইতিহাসের চ্যানেল Bangla Orbit-এ: https://www.youtube.com/@Banglaorbit
 
 ছবি (Wikimedia Commons):
 • পাবলিক ডোমেইন: Aurangzeb (মুঘল চিত্রকর্ম), Prince Azam Shah on Horseback (David Collection), Nawab Shayista Khan, Panorama of Dacca c.1847 (Dickinson), Bibi Pari tomb (Roger Gwynn), Dhaka Lalbagh Fort 5
@@ -80,7 +80,7 @@ lalbagh fort, lalbagh kella, লালবাগ কেল্লা, লালব
 ## Pinned comment (post after it goes live)
 ```
 লালবাগ কেল্লার কোন গল্পটা আপনি ছোটবেলায় শুনেছিলেন — পূর্ণিমার রাতের রাজকন্যা, নাকি জিঞ্জিরার সুড়ঙ্গ? 👇
-পরের পর্ব: সুন্দরবনের রহস্য — সাবস্ক্রাইব করে রাখুন।
+সুন্দরবনের রহস্য আসছে Bangla Orbit-এ: https://www.youtube.com/@Banglaorbit
 ```
 
 ## Thumbnail brief

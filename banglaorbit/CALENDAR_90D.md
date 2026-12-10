@@ -28,6 +28,16 @@
 - **E04 দেশভাগ ১৯৪৭** (H) goes in the next cycle.
 - **E08 ১৯৭১-এর স্টিমার ঘটনা** stays **ON HOLD** until two independent credible sources confirm the vessel, date, place and people. If it is verified, the natural slot is around **26 March** (Independence Day).
 
+## Moved in from Amin's Hub (owner decision, 10 Dec 2026)
+Amin's Hub now focuses on প্রবাসী and immigration, so these two topics move here. Each one still goes through G1–G4, and neither has a date yet.
+
+| Code | Topic | Pillar | Note |
+|---|---|---|---|
+| E11 | সুন্দরবনের রহস্য | M | The Amin's Hub Lalbagh video (17 Dec) ends with a "পরের পর্ব: সুন্দরবনের রহস্য" placard. Its description and pinned comment now point to Bangla Orbit. The sooner it goes out, the better. |
+| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? আসল হিসাবটা (script ready: `shorts/bdindia-neon/script.txt`) | E | This fills the light economy pillar, so it could take one of the history slots. |
+
+**Proposal (owner decides):** swap E12 into wk 9 or 10, and put E11 in place of a later history slot, such as E02 on 27 Feb.
+
 ## Pillar check (11 long videos in the 90 days)
 | Pillar | Episodes | Share | Target |
 |---|---|---|---|
@@ -47,7 +57,10 @@ The owner's first 10 topics are mostly history, so even with three added topics,
 - **E09 on 20 Feb:** this ties a memory-and-culture story to Ekushey (21 Feb).
 - **E08 stays out** until verified, as the brief requires.
 
-## Conflict to resolve before 2 Jan
+## Resolved: cartoon Shorts (10 Dec)
+The owner chose to post them on Bangla Orbit. All 6 are scheduled for 12–29 Dec (IDs are in `youtube/upload-bangla-orbit-shorts-dec.md`).
+
+## Original note (kept for record)
 Bangla Orbit already has **6 cartoon Shorts (প্রবাসীর গল্প)** planned for 12–29 Dec, in `youtube/upload-bangla-orbit-shorts-dec.md`. They are fiction about overseas workers and point viewers to Amin's Hub. They don't fit the new "documentary and history" identity, and they would train the algorithm on a different audience just before E01 launches.
 **Options:**
 - **(a)** Move them to Amin's Hub, where that series lives (recommended).

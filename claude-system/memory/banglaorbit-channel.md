@@ -26,4 +26,6 @@ The PDF playbook the user sent lost all its English text, so use BRIEF.md instea
 - E08 (the 1971 steamer story) stays on hold until 2 independent sources confirm it.
 - Paid generation, uploads and settings need a yes. The owner signs in to YouTube themselves.
 
+**10 Dec, owner decision:** Amin's Hub becomes প্রবাসী and immigration only. Its history and money topics (Sundarbans E11, inflation E12) move to Bangla Orbit.
+
 Related: [[ai-presenter-style]], [[cinematic-editorial-system]], [[script-writing-system]].

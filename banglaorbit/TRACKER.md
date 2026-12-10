@@ -15,11 +15,14 @@ Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · �
 | E02 | WWI-এ বাংলার সৈনিক | H | Sat 27 Feb | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E06 | রাজা প্রতাপাদিত্য | P/M | Sat 6 Mar | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | C3 | food history (owner picks) | C | Sat 13 Mar | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E11 | সুন্দরবনের রহস্য (from Amin's Hub) | M | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? (from Amin's Hub; script ready) | E | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E04 | দেশভাগ ১৯৪৭ | H | next cycle | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E08 | ১৯৭১ স্টিমার ঘটনা | H | ~26 Mar if verified | ⛔ needs 2 sources | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 
 ## Open items
 - [ ] Pick and lock the ElevenLabs Bangla female documentary voice (`voice-preset.md`).
 - [ ] Amina master portrait (`shorts/ai-host/character/amina-master-*.png`) for the 16:9 studio framing.
-- [ ] Decide what happens to the 6 cartoon Shorts planned for Bangla Orbit, 12–29 Dec (see the calendar).
+- [x] Cartoon Shorts: posted on Bangla Orbit, all 6 scheduled for 12–29 Dec (10 Dec).
+- [ ] Give E11 and E12 dates (owner).
 - [ ] Owner signs in to the Bangla Orbit YouTube channel in Chrome when it is time to upload.
