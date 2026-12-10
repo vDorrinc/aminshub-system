@@ -30,6 +30,7 @@ Facebook specifics: [[facebook-page-posting]]. Related: [[youtube-growth-manager
 
 **Quora (started 10 Dec 2026):**
 - Account: quora.com/profile/Amins-Hub ("Amin's Hub"). Credential + description added 10 Dec with user OK: "Bangla YouTube creator (Amin's Hub), Bangladeshi in the UK" (credential max 60 chars). On the post-answer credential dialog, pick this credential. Answer in English, saying the video is in Bangla.
+- 10 Dec: deleted the old 2023 "How do I sell on Amazon from Bangladesh?" answer (user OK). It can be restored from the Quora edit log.
 - Posted 10 Dec, both linking https://youtu.be/6gE1jMOglL0:
   - "Is the UK care worker visa still open or closed?"
   - "How do I apply as a caregiver to Japan?"

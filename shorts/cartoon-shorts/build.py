@@ -1,4 +1,4 @@
-﻿"""Cut 9:16 Shorts from the finished cartoon episodes.
+"""Cut 9:16 Shorts from the finished cartoon episodes.
 
 python build.py            -> out/<id>.mp4 for every short in SHORTS
 python build.py k1 m2      -> only those
