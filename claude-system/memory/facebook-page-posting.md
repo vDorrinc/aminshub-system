@@ -18,3 +18,12 @@ The user's Facebook Page for the channel is **facebook.com/meftahulofficial** (s
 
 **Why:** Facebook distribution is part of the views plan; vidIQ can't reach this Page.
 **How to apply:** For any Facebook posting, use Chrome on meftahulofficial, with approval for each post.
+
+**Scheduling Reels (learned 10 Dec 2026):**
+- Use facebook.com/reels/create. Upload the MP4 to the hidden file input, type the caption, then Next.
+- Schedule (bottom left) opens a dialog. Date picker: click a day. Time: triple-click the field, type "14:00", press Enter, then Done, then "Schedule Post".
+- Times are London time: BD 20:00 = 14:00, BD 15:00 = 09:00.
+- Files over 10MB: re-encode (crf 23, maxrate 4M), `split -b 9000000`, upload each part to an injected `#__chunk` input, then set `new File(parts)` on Facebook's input with DataTransfer and dispatch change.
+- The copyright check can still be running at schedule time. That's fine; Facebook reports the result later.
+- Photo posts: facebook.com/post/create has the same Schedule dialog. Boost is off by default; check it.
+- Week 1 (11–17 Dec) is all scheduled except the carousel. First-comment links are added after each post goes live.
