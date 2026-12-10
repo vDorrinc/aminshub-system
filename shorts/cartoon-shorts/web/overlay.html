@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Ador;src:url(ador.ttf)}html,body{margin:0;background:transparent}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+function rr(X,Y,W,H,R){x.beginPath();x.moveTo(X+R,Y);x.arcTo(X+W,Y,X+W,Y+H,R);x.arcTo(X+W,Y+H,X,Y+H,R);x.arcTo(X,Y+H,X,Y,R);x.arcTo(X,Y,X+W,Y,R);x.closePath();}
+function txt(t,X,Y,size,fill,stroke){x.font=`bold ${size}px Ador`;x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';
+ if(stroke){x.lineWidth=size*0.18;x.strokeStyle=stroke;x.strokeText(t,X,Y);}x.fillStyle=fill;x.fillText(t,X,Y);}
+function fit(t,size,maxW){x.font=`bold ${size}px Ador`;while(x.measureText(t).width>maxW&&size>30){size-=2;x.font=`bold ${size}px Ador`;}return size;}
+window.draw=(s)=>{x.clearRect(0,0,1080,1920);
+ if(s.kind==='title'){
+  // channel pill
+  x.font='bold 34px Ador';const p="Amin's Hub • প্রবাসীর গল্প";const w=x.measureText(p).width+56;
+  rr(540-w/2,250,w,62,31);x.fillStyle='#d62f2f';x.fill();txt(p,540,283,34,'#fff');
+  const a=fit(s.t1,92,980),b=fit(s.t2,92,980);
+  txt(s.t1,540,400,a,'#ffffff','#111');txt(s.t2,540,505,b,'#ffd84a','#111');
+ } else {
+  const size=fit(s.text,58,960);x.font=`bold ${size}px Ador`;const w=Math.min(1040,x.measureText(s.text).width+64);
+  rr(540-w/2,1385,w,size*1.75,22);x.fillStyle='rgba(0,0,0,0.72)';x.fill();txt(s.text,540,1385+size*0.9,size,'#fff');
+ }
+ return c.toDataURL('image/png');};
+document.fonts.load('bold 40px Ador').then(()=>{window.ready=1});
+</script></body></html>

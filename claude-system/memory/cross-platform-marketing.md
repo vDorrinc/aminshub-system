@@ -29,7 +29,7 @@ The playbook is **`youtube/cross-platform-marketing-system.md`**. Read it before
 Facebook specifics: [[facebook-page-posting]]. Related: [[youtube-growth-manager-role]], [[comment-reply-rules]].
 
 **Quora (started 10 Dec 2026):**
-- Account: quora.com/profile/Amins-Hub ("Amin's Hub", 0 followers, no credential yet). Answer in English, saying the video is in Bangla.
+- Account: quora.com/profile/Amins-Hub ("Amin's Hub"). Credential + description added 10 Dec with user OK: "Bangla YouTube creator (Amin's Hub), Bangladeshi in the UK" (credential max 60 chars). On the post-answer credential dialog, pick this credential. Answer in English, saying the video is in Bangla.
 - Posted 10 Dec, both linking https://youtu.be/6gE1jMOglL0:
   - "Is the UK care worker visa still open or closed?"
   - "How do I apply as a caregiver to Japan?"
@@ -39,4 +39,4 @@ Facebook specifics: [[facebook-page-posting]]. Related: [[youtube-growth-manager
   - Typing a long answer freezes the tab for about 2 min. Just wait; it finishes.
   - Typing "1. " starts an auto list, so type later items WITHOUT numbers. Otherwise you get "2. 2.". Fix: Home + Delete x3.
   - Pasted URLs turn into page-title links.
-  - After Post, a "Choose answer credential" dialog opens. Press Done; there's no credential until the user approves one.
+  - After Post, a "Choose answer credential" dialog opens. Choose the profile credential, then Done.
