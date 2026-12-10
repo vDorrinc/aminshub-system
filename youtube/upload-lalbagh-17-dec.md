@@ -87,3 +87,5 @@ lalbagh fort, lalbagh kella, লালবাগ কেল্লা, লালব
 - **Image:** the night-blue Pari Bibi tomb under a moon glow (the S1 frame), with a red ink circle on the tomb.
 - **Text:** 2–3 words in Hind Siliguri, for example **সুড়ঙ্গ কি সত্যি?**, in cream with one word in vermilion.
 - **Accuracy:** no fake "ghost" figure. That would contradict the video's honest framing.
+
+- [x] 10 Dec: Studio description line changed from 'পরের পর্ব: সুন্দরবনের রহস্য।' to the Bangla Orbit pointer (verified after reload). Pinned comment still to post after it goes live.
