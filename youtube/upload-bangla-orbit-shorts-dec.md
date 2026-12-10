@@ -28,4 +28,12 @@ On 10 Dec 2026 the user said these Shorts go on the **Bangla Orbit** channel, no
 
 ## Status
 - [x] Rendered with the Bangla Orbit label (10 Dec)
-- [ ] Upload + schedule. Blocked: Chrome is signed in to a Google account that has no Bangla Orbit channel. The user must sign in themselves.
+- [x] Uploaded and scheduled on Bangla Orbit, 10 Dec, all at 09:00 GMT. Each one was checked in the Studio Shorts list as "Scheduled".
+  - m1 IX-DY-zkmfo (12 Dec)
+  - m2 0h3_N5Ht7Qg (15 Dec)
+  - l1 lqMexWuQICs (19 Dec)
+  - l2 5hZrkbb7cdE (22 Dec)
+  - k1 UyHk1zF-aIE (26 Dec)
+  - k2 wKU_iTloig8 (29 Dec)
+- Related video was not set. It only links to the channel's own videos, so the description carries the link instead.
+- [ ] Review after 30 days: Shorts views and subs, and clicks to Amin's Hub.

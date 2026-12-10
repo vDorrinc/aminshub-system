@@ -20,4 +20,11 @@ On 10 Dec 2026 the user decided that Shorts cut from the cartoon episodes go to 
   - A short clip can land below −14 LUFS after single-pass loudnorm; m1 needed +1.9 dB.
 - **Upload package:** `youtube/upload-bangla-orbit-shorts-dec.md` holds the titles, dates (Sat/Tue 09:00 GMT) and the description.
 - **Chrome:** on 10 Dec, Chrome was signed in to a different Google account (Maxed Out What If / Laura channels), which has neither Amin's Hub nor Bangla Orbit. The user signs in themselves.
+- **Studio upload:** Bangla Orbit is not monetised, so the flow is Details, Video elements, Checks, Visibility.
+  - Type the date into the date textbox.
+  - Pick the time from the list: typing it does not stick.
+  - The first Schedule click often only closes the list, so click Schedule again.
+  - Never press Escape: it closes the dialog and saves a draft.
+  - The confirmation can say "Video published" for a scheduled Short. Confirm in the Shorts list.
+- **Done 10 Dec:** 6 Shorts scheduled from 12 to 29 Dec. The IDs are in the upload package.
 - Related: [[weekly-cartoon-story-slot]], [[luggage-32kg-project]].
