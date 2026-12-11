@@ -80,4 +80,12 @@ ICP-র জন্য যান smartservices ডট icp ডট gov ডট ae। 
 - UAE ICP file validity; Dubai-issued visas go to GDRFA: [u.ae official](https://u.ae/en/information-and-services/visa-and-emirates-id/track-visa-application-and-validity), [Khaleej Times](https://www.khaleejtimes.com/uae/government/check-uae-visa-status-validity-using-only-your-passport)
 - Malaysia: malaysiavisa.imi.gov.my is "the ONLY official government website", login needed, agent must hand over login: [IMI eVISA FAQ](https://kualalumpur.consulado.gov.co/sites/default/files/faq_en_evisa_malasia.pdf), [imi.gov.my](https://www.imi.gov.my/)
 - Qatar MOI visa inquiry; QVC for work visas: [Gulf News](https://gulfnews.com/living-in-uae/visa-immigration/applied-for-a-qatar-visit-or-residence-visa-here-is-how-you-can-track-the-application-status-1.1683121123892), [Qatar Living](https://www.qatarliving.com/en/article/check-qatar-visa-residency-application-status)
-- BMET clearance on employee.oep.gov.bd with mobile + OTP: [Wego](https://blog.wego.com/bmet-check/) (**secondary source; I will open the portal myself before the render**)
+- BMET clearance on employee.oep.gov.bd with mobile + OTP: [Wego](https://blog.wego.com/bmet-check/) (**opened 11 Dec: login is mobile number + 'ওটিপি দিয়ে লগইন' ✓**)
+
+
+## Portals opened 11 Dec 2026
+- visa.mofa.gov.sa: live; the site also announces the new KSA VISA platform, ksavisa.sa, as a beta ✓
+- smartservices.icp.gov.ae: live ✓
+- malaysiavisa.imi.gov.my: live, "Official Malaysia eVISA" ✓
+- employee.oep.gov.bd: live, mobile + OTP login ✓
+- portal.moi.gov.qa: would not load from here, possibly geo-blocked. It is still backed by Gulf News and Qatar Living.

@@ -204,7 +204,7 @@ def qstill(c):
     return f'assets/stills/{c}.jpg'
 def quad(a, b, items):
     # four city tiles with flag + name, popping one by one
-    i = nid('qd'); ts = ''.join(f'<div class="qt" id="{i}q{k}"><img class="qv" src="{qstill(c)}"><div class="ql">{f} {n_}</div></div>' for k, (t, c, f, n_) in enumerate(items))
+    i = nid('qd'); ts = ''.join(f'<div class="qt" id="{i}q{k}"><img class="qv" src="{qstill(c)}"><div class="ql">{n_}</div></div>' for k, (t, c, f, n_) in enumerate(items))
     clip(a, b, f'<div class="qg">{ts}</div>', 'qw', i=i)
     for k, (t, *_r) in enumerate(items): A(f'tl.fromTo("#{i}q{k}", {{scale: 0, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)"}}, {t:.2f});')
     A(f'tl.to("#{i}", {{opacity: 0, duration: 0.3}}, {b - 0.3:.2f});')
@@ -232,39 +232,39 @@ stamp(12.8, 15.4, 'নকল ভিসা'); flash(12.8, 'rgba(255,60,40,.6)')
 card(15.5, 19.95, 'লাখ লাখ টাকা খরচ', 'বাড়ি বিক্রি… তারপর জানলেন ভিসাই আসল না', 'left', 'bad')
 slam(23.1, 25.45, 'মাত্র ৫ মিনিটে 📱')
 host(25.4, 37.2, 'right')
-quad(26.4, 32.0, [(26.56, 'riyadh_highway', '🇸🇦', 'সৌদি'), (27.16, 'dubai_skyline', '🇦🇪', 'দুবাই'), (27.68, 'kl_petronas', '🇲🇾', 'মালয়েশিয়া'), (28.61, 'doha_dhow', '🇶🇦', 'কাতার')])
+quad(26.4, 32.0, [(26.56, 'riyadh_highway', '', 'সৌদি'), (27.16, 'dubai_skyline', '', 'দুবাই'), (27.68, 'kl_petronas', '', 'মালয়েশিয়া'), (28.61, 'doha_dhow', '', 'কাতার')])
 card(32.6, 36.9, 'শেষে: নকল ভিসার ৫টা লক্ষণ 🚩', 'মিস করবেন না', 'left', 'info')
 # 2 before you check
-listpanel(37.5, 52.5, 'চেক করার আগে হাতে রাখুন', [(39.88, 'পাসপোর্ট নম্বর'), (42.36, 'ভিসা / অ্যাপ্লিকেশন নম্বর'), (51.92, 'শুধু সরকারি ওয়েবসাইট')])
+listpanel(37.5, 53.9, 'চেক করার আগে হাতে রাখুন', [(39.88, 'পাসপোর্ট নম্বর'), (42.36, 'ভিসা / অ্যাপ্লিকেশন নম্বর'), (51.92, 'শুধু সরকারি ওয়েবসাইট')])
 card(47.6, 51.6, 'নম্বর দিতে চায় না?', '⚠️ প্রথম সতর্ক সংকেত', 'right', 'bad')
-glass(52.7, 67.45, [(54.6, '🇸🇦 সৌদি', '.gov.sa'), (58.56, '🇦🇪 আমিরাত', '.gov.ae'), (61.48, '🇲🇾 মালয়েশিয়া', '.gov.my'), (64.64, '🇶🇦 কাতার', '.gov.qa')], [(0, 56.1), (1, 59.3), (2, 62.3), (3, 65.4)])
+glass(54.0, 67.45, [(54.6, 'সৌদি', '.gov.sa'), (58.56, 'আমিরাত', '.gov.ae'), (61.48, 'মালয়েশিয়া', '.gov.my'), (64.64, 'কাতার', '.gov.qa')], [(0, 56.1), (1, 59.3), (2, 62.3), (3, 65.4)])
 chat(67.6, 71.6, [(67.75, 'l', 'অচেনা নম্বর', 'ভিসা চেক করুন 👉 saudi-visa-check.xyz')], (69.76, '❌ লিখবেন না'), 'হোয়াটসঅ্যাপে লিংক এলে')
 # 3 Saudi
-chapter(71.7, 73.9, '🇸🇦', 'সৌদি আরব', 'পররাষ্ট্র মন্ত্রণালয়ের ভিসা প্ল্যাটফর্ম')
+chapter(71.7, 73.9, '১', 'সৌদি আরব', 'পররাষ্ট্র মন্ত্রণালয়ের ভিসা প্ল্যাটফর্ম')
 browser(74.0, 96.2, 'visa.mofa.gov.sa', 'Inquiry · ভিসা ইনকোয়ারি',
         [('Passport Number', 'A01234567', 84.56), ('Visa / Application Number', '6012345678', 86.24), ('Captcha', '7 K 4 Q', 88.48)],
         ('Search', 89.52), (90.56, 'Visa found', [('নাম', 'MD RAHIM UDDIN'), ('ভিসার ধরন', 'Work'), ('নিয়োগকর্তা', 'ABC Trading Est.')]), note='মেনুর নাম সময়ের সাথে বদলাতে পারে')
 card(96.4, 100.4, '💡 যে নম্বরে আবেদন, সেই নম্বর দিন', '', 'left', 'good')
 card(100.5, 105.2, 'কিছু না এলে?', 'ভিসা নম্বর ⇄ অ্যাপ্লিকেশন নম্বর, দুটোই চেষ্টা করুন', 'left', 'info')
 # 4 UAE
-chapter(105.4, 107.6, '🇦🇪', 'আরব আমিরাত', 'দুইটা অফিস')
+chapter(105.4, 107.6, '২', 'আরব আমিরাত', 'দুইটা অফিস')
 glass(107.7, 117.7, [(108.92, 'GDRFA দুবাই', 'দুবাইয়ের ভিসা'), (113.32, 'ICP', 'আবুধাবি, শারজাহ ও অন্য আমিরাত')], [(0, 109.3), (1, 116.76)])
 browser(117.9, 134.3, 'smartservices.icp.gov.ae', 'File Validity · Passport Information',
         [('Visa / Residency', 'Visa', 126.88), ('Passport Number', 'A01234567', 127.59), ('Passport Expiry', '15/03/2031', 128.8), ('Nationality', 'Bangladesh', 130.04)],
         ('Search', 130.9), (131.32, 'File valid', [('ইস্যুর তারিখ', '02/11/2026'), ('মেয়াদ', '01/01/2027')]), note='মেনুর নাম সময়ের সাথে বদলাতে পারে')
 card(134.5, 138.9, 'কোন অফিস বুঝছেন না?', '→ আগে ICP-তে দেখুন', 'left', 'info')
 # 5 Malaysia
-chapter(139.05, 141.4, '🇲🇾', 'মালয়েশিয়া', 'নিয়মটা একটু আলাদা')
+chapter(139.05, 141.4, '৩', 'মালয়েশিয়া', 'নিয়মটা একটু আলাদা')
 browser(141.5, 156.0, 'malaysiavisa.imi.gov.my', 'MYVISA · eVISA Login',
         [('Email / User ID', 'your-login', 154.2), ('Password', '••••••••', 154.6)], ('LOG IN', 155.1), None,
         badge=(151.36, 'একমাত্র অফিসিয়াল সাইট ✓'))
 chat(156.2, 167.8, [(156.4, 'l', 'তথ্য', 'এজেন্সি আবেদন করলে লগইন এজেন্সির কাছে থাকে'), (161.68, 'r', 'আপনি', 'লগইনটা দিন, আমি নিজে দেখবো 🔍'), (164.0, 'l', 'সৎ এজেন্সি', 'এই নিন ✓')], None, 'এজেন্সিকে বলুন')
 # 6 Qatar
-chapter(167.96, 170.2, '🇶🇦', 'কাতার', 'স্বরাষ্ট্র মন্ত্রণালয়ের পোর্টাল')
-browser(170.3, 188.0, 'portal.moi.gov.qa', 'Visa Services · Visa Inquiry',
+chapter(167.96, 170.2, '৪', 'কাতার', 'স্বরাষ্ট্র মন্ত্রণালয়ের পোর্টাল')
+browser(170.3, 190.2, 'portal.moi.gov.qa', 'Visa Services · Visa Inquiry',
         [('Visa Number (জানা থাকলে)', '', 180.68), ('অথবা Passport Number', 'A01234567', 183.56), ('Nationality', 'Bangladesh', 184.68), ('Code', '58 31', 186.12)],
-        ('Search', 186.84), (187.3, 'Visa status', [('অবস্থা', 'Issued')]))
-card(188.1, 195.5, 'কাজের ভিসা?', 'অনেক সময় QVC (কাতার ভিসা সেন্টার) দিয়ে প্রসেস হয়', 'left', 'info')
+        ('Search', 186.84), (187.1, 'Visa status', [('অবস্থা', 'Issued')]))
+card(190.3, 195.5, 'কাজের ভিসা?', 'অনেক সময় QVC (কাতার ভিসা সেন্টার) দিয়ে প্রসেস হয়', 'left', 'info')
 # 7 BMET
 slam(196.3, 199.2, 'বিদেশি ভিসা ✓ ≠ কাজ শেষ', '#ffffff')
 card(199.4, 206.3, 'BMET ইমিগ্রেশন ক্লিয়ারেন্স', '= স্মার্ট কার্ড · বৈধভাবে কাজে যেতে লাগবেই', 'left', 'info')
@@ -272,7 +272,7 @@ phone(206.45, 217.3, '<div class="app"><div class="apph">ওভারসিজ �
 chat(217.4, 224.5, [(217.5, 'l', 'দালাল', 'ক্লিয়ারেন্স লাগবে না 😎'), (219.8, 'l', 'দালাল', 'অন্যভাবে পার করে দেবো')], (222.64, '⚠️ বৈধ রাস্তা না'))
 # 8 five red flags
 slam(224.7, 226.85, 'নকল ভিসার ৫ লক্ষণ 🚩', '#ff6a5a')
-listpanel(226.9, 256.4, '🚩 এগুলো দেখলেই সাবধান', [(226.92, 'সরকারি সাইটে ভিসা নেই / নাম মেলে না'), (233.56, 'নম্বর বা লগইন দিতে চায় না'), (239.04, 'লিংক হোয়াটসঅ্যাপে, .gov নেই'), (244.08, 'পেশা / কোম্পানি চুক্তির সাথে মেলে না'), (249.28, 'পুরো টাকা আগে, রসিদ নেই')], 'bad')
+listpanel(226.9, 253.1, '🚩 এগুলো দেখলেই সাবধান', [(226.92, 'সরকারি সাইটে ভিসা নেই / নাম মেলে না'), (233.56, 'নম্বর বা লগইন দিতে চায় না'), (239.04, 'লিংক হোয়াটসঅ্যাপে, .gov নেই'), (244.08, 'পেশা / কোম্পানি চুক্তির সাথে মেলে না'), (249.28, 'পুরো টাকা আগে, রসিদ নেই')], 'bad')
 slam(253.2, 256.3, 'টাকা দেওয়ার আগে থামুন ✋', '#ffffff')
 # 9 match it
 card(256.6, 260.7, 'স্ট্যাটাস দেখা গেলেই সব শেষ না', '', 'left', 'big')
@@ -309,7 +309,7 @@ overlay = f'''<template>
     .bigstamp.abs {{ position: absolute; left: 50%; top: 560px; transform: translateX(-50%); font-size: 110px; }}
     .chw2 {{ position: absolute; inset: 0; z-index: 11; display: flex; align-items: center; justify-content: center; }}
     .chap {{ display: flex; align-items: center; gap: 40px; background: #072016; border-top: 10px solid #E7C037; border-bottom: 10px solid #E7C037; padding: 30px 90px 20px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }}
-    .cflag {{ font-size: 170px; line-height: 1; }} .cname {{ font-weight: 700; font-size: 130px; color: #fff; line-height: 1.1; }} .csub {{ font-weight: 600; font-size: 44px; color: #E7C037; }}
+    .cflag {{ width: 190px; height: 190px; border-radius: 50%; background: #E7C037; color: #072016; font-weight: 700; font-size: 130px; display: flex; align-items: center; justify-content: center; padding-top: 14px; }} .cname {{ font-weight: 700; font-size: 130px; color: #fff; line-height: 1.1; }} .csub {{ font-weight: 600; font-size: 44px; color: #E7C037; }}
     .lpw {{ position: absolute; left: 70px; top: 190px; z-index: 12; }}
     .lpin {{ width: 900px; background: rgba(255,250,240,.97); border-radius: 26px; padding: 26px 32px; box-shadow: 0 20px 60px rgba(0,0,0,.45); border-top: 12px solid #2f8a5a; }}
     .lpin.bad {{ border-top-color: #e0302a; }}
@@ -320,30 +320,30 @@ overlay = f'''<template>
     .gla {{ position: absolute; inset: 0; z-index: 9; }} .glw {{ position: absolute; left: 0; right: 0; top: 220px; display: flex; justify-content: center; gap: 36px; }}
     .gc {{ min-width: 400px; padding: 28px 30px 18px; border-radius: 32px; background: rgba(7,32,22,.55); border: 3px solid rgba(255,255,255,.55); backdrop-filter: blur(22px) saturate(1.4); box-shadow: 0 10px 40px rgba(0,0,0,.25); color: #fff; text-align: center; }}
     .gt {{ font-weight: 700; font-size: 58px; text-shadow: 0 3px 10px rgba(0,0,0,.5); }} .gs {{ font-weight: 700; font-size: 46px; color: #E7C037; text-shadow: 0 2px 8px rgba(0,0,0,.6); }}
-    .chw {{ position: absolute; inset: 0; z-index: 10; }} .chdim {{ position: absolute; inset: 0; background: rgba(5,16,11,.72); }}
+    .chw {{ position: absolute; inset: 0; z-index: 10; }} .chdim {{ position: absolute; inset: 0; background: rgba(5,16,11,.72); opacity: 0; }}
     .chtitle {{ position: absolute; left: 0; right: 0; top: 60px; text-align: center; font-weight: 700; font-size: 66px; color: #E7C037; }}
     .bub {{ position: absolute; max-width: 1150px; font-weight: 700; font-size: 54px; padding: 18px 34px 10px; border-radius: 34px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }}
     .bub.l {{ left: 240px; background: #ffffff; color: #111; border-bottom-left-radius: 6px; }} .bub.r {{ right: 240px; background: #1f9d55; color: #fff; border-bottom-right-radius: 6px; }}
     .who {{ display: block; font-size: 30px; opacity: .65; font-weight: 600; }}
-    .brw {{ position: absolute; inset: 0; z-index: 10; }} .bdim {{ position: absolute; inset: 0; background: rgba(5,16,11,.66); }}
-    .win {{ position: absolute; left: 300px; top: 70px; width: 1320px; height: 800px; background: #f6f8fb; border-radius: 22px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.6); }}
+    .brw {{ position: absolute; inset: 0; z-index: 10; }} .bdim {{ position: absolute; inset: 0; background: rgba(5,16,11,.66); opacity: 0; }}
+    .win {{ position: absolute; left: 300px; top: 50px; width: 1320px; height: 800px; background: #f6f8fb; border-radius: 22px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,.6); }}
     .wbar {{ height: 78px; background: #e4e8ee; display: flex; align-items: center; gap: 12px; padding: 0 24px; }}
     .dot {{ width: 20px; height: 20px; border-radius: 50%; }} .dot.r {{ background: #ff5f57; }} .dot.y {{ background: #febc2e; }} .dot.g {{ background: #28c840; }}
     .url {{ margin-left: 20px; flex: 1; height: 50px; background: #fff; border-radius: 25px; display: flex; align-items: center; padding: 0 24px; font-family: "Segoe UI", Arial, sans-serif; font-size: 30px; color: #1a1a1a; font-weight: 600; }}
-    .lock {{ font-size: 24px; margin-right: 12px; }}
+    .lock {{ font-size: 28px; margin-right: 12px; }}
     .wbody {{ padding: 34px 70px; width: 760px; }}
     .wtitle {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 40px; color: #0b5a3a; margin-bottom: 14px; }}
-    .fl {{ font-family: "Segoe UI", "Ador", sans-serif; font-size: 26px; color: #555; margin-top: 14px; }}
+    .fl {{ font-family: "Segoe UI", "Ador", sans-serif; font-size: 28px; color: #555; margin-top: 14px; }}
     .fi {{ height: 64px; background: #fff; border: 3px solid #d3d9e2; border-radius: 12px; padding: 0 18px; display: flex; align-items: center; font-family: Consolas, "Segoe UI", monospace; font-size: 32px; color: #111; }}
     .ch {{ opacity: 0; white-space: pre; }} .caret {{ display: inline-block; width: 3px; height: 34px; background: transparent; }}
     .bbtn {{ margin-top: 26px; display: inline-block; background: #0b8a4a; color: #fff; font-family: "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 34px; border-radius: 14px; padding: 12px 60px; }}
     .res {{ position: absolute; right: 40px; top: 150px; width: 470px; background: #fff; border-radius: 18px; border-top: 10px solid #1f9d55; padding: 22px 26px; box-shadow: 0 16px 40px rgba(0,0,0,.2); }}
     .rh {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 36px; color: #1f9d55; margin-bottom: 10px; }}
-    .rr {{ display: flex; flex-direction: column; border-bottom: 1px solid #eee; padding: 8px 0; }} .rr span {{ font-weight: 600; font-size: 26px; color: #777; }} .rr b {{ font-family: "Segoe UI", Arial, sans-serif; font-size: 30px; color: #111; }}
-    .sample {{ margin-top: 12px; font-weight: 600; font-size: 24px; color: #b06a00; }}
+    .rr {{ display: flex; flex-direction: column; border-bottom: 1px solid #eee; padding: 8px 0; }} .rr span {{ font-weight: 600; font-size: 28px; color: #777; }} .rr b {{ font-family: "Segoe UI", Arial, sans-serif; font-size: 30px; color: #111; }}
+    .sample {{ margin-top: 12px; font-weight: 600; font-size: 28px; color: #b06a00; }}
     .badge {{ position: absolute; right: 50px; top: 140px; background: #E7C037; color: #072016; font-weight: 700; font-size: 50px; padding: 18px 34px 8px; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.3); }}
     .cursor {{ position: absolute; left: 0; top: 0; font-size: 56px; color: #111; transform: rotate(-30deg); opacity: 0; text-shadow: 0 0 6px #fff; }}
-    .bnote {{ position: absolute; left: 300px; top: 890px; font-weight: 600; font-size: 30px; color: #f3e7a6; }}
+    .bnote {{ position: absolute; left: 300px; top: 856px; font-weight: 600; font-size: 30px; color: #f3e7a6; }}
     .phw {{ position: absolute; inset: 0; z-index: 10; display: flex; justify-content: center; align-items: flex-start; padding-top: 50px; }}
     .phone {{ position: relative; width: 420px; height: 800px; border-radius: 64px; background: #111; padding: 22px; box-shadow: 0 30px 80px rgba(0,0,0,.6), inset 0 0 0 4px #444; }}
     .notch {{ position: absolute; left: 50%; top: 22px; transform: translateX(-50%); width: 140px; height: 30px; background: #111; border-radius: 0 0 18px 18px; z-index: 2; }}
