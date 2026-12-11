@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 357e5d74-5af0-458c-aa20-98cf3f0e748a
-  modified: 2026-12-10T18:09:09.596Z
+  modified: 2026-12-11T16:52:14.434Z
 ---
 
 On 10 Dec 2026 the user handed Claude full production management of **Bangla Orbit**, a separate channel from Amin's Hub. Its positioning is "অজানা গল্প। অবিশ্বাস্য সত্য। ইতিহাসের নতুন দৃষ্টিভঙ্গি।": cinematic 8–10 min Bangla documentaries, 1 a week, plus 2–3 Shorts each. Amina is the presenter, ElevenLabs voices a female Bangla narrator, and the style is cinekit.
@@ -27,5 +27,21 @@ The PDF playbook the user sent lost all its English text, so use BRIEF.md instea
 - Paid generation, uploads and settings need a yes. The owner signs in to YouTube themselves.
 
 **10 Dec, owner decision:** Amin's Hub becomes প্রবাসী and immigration only. Its history and money topics (Sundarbans E11, inflation E12) move to Bangla Orbit.
+
+**11 Dec 2026 update:**
+- **Cadence:** publish daily. Each week is 2 long videos (Tue 8 pm BD E-documentary, Sat 8 pm H-heritage of 4–5 min) and 5 Shorts at 3 pm BD, all cut from the long videos.
+  - The owner records only the voiceover; Claude does everything else.
+  - The calendar is in `CALENDAR_90D.md` and `CALENDAR_DAILY_90D.csv`.
+- **Google Sheet:** the managed sheet is now id `1r4gPqSYWTpaiNA4lSJAYjA57OfEHRPGx8Uq88jfCa7w`. It is owned by the connected account and has these tabs:
+  - ক্যালেন্ডার
+  - সিদ্ধান্ত
+  - ভয়েসওভার
+  - YouTube অবস্থা
+  - নস্টালজিয়া আইডিয়া
+- **The old sheet** (`13-oAc22…`) is view-only for Claude.
+- **Videos made Private:** at the owner's request, 18 old off-topic long videos and 32 Shorts (news and politics) were set to Private. The 90s TV ads video stayed Public; it is the top performer.
+- **Studio:** Bangla Orbit is a brand channel on the same Google account. Switch through youtube.com/account → All channels.
+- **Nostalgia:** the owner likes "old is gold" emotional nostalgia (BTV era) as a content direction. 14 ideas are in the sheet (N01–N14), true events only, and no old clips or songs because of copyright.
+- **Still open:** owner approval for the schedule dates of the 2 Private long videos and the 6 cartoon Shorts.
 
 Related: [[ai-presenter-style]], [[cinematic-editorial-system]], [[script-writing-system]].
