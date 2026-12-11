@@ -10,7 +10,7 @@
 - [Footage Explainer style](footage-explainer-style.md) — user-named earlier style (Pexels video B-roll, cartoon host green screen, playbook effects, one-line captions); template shorts/bidesh/work/build.py
 - [Story Film style](story-film-style.md) — user-named storytelling style from Reference/story telling.mp4 (period photo scenes, grain, speech bubbles, newspaper props, small centred captions, talking-head CTA)
 - [Cinematic Editorial system](cinematic-editorial-system.md) — museum/gallery mixed-media engine in cine/cinekit + skill cinematic-editorial; template cine/projects/moslin-sample
-- [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (11 named styles, index youtube/STYLES.md; saying a name = the pick); start production as soon as user picks
+- [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (12 named styles, index youtube/STYLES.md; saying a name = the pick); start production as soon as user picks
 - [Bangla headline font](bangla-headline-font.md) — Li Ador Noirrit Bold for all on-screen text + thumbnails; never redistribute files; cinekit font-load fix
 - [GitHub sync](github-sync.md) — private repo vDorrinc/aminshub-system holds whole system; sync.ps1 -Pull at start, sync.ps1 at end
 - [Neon Explainer style](neon-explainer-style.md) — learned from Barmon Tips ref: dark canvas, lime blur-in keyword captions, node graphs, chapter cards; guide youtube/neon-explainer-style.md
@@ -27,4 +27,4 @@
 - [YouTube agent skill pack](youtube-agent-skill-pack.md) — 11 yt-* skills from GitHub (MIT) installed 10 Dec; voice file youtube/voice.md; scorers English-only
 - [Bangla Orbit channel](banglaorbit-channel.md) — 2nd channel: Bangla history documentaries; system in banglaorbit/, 4 owner gates, E01 Jackpot outline awaiting G2
 - [Bangla Orbit Shorts](bangla-orbit-shorts.md) — cartoon Shorts go to the other channel @Banglaorbit, not Amin's Hub; builder shorts/cartoon-shorts
-- [3D Story, 3D Map, Dark Map styles](3d-documentary-shorts-style.md) — Shorts styles 9–11 (models+archive / satellite map / dark one-canvas map); all 11 style names in youtube/STYLES.md
+- [3D Story, 3D Map, Dark Map, Red Grid News styles](3d-documentary-shorts-style.md) — Shorts styles 9–12 (models+archive / satellite map / dark one-canvas map / red-grid news); all 12 style names in youtube/STYLES.md

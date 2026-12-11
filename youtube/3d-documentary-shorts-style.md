@@ -73,3 +73,32 @@ Learned 11 Dec 2026 from reference C: [UdsiB9ydaBg](https://www.youtube.com/shor
 - On Bangla Orbit: regional history.
 
 **Build:** HyperFrames or Three.js. Make one large map plate (licensed DEM/hillshade, darkened) and drive the camera with one timeline; region masks come from GeoJSON (Natural Earth or GADM, check each licence before download).
+
+---
+
+# Red Grid News (style 12)
+
+Learned 11 Dec 2026 from reference D: [r5jYQSuFS6w](https://www.youtube.com/shorts/r5jYQSuFS6w) "What the Amendment Would Have Protected" (UK Visa and Immigration Updates, English, 1:03, 8.8K views, 42 likes, 0 comments, outlier 3.4×).
+
+**Look**
+- **Persistent template.** A dark red background with a glowing synthwave perspective wire grid locked across the bottom third of every scene.
+- **Graded B-roll.** Stock B-roll (workers, passports, forms, clocks, worried faces) and news footage are all tinted with a heavy red wash (50–70%) so mixed clips look like one piece.
+- **Hook:** 3 stacked rectangular pills pop in one by one, yellow `#FFEB3B` text on black ("UK ILR 2026 UPDATE" / "… AMENDMENT" / "REJECTED BY MPs"). Section titles alternate yellow-on-black and white-on-red pills.
+- **Keyword slams:** 1–2 huge words dead centre ("FIVE-YEAR", "Skilled Workers").
+- **Captions:** 1–2 lines of plain white subtitle text above the grid.
+- **Cuts:** every 1.5–2.5 s; white flash or VHS glitch on topic changes; scan lines and light noise.
+- **Branding:** channel logo top-right; a rotating social handle tag top-left.
+- **Sound:** urgent, neutral news voice (likely AI); low synth news-pulse bed; glitch, whoosh and pop SFX.
+- **Ending:** an animated cursor clicks Subscribe and the bell, with the voice line "Subscribe for verified … updates".
+- **Description:** official sources (Hansard, bills.parliament.uk, GOV.UK) plus a clear "not legal advice" disclaimer. That part we already do.
+
+**Best for:** fast immigration news (rule changes, votes, deadlines), which is exactly Amin's Hub's new Monday "প্রবাসী আপডেট" slot.
+
+**Our version (changes on purpose)**
+- Bangla text in Li Ador Noirrit, keeping the yellow/black and white/red pills.
+- No crying or despair stock to milk fear: use neutral people, documents and places. Facts first, calm voice, per [[voice.md]] (no fake urgency).
+- **Parliament or news-broadcast footage:** don't use it unless its licence allows (UK Parliament footage has its own terms, and news channels' clips are copyrighted). Use a still of the official page or document with a credit instead.
+- **Stock:** Pexels or Pixabay (free licence), ask before each download.
+- Keep our informational audio profile (music 20–25 dB under the voice, very few SFX); the reference is louder.
+
+**Caution:** this reference is small (8.8K views, 0 comments, lowest engagement of the four refs). The look is worth copying for news speed, but it is not proven to drive comments the way Dark Map was.
