@@ -29,4 +29,4 @@
 - [Bangla Orbit Shorts](bangla-orbit-shorts.md) — cartoon Shorts go to the other channel @Banglaorbit, not Amin's Hub; builder shorts/cartoon-shorts
 - [3D Story, 3D Map, Dark Map, Red Grid News, Breaking Update styles](3d-documentary-shorts-style.md) — Shorts styles 9–13 (models+archive / satellite map / dark map / red-grid news / breaking step cards); all 13 style names in youtube/STYLES.md
 - [Brand kit](amins-hub-brand-kit.md) — green #072016 + gold #E7C037 + white; round logo shorts/nz/assets/logo_round.png top-left on every Short
-- [Amin voice + host](amin-voice-and-host.md) — narrator = Amin clone on eleven_v4 s50/sim75 (UK video setup); host = Dhaka Naam CAST.host, not Shanto
+- [Amin voice + host](amin-voice-and-host.md) — ALL videos: Amin clone on eleven_v4 s50/sim75 (UK video setup); host = Dhaka Naam CAST.host, not Shanto

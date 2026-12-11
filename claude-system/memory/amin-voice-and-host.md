@@ -1,6 +1,6 @@
 ---
 name: amin-voice-and-host
-description: Default narrator voice = "Amin" clone on Eleven v4 (s50/sim75, same as the UK video); default host character = the Dhaka Naam host (CAST.host), never Shanto
+description: ALL videos use this voice setup (user, 11 Dec). Narrator voice = "Amin" clone on Eleven v4 (s50/sim75, same as the UK video); default host character = the Dhaka Naam host (CAST.host), never Shanto
 metadata:
   type: feedback
 ---
@@ -19,4 +19,9 @@ On 11 Dec 2026 the user rejected Short #1 (agency check) twice: "tumi amar voice
 
 **Why:** the channel's identity is the user's own cloned voice and their one recurring host. A different model or a different face reads as a different channel.
 
-**How to apply:** every Amin's Hub video or Short narrated by AI uses this voice setup. Any video needing a presenter or host uses this character. Exceptions: Ferar Ticket multi-voice characters ([[ferar-ticket-series]]), and Bangla Orbit, which has its own female narrator ([[banglaorbit-channel]]).
+**User's standing rule (11 Dec 2026):** "amar shob video te ai voice setup ta use korbe". Every video in every format, long-form, Shorts and cartoons, uses this ElevenLabs setup. That means model eleven_v4 at s50/sim75 for every voice we generate. The narrator is always Amin.
+
+**How to apply:**
+- The shared TTS templates (`shorts/*/tools/tts_lines.py` and `shorts/agency-check/tts.py`) are already switched to eleven_v4 s50/sim75.
+- Ferar Ticket characters keep their own voice ids but use the same model and settings.
+- Bangla Orbit planned a female narrator. Ask once whether that channel should switch to Amin too. Any video needing a presenter or host uses this character. Related: [[ferar-ticket-series]], [[banglaorbit-channel]], [[sound-design-standard]].
