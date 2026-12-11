@@ -39,7 +39,7 @@
 | 22 Dec | Tue | Long | H04 তারা মসজিদ | Voice by 18 Dec |
 | 23 Dec | Wed | Short | Cartoon: ছেঁড়া শার্ট | 22 Dec → 23 Dec |
 | 24–25 Dec | Thu–Fri | Short | From H03 | To make |
-| 26 Dec | Sat | Long | H05 ঢাকেশ্বরী মন্দির | Voice by 22 Dec |
+| 26 Dec | Sat | Long | N05 মীনা কার্টুনের গল্প | Voice by 22 Dec |
 | 27 Dec | Sun | Short | Cartoon: প্রবাসে প্রথম দিন | 26 Dec → 27 Dec |
 | 28 Dec | Mon | Short | E01 teaser: the Mangro eight | To make |
 | 29 Dec | Tue | Long | **E01 অপারেশন জ্যাকপট** (owner-approved date) | Script locked; voice by 23 Dec |
@@ -53,20 +53,20 @@
 |---|---|
 | 15 Dec H02 Lalbagh (already made) | 12 Dec H01 Old Dhaka (already made) |
 | 22 Dec H04 তারা মসজিদ | 19 Dec H03 আহসান মঞ্জিল |
-| 29 Dec **E01 অপারেশন জ্যাকপট** | 26 Dec H05 ঢাকেশ্বরী মন্দির |
+| 29 Dec **E01 অপারেশন জ্যাকপট** | 26 Dec N05 মীনা কার্টুনের গল্প |
 | 5 Jan E02 তারামন বিবি | 2 Jan H06 বড় কাটরা ও ছোট কাটরা |
-| 12 Jan E03 খান জাহান আলী ও বাগেরহাট | 9 Jan H07 মহাস্থানগড় |
+| 12 Jan E03 খান জাহান আলী ও বাগেরহাট | 9 Jan N10 হারিয়ে যাওয়া খেলা |
 | 19 Jan E04 নীল বিদ্রোহ | 16 Jan H08 পাহাড়পুর বৌদ্ধ বিহার |
-| 26 Jan E05 প্রথম বিশ্বযুদ্ধে বাঙালি সৈনিক | 23 Jan H09 কান্তজীর মন্দির |
+| 26 Jan E05 প্রথম বিশ্বযুদ্ধে বাঙালি সৈনিক | 23 Jan N11 স্কুলের গেটের আচার |
 | 2 Feb E06 ১৯৪৩-এর মন্বন্তর | 30 Jan H10 পানাম নগর |
 | 9 Feb E07 রাজা প্রতাপাদিত্য | 6 Feb H11 জামদানি |
 | 16 Feb E08 মুক্তিযুদ্ধে বই ও পাঠাগার | 13 Feb H12 পাট: সোনালি আঁশ |
 | 23 Feb E09 ১৯৪৭-এর বাংলা ভাগ | 20 Feb H13 শহীদ মিনারের ইতিহাস (eve of 21 Feb) |
-| 2 Mar E10 ১৯৭১-এর স্টিমার ঘটনা (alternative if not verified) | 27 Feb H14 শশী লজ |
-| 9 Mar buffer / Q&A | 6 Mar H15 বলধা গার্ডেন |
+| 2 Mar E10 ১৯৭১-এর স্টিমার ঘটনা (alternative if not verified) | 27 Feb N06 মাটির ব্যাংক ভাঙার দিন |
+| 9 Mar buffer / Q&A | 6 Mar N09 হাতে আঁকা ঈদ কার্ড |
 
 - The E order follows the owner's Google Sheet.
-- **H topics H03–H15 are proposals and need G1 approval.** They continue the Old Dhaka / Lalbagh direction: heritage places that are well documented and easy to research fast.
+- **H topics H03–N09 are proposals and need G1 approval.** They continue the Old Dhaka / Lalbagh direction: heritage places that are well documented and easy to research fast.
 - **Special Shorts:**
   - 7 Mar: the 7 March speech (the only Short that needs its own voiceover).
   - 11 Mar: season highlights.
@@ -76,7 +76,7 @@
 |---|---|---|
 | 15 Dec | H03 আহসান মঞ্জিল | 19 Dec |
 | 18 Dec | H04 তারা মসজিদ | 22 Dec |
-| 22 Dec | H05 ঢাকেশ্বরী মন্দির | 26 Dec |
+| 22 Dec | N05 মীনা কার্টুনের গল্প | 26 Dec |
 | 23 Dec | E01 অপারেশন জ্যাকপট | 29 Dec |
 | 29 Dec | H06 কাটরা | 2 Jan |
 | 31 Dec | E02 তারামন বিবি | 5 Jan |
@@ -85,8 +85,21 @@
 - I send each script at least 3 days before its voice deadline.
 
 ## Risks
-- **The first 3 weeks are tight.** H03–H05 need research, scripts and voice within days.
+- **The first 3 weeks are tight.** H03–N05 need research, scripts and voice within days.
   - If a voiceover is late, that day's long slot takes a Short and the episode moves back one slot.
 - **Old off-topic videos on the channel:** 2024 news and politics clips, and 2026 political Shorts.
   - They don't match the history identity and can confuse YouTube about who the channel is for.
   - Hiding them is the owner's decision. I won't change them.
+
+## Nostalgia slots (owner's picks, 11 Dec)
+Five Saturday heritage slots became the "সেই দিনগুলো" nostalgia series. Each is timed to the season:
+
+| Date | Episode | Why this date |
+|---|---|---|
+| 26 Dec | N05 মীনা কার্টুনের গল্প | Holiday week. No Meena images or clips (UNICEF copyright); our own illustrations only |
+| 9 Jan | N10 হারিয়ে যাওয়া খেলা (গোল্লাছুট, ডাংগুলি, কানামাছি) | Winter, the season for outdoor games |
+| 23 Jan | N11 স্কুলের গেটের আচার আর ৫০ পয়সার আইসক্রিম | The new school year starts in January |
+| 27 Feb | N06 মাটির ব্যাংক ভাঙার দিন | During Ramadan, before Eid |
+| 6 Mar | N09 হাতে আঁকা ঈদ কার্ড আর ভিউ কার্ড | The Saturday before Eid al-Fitr (expected about 9–10 Mar 2027, depending on the moon) |
+
+- The displaced heritage topics move to the next 90-day cycle: Dhakeshwari, Mahasthangarh, Kantaji, Shashi Lodge and Baldha.
