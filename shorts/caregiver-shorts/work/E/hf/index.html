@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: Ador; src: url("assets/fonts/ador-bold.ttf"); font-weight: 700; }
+@font-face { font-family: Ador; src: url("assets/fonts/ador-semi.ttf"); font-weight: 600; }
+:root { --g:#072016; --gold:#E7C037; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--g); }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:Ador, sans-serif; font-weight:700; color:#fff; }
+.layer { position:absolute; inset:0; }
+#bg { background: radial-gradient(ellipse 70% 45% at 50% 48%, #11432e 0%, rgba(7,32,22,0) 70%),
+   repeating-linear-gradient(135deg, rgba(231,192,55,.045) 0 2px, transparent 2px 46px), var(--g); }
+#logo { position:absolute; left:54px; top:64px; width:150px; height:150px; border-radius:50%; border:6px solid #fff; background:#fff; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,.4); }
+#logo img { width:100%; height:100%; object-fit:cover; }
+#brandTxt { position:absolute; left:226px; top:82px; }
+#brandTxt .a { font-size:54px; line-height:1.1; }
+#brandTxt .b { font-size:36px; color:var(--gold); font-weight:600; }
+#ticker { position:absolute; left:0; right:0; top:252px; height:64px; background:var(--gold); color:var(--g); overflow:hidden; }
+#tickTrack { position:absolute; left:0; top:6px; white-space:nowrap; font-size:40px; }
+#tickLabel { position:absolute; left:0; top:0; height:64px; padding:6px 26px 0 30px; background:#fff; color:var(--g); font-size:40px; z-index:2; }
+#head { position:absolute; left:50px; right:50px; top:360px; text-align:center; font-size:80px; line-height:1.18; text-shadow:0 6px 24px rgba(0,0,0,.45); }
+#head .gold { color:var(--gold); }
+#frame { position:absolute; left:0; top:600px; width:1080px; height:608px; border-top:8px solid var(--gold); border-bottom:8px solid var(--gold); background:#f3f1ea; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.55); }
+#still, #vid { position:absolute; left:0; top:-4px; width:1080px; height:608px; object-fit:cover; }
+#full { position:absolute; left:640px; top:1150px; padding:10px 24px 4px; background:var(--g); border:4px solid var(--gold); border-radius:30px; color:var(--gold); font-size:34px; opacity:0; }
+#caps { position:absolute; left:50px; right:50px; top:1262px; height:120px; }
+.cap { position:absolute; left:0; right:0; top:0; text-align:center; font-size:68px; line-height:1.2; opacity:0;
+   text-shadow:-4px -4px 0 #04130d, 4px -4px 0 #04130d, -4px 4px 0 #04130d, 4px 4px 0 #04130d, 0 6px 18px rgba(0,0,0,.6); }
+.cap span.on { color:var(--gold); }
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="27.14" data-width="1080" data-height="1920">
+  <div id="bgL" class="clip layer" data-start="0" data-duration="27.14" data-track-index="0"><div id="bg" class="layer"></div></div>
+  <div id="frameL" class="clip layer" data-start="0" data-duration="27.14" data-track-index="1">
+    <div id="frame" data-layout-allow-overflow><img id="still" src="assets/still.jpg"></div>
+  </div>
+  <video id="vid" class="clip" src="assets/clip.mp4" muted data-start="4.870" data-duration="21.040" data-track-index="2"
+     style="position:absolute;left:0;top:604px;width:1080px;height:600px;object-fit:cover"></video>
+  <div id="brand" class="clip layer" data-start="0" data-duration="27.14" data-track-index="3">
+    <div id="logo"><img src="assets/logo_round.png"></div>
+    <div id="head">কেয়ারগিভার<br><span class="gold">৪ ধাপের চেকলিস্ট</span></div>
+    <div id="full">পুরো ভিডিও চ্যানেলে ▶</div>
+    <div id="caps"><div class="cap" id="cap0"><span id="w0_0">কেয়ারগিভার</span> <span id="w0_1">হয়ে</span> <span id="w0_2">বিদেশ</span></div><div class="cap" id="cap1"><span id="w1_0">যাবেন?</span></div><div class="cap" id="cap2"><span id="w2_0">এই</span> <span id="w2_1">চেকলিস্টটা</span> <span id="w2_2">সেভ</span></div><div class="cap" id="cap3"><span id="w3_0">করে</span> <span id="w3_1">রাখুন।</span></div><div class="cap" id="cap4"><span id="w4_0">এক</span> <span id="w4_1">—</span></div><div class="cap" id="cap5"><span id="w5_0">দেশ</span> <span id="w5_1">ঠিক</span> <span id="w5_2">করুন:</span></div><div class="cap" id="cap6"><span id="w6_0">জাপান</span> <span id="w6_1">খোলা,</span></div><div class="cap" id="cap7"><span id="w7_0">UK</span> <span id="w7_1">বিদেশ</span> <span id="w7_2">থেকে</span></div><div class="cap" id="cap8"><span id="w8_0">বন্ধ,</span></div><div class="cap" id="cap9"><span id="w9_0">ইউরোপ</span> <span id="w9_1">দেশ</span> <span id="w9_2">ধরে</span></div><div class="cap" id="cap10"><span id="w10_0">যাচাই</span> <span id="w10_1">করুন।</span></div><div class="cap" id="cap11"><span id="w11_0">দুই</span> <span id="w11_1">—</span></div><div class="cap" id="cap12"><span id="w12_0">ভাষা</span> <span id="w12_1">শুরু</span> <span id="w12_2">করুন:</span></div><div class="cap" id="cap13"><span id="w13_0">জাপানের</span> <span id="w13_1">জন্য</span> <span id="w13_2">জাপানি,</span></div><div class="cap" id="cap14"><span id="w14_0">UK-র</span> <span id="w14_1">জন্য</span> <span id="w14_2">ইংরেজি</span></div><div class="cap" id="cap15"><span id="w15_0">B2।</span></div><div class="cap" id="cap16"><span id="w16_0">তিন</span> <span id="w16_1">—</span></div><div class="cap" id="cap17"><span id="w17_0">কোর্স</span> <span id="w17_1">করুন,</span></div><div class="cap" id="cap18"><span id="w18_0">কিন্তু</span> <span id="w18_1">সার্টিফিকেট</span> <span id="w18_2">যাচাই</span></div><div class="cap" id="cap19"><span id="w19_0">করুন।</span></div><div class="cap" id="cap20"><span id="w20_0">চার</span> <span id="w20_1">—</span></div><div class="cap" id="cap21"><span id="w21_0">কোনো</span> <span id="w21_1">এজেন্টকে</span> <span id="w21_2">টাকা</span></div><div class="cap" id="cap22"><span id="w22_0">দেওয়ার</span> <span id="w22_1">আগে</span> <span id="w22_2">অফিসিয়াল</span></div><div class="cap" id="cap23"><span id="w23_0">সাইট</span> <span id="w23_1">দেখুন,</span></div><div class="cap" id="cap24"><span id="w24_0">আর</span> <span id="w24_1">BOESL-এর</span> <span id="w24_2">মতো</span></div><div class="cap" id="cap25"><span id="w25_0">সরকারি</span> <span id="w25_1">বিজ্ঞপ্তি</span> <span id="w25_2">দেখুন।</span></div></div>
+  </div>
+</div>
+<script>
+const D = {"groups": [[[0.2, 0.76], [0.84, 1.0], [1.16, 1.44]], [[1.48, 1.88]], [[2.36, 2.52], [2.6, 3.24], [3.4, 3.64]], [[3.68, 3.84], [3.88, 4.6]], [[4.93, 5.099], [5.113, 5.217]], [[5.226, 5.46], [5.48, 5.714], [5.734, 6.098]], [[6.13, 6.493], [6.525, 6.888]], [[7.15, 7.337], [7.353, 7.757], [7.792, 8.123]], [[8.152, 8.555]], [[8.86, 9.362], [9.406, 9.729], [9.757, 10.08]], [[10.108, 10.61], [10.654, 11.156]], [[11.47, 11.671], [11.689, 11.778]], [[11.786, 12.044], [12.066, 12.323], [12.346, 12.659]], [[12.686, 13.111], [13.148, 13.406], [13.428, 13.853]], [[14.11, 14.494], [14.527, 14.911], [14.945, 15.496]], [[15.543, 15.844]], [[16.25, 16.498], [16.52, 16.63]], [[16.64, 17.026], [17.06, 17.446]], [[17.71, 17.999], [18.024, 18.532], [18.577, 18.822]], [[18.843, 19.089]], [[19.48, 19.681], [19.699, 19.788]], [[19.796, 20.053], [20.075, 20.556], [20.597, 20.854]], [[20.877, 21.301], [21.338, 21.539], [21.557, 22.093]], [[22.14, 22.397], [22.419, 22.788]], [[23.05, 23.22], [23.235, 23.796], [23.845, 24.081]], [[24.101, 24.532], [24.57, 25.197], [25.251, 25.683]]], "gend": [1.48, 2.36, 3.68, 4.93, 5.226, 6.13, 7.15, 8.152, 8.86, 10.108, 11.47, 11.786, 12.686, 14.11, 15.543, 16.25, 16.64, 17.71, 18.843, 19.48, 19.796, 20.877, 22.14, 23.05, 24.101, 25.933]}; const DUR = 27.14; const TS = 4.870;
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#logo", {scale:0, rotation:-90}, {scale:1, rotation:0, duration:.45, ease:"back.out(1.8)"}, 0);
+tl.fromTo("#head", {opacity:0, scale:1.3}, {opacity:1, scale:1, duration:.3, ease:"power4.out"}, 0.05);
+tl.fromTo("#frame", {opacity:0, y:60}, {opacity:1, y:0, duration:.4, ease:"power3.out"}, 0.15);
+tl.fromTo("#still", {scale:1.0}, {scale:1.08, duration:TS, ease:"none"}, 0);
+tl.fromTo("#full", {opacity:0, x:40}, {opacity:1, x:0, duration:.3}, Math.max(TS + 2, DUR - 4.5));
+D.groups.forEach((g, i) => {
+  tl.set("#cap" + i, {opacity:1}, g[0][0]);
+  g.forEach((w, k) => { tl.set("#w" + i + "_" + k, {className:"on"}, w[0]); tl.set("#w" + i + "_" + k, {className:""}, w[1] + 0.02); });
+  tl.set("#cap" + i, {opacity:0}, D.gend[i]);
+});
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>

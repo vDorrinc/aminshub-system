@@ -24,4 +24,5 @@ On 11 Dec 2026 the user rejected Short #1 (agency check) twice: "tumi amar voice
 **How to apply:**
 - The shared TTS templates (`shorts/*/tools/tts_lines.py` and `shorts/agency-check/tts.py`) are already switched to eleven_v4 s50/sim75.
 - Ferar Ticket characters keep their own voice ids but use the same model and settings.
-- Bangla Orbit planned a female narrator. Ask once whether that channel should switch to Amin too. Any video needing a presenter or host uses this character. Related: [[ferar-ticket-series]], [[banglaorbit-channel]], [[sound-design-standard]].
+- Bangla Orbit is out of scope for this rule; the user said to ignore it (11 Dec). Don't raise it.
+- Any video needing a presenter or host uses this character. Related: [[ferar-ticket-series]], [[banglaorbit-channel]], [[sound-design-standard]].

@@ -216,10 +216,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:var(--g);
 
   <!-- persistent brand + host + captions -->
   <div id="brand" class="clip layer" data-start="0" data-duration="{DUR}" data-track-index="2">
-    <div id="ticker" data-layout-allow-overlap data-layout-allow-overflow><div id="tickLabel">প্রবাসী আপডেট</div>
-      <div id="tickTrack">{'  •  '.join(['কমেন্টের প্রশ্নের উত্তর', 'এজেন্সি যাচাই করুন', 'চুক্তি ছাড়া টাকা নয়', 'সরকারি সূত্রে যাচাই'] * 4)}</div></div>
     <div id="logo"><img src="assets/logo_round.png"></div>
-    <div id="brandTxt"><div class="a">Amin's Hub</div><div class="b">প্রবাসীদের জন্য তথ্য</div></div>
     <div id="pip" data-layout-allow-overflow><img src="assets/host_calm.png"><img id="pipTalk" src="assets/host_talk.png"></div>
     <div id="caps">{''.join(cap_html)}</div>
   </div>
@@ -236,9 +233,7 @@ const out = (sel, t) => tl.to(sel, {{opacity:0, y:-30, duration:.22, ease:"power
 
 // background drift + ticker
 tl.fromTo("#plane", {{backgroundPosition:"0px 0px"}}, {{backgroundPosition:"0px 900px", duration:DUR, ease:"none"}}, 0);
-tl.fromTo("#tickTrack", {{x:330}}, {{x:-2600, duration:DUR, ease:"none"}}, 0);
 tl.fromTo("#logo", {{scale:0, rotation:-90}}, {{scale:1, rotation:0, duration:.5, ease:"back.out(1.8)"}}, 0);
-fadeUp("#brandTxt", .1);
 
 // S1
 slam("#s1pill", 0.0);
@@ -298,7 +293,7 @@ tl.to("#cursor", {{scale:.8, duration:.08, yoyo:true, repeat:1}}, s5 + 5.3);
 tl.to("#followDone", {{opacity:1, duration:.15}}, s5 + 5.35);
 fadeUp("#disc", s5 + 4.9);
 // hide brand pieces that clash with end card
-tl.to(["#pip","#caps","#brandTxt","#logo","#ticker"], {{opacity:0, duration:.3}}, s5 + 3.95);
+tl.to(["#pip","#caps","#logo"], {{opacity:0, duration:.3}}, s5 + 3.95);
 
 // host pip windows
 [[5.0, S[2] - 0.3], [S[3] + 1.0, S[4] - 0.05], [S[5] - 0.05, S[5] + 3.9]].forEach(([a, b]) => {{

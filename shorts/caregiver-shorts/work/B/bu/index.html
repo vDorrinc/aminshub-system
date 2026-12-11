@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: Ador; src: url("assets/fonts/ador-bold.ttf"); font-weight: 700; }
+@font-face { font-family: Ador; src: url("assets/fonts/ador-semi.ttf"); font-weight: 600; }
+:root { --g:#072016; --g2:#0f3a28; --gold:#E7C037; --ink:#fff; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--g); }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:Ador, sans-serif; font-weight:700; color:var(--ink); }
+.layer { position:absolute; inset:0; }
+#bg { background: radial-gradient(ellipse 70% 45% at 50% 48%, #11432e 0%, rgba(7,32,22,0) 70%),
+   repeating-linear-gradient(135deg, rgba(231,192,55,.045) 0 2px, transparent 2px 46px), var(--g); }
+#bgGrid { position:absolute; left:-200px; right:-200px; bottom:0; height:520px; perspective:600px; overflow:hidden; }
+#bgGrid .plane { position:absolute; left:0; right:0; bottom:-200px; height:900px; transform-origin:50% 100%; transform:rotateX(68deg);
+   background-image: linear-gradient(rgba(231,192,55,.22) 2px, transparent 2px), linear-gradient(90deg, rgba(231,192,55,.22) 2px, transparent 2px);
+   background-size: 90px 90px; -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 85%); mask-image: linear-gradient(to top, #000 10%, transparent 85%); }
+#logo { position:absolute; left:54px; top:64px; width:150px; height:150px; border-radius:50%; border:6px solid #fff; background:#fff; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,.4); }
+#logo img { width:100%; height:100%; object-fit:cover; }
+#pip { position:absolute; right:52px; top:350px; width:250px; height:250px; border-radius:50%; border:8px solid var(--gold); overflow:hidden; background:#f1e6d2; box-shadow:0 14px 40px rgba(0,0,0,.5); opacity:0; }
+#pip img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.08) translateY(6px); }
+#pipTalk { opacity:0; }
+.pill { position:absolute; left:60px; top:376px; padding:10px 40px 4px; background:var(--gold); color:var(--g); font-size:72px; border-radius:14px; box-shadow:0 10px 0 #b8952a; opacity:0; white-space:nowrap; }
+.pill.red { background:#fff; }
+.head { position:absolute; left:60px; right:130px; text-align:center; font-size:92px; line-height:1.15; opacity:0; text-shadow:0 6px 24px rgba(0,0,0,.45); }
+.head.narrow { right:330px; text-align:left; font-size:84px; }
+.gold { color:var(--gold); }
+.card { position:absolute; left:60px; right:130px; background:#fff; color:#15251d; border-radius:26px; padding:26px 34px 22px; box-shadow:0 18px 50px rgba(0,0,0,.45); opacity:0; }
+.photo { position:absolute; left:70px; right:140px; height:470px; background:#fff; padding:14px; border-radius:20px; box-shadow:0 18px 50px rgba(0,0,0,.5); opacity:0; }
+.photo img { width:100%; height:100%; object-fit:cover; border-radius:10px; display:block; }
+.photo .lab { position:absolute; left:34px; bottom:34px; background:var(--g); color:#fff; font-size:44px; padding:10px 26px 4px; border-radius:10px; border-left:10px solid var(--gold); }
+.photo .src { position:absolute; right:30px; top:28px; font-size:24px; color:#fff; background:rgba(0,0,0,.45); padding:4px 12px; border-radius:8px; font-weight:600; }
+.cal { position:absolute; left:250px; width:500px; background:#fff; border-radius:28px; overflow:hidden; text-align:center; box-shadow:0 18px 50px rgba(0,0,0,.5); opacity:0; color:var(--g); }
+.cal .top { background:var(--gold); font-size:64px; padding:16px 0 6px; }
+.cal .num { font-size:250px; line-height:1.05; padding-top:10px; }
+.cal .yr { font-size:56px; padding-bottom:20px; color:#3b5146; }
+.stamp { position:absolute; padding:14px 46px 6px; border:9px solid var(--gold); color:var(--gold); font-size:96px; border-radius:18px; background:rgba(7,32,22,.9); opacity:0; }
+.row { position:absolute; left:100px; right:100px; font-size:70px; display:flex; align-items:center; gap:28px; opacity:0; }
+.row .bx { flex:0 0 84px; height:84px; border:7px solid var(--gold); border-radius:16px; color:var(--gold); text-align:center; line-height:80px; font-size:62px; }
+.row .bx.ok { background:var(--gold); color:var(--g); }
+.badge { position:absolute; left:60px; right:130px; background:var(--g2); color:#fff; border:6px solid var(--gold); border-radius:24px; font-size:56px; text-align:center; padding:22px 20px 14px; opacity:0; box-shadow:0 14px 40px rgba(0,0,0,.45); }
+.chat { position:absolute; left:70px; right:150px; background:#e9fbe1; color:#15251d; border-radius:30px 30px 30px 6px; padding:24px 32px 18px; box-shadow:0 14px 40px rgba(0,0,0,.45); opacity:0; }
+.chat .who { font-size:32px; color:#4d6b5a; font-weight:600; }
+.chat .txt { font-size:62px; line-height:1.2; }
+.bigX { position:absolute; text-align:center; font-size:330px; line-height:1; color:var(--gold); text-shadow:0 0 30px rgba(0,0,0,.7); opacity:0; }
+.big { position:absolute; left:0; right:70px; text-align:center; opacity:0; }
+.big .n { font-size:300px; line-height:1; color:var(--gold); text-shadow:0 14px 0 #b8952a; }
+.big .t { font-size:84px; margin-top:-20px; }
+.chips { position:absolute; left:60px; right:130px; display:flex; gap:22px; justify-content:center; }
+.chip { background:#fff; color:var(--g); font-size:56px; padding:14px 30px 6px; border-radius:50px; opacity:0; border:5px solid var(--gold); }
+#end { position:absolute; inset:0; background:var(--g); opacity:0; }
+#endLogo { position:absolute; left:370px; top:430px; width:340px; height:340px; border-radius:50%; border:12px solid #fff; overflow:hidden; background:#fff; }
+#endLogo img { width:100%; height:100%; object-fit:cover; }
+#endTitle { position:absolute; left:60px; right:60px; top:820px; text-align:center; font-size:66px; line-height:1.2; }
+#followBtn { position:absolute; left:290px; top:1020px; width:500px; height:120px; border-radius:60px; background:var(--gold); color:var(--g); font-size:64px; text-align:center; line-height:128px; }
+#followDone { position:absolute; inset:0; border-radius:60px; background:#fff; color:var(--g); opacity:0; }
+#cursor { position:absolute; left:640px; top:1230px; width:70px; height:96px; opacity:0; filter:drop-shadow(0 4px 8px rgba(0,0,0,.5)); }
+#disc { position:absolute; left:80px; right:80px; top:1190px; text-align:center; font-size:34px; line-height:1.4; color:rgba(255,255,255,.78); font-weight:600; }
+#caps { position:absolute; left:60px; right:130px; top:1300px; height:120px; }
+.cap { position:absolute; left:0; right:0; top:0; text-align:center; font-size:66px; line-height:1.2; opacity:0;
+   text-shadow: -4px -4px 0 #04130d, 4px -4px 0 #04130d, -4px 4px 0 #04130d, 4px 4px 0 #04130d, 0 6px 18px rgba(0,0,0,.6); }
+.cap span.on { color:var(--gold); }
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="44.14" data-width="1080" data-height="1920">
+  <div id="bgL" class="clip layer" data-start="0" data-duration="44.14" data-track-index="0">
+    <div id="bg" class="layer"></div><div id="bgGrid" data-layout-allow-overflow><div class="plane" id="plane"></div></div>
+  </div>
+
+  <div id="s1" class="clip layer" data-start="0" data-duration="5.95" data-track-index="1">
+    <div class="pill" id="p1">জাপান</div>
+    <div class="photo" id="ph1" style="top:520px"><img src="assets/care_wheel.jpg"><div class="lab">কেয়ারগিভারের কাজ</div></div>
+    <div class="head" id="h1" style="top:1010px;font-size:80px">কোন পথে? <span class="gold">কোন পরীক্ষা?</span></div>
+  </div>
+  <div id="s2" class="clip layer" data-start="5.95" data-duration="6.35" data-track-index="1">
+    <div class="pill" id="p2">রাস্তা একটাই</div>
+    <div class="big" id="big2" style="top:560px"><div class="n">SSW</div></div>
+    <div class="head" id="h2" style="top:900px;font-size:64px">Specified Skilled Worker</div>
+    <div class="chips" style="top:1060px"><div class="chip" id="c2">নার্সিং কেয়ার</div></div>
+  </div>
+  <div id="s3" class="clip layer" data-start="12.3" data-duration="3.75" data-track-index="1">
+    <div class="pill" id="p3">শর্টকাট নেই</div>
+    <div class="big" id="big3" style="top:560px"><div class="n">৩টা</div><div class="t">পরীক্ষা দিতেই হবে</div></div>
+  </div>
+  <div id="s4" class="clip layer" data-start="16.05" data-duration="11.3" data-track-index="1">
+    <div class="pill" id="p41">পরীক্ষা ১</div>
+    <div class="photo" id="ph41" style="top:540px"><img src="assets/exam_test.jpg"><div class="lab">নার্সিং কেয়ার স্কিল পরীক্ষা</div></div>
+    <div class="pill" id="p42">পরীক্ষা ২</div>
+    <div class="head" id="h42" style="top:540px">জাপানি <span class="gold">ভাষা</span></div>
+    <div class="row" id="r421" style="top:720px"><div class="bx ok">✓</div>JFT-Basic: ২০০ নম্বর</div>
+    <div class="head" id="h42or" style="top:860px;font-size:54px">অথবা</div>
+    <div class="row" id="r422" style="top:950px"><div class="bx ok">✓</div>JLPT N4</div>
+    <div class="pill" id="p43">পরীক্ষা ৩</div>
+    <div class="photo" id="ph43" style="top:540px"><img src="assets/jp_books.jpg"><div class="lab">কেয়ারের জাপানি ভাষা পরীক্ষা</div></div>
+  </div>
+  <div id="s4b" class="clip layer" data-start="27.35" data-duration="6.5" data-track-index="1">
+    <div class="pill" id="p5">মনে রাখুন</div>
+    <div class="head narrow" id="h5" style="top:540px">ভাষা ছাড়া<br><span class="gold">জাপান হবে না</span></div>
+    <div class="photo" id="ph5" style="top:780px;height:420px"><img src="assets/care_tea.jpg"><div class="lab">সারাদিন মানুষের সঙ্গে কথা</div></div>
+  </div>
+  <div id="s5" class="clip layer" data-start="33.85" data-duration="10.29" data-track-index="1">
+    <div class="pill" id="p6">সত্যি কথা</div>
+    <div class="head narrow" id="h6" style="top:540px">SSW ভিসায়</div>
+    <div class="big" id="big6" style="top:680px"><div class="n">৫ বছর</div><div class="t">সর্বোচ্চ থাকা যায়</div></div>
+    <div class="row" id="r6" style="top:1110px;font-size:62px"><div class="bx">✕</div>পরিবার সঙ্গে নেওয়া যায় না</div>
+  </div>
+  <div id="endL" class="clip layer" data-start="0" data-duration="44.14" data-track-index="3">
+    <div id="end"><div id="endLogo"><img src="assets/logo_round.png"></div>
+      <div id="endTitle">জাপানে কেয়ারগিভার: <span class="gold">৩টা পরীক্ষা</span><br><span style="font-size:48px">পুরো ভিডিও চ্যানেলে ▶</span></div>
+      <div id="followBtn">ফলো করুন<div id="followDone">✓ ফলো করা হলো</div></div>
+      <svg id="cursor" viewBox="0 0 70 96"><path d="M6 4 L6 78 L24 62 L36 90 L48 84 L36 57 L60 57 Z" fill="#fff" stroke="#072016" stroke-width="5" stroke-linejoin="round"/></svg>
+      <div id="disc">সূত্র: ssw.go.jp • jpf.go.jp/jft-basic<br>আমরা কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়</div></div>
+  </div>
+  <div id="brand" class="clip layer" data-start="0" data-duration="44.14" data-track-index="2">
+    <div id="logo"><img src="assets/logo_round.png"></div>
+    <div id="pip" data-layout-allow-overflow><img src="assets/host_calm.png"><img id="pipTalk" src="assets/host_talk.png"></div>
+    <div id="caps"><div class="cap" id="cap0"><span id="w0_0">জাপানে</span> <span id="w0_1">কেয়ারগিভার</span> <span id="w0_2">হয়ে</span></div><div class="cap" id="cap1"><span id="w1_0">যেতে</span> <span id="w1_1">চান?</span></div><div class="cap" id="cap2"><span id="w2_0">শুনুন,</span></div><div class="cap" id="cap3"><span id="w3_0">কোন</span> <span id="w3_1">পথে</span> <span id="w3_2">আর</span></div><div class="cap" id="cap4"><span id="w4_0">কোন</span> <span id="w4_1">পরীক্ষা</span> <span id="w4_2">লাগবে।</span></div><div class="cap" id="cap5"><span id="w5_0">কিন্তু</span> <span id="w5_1">জাপানে</span> <span id="w5_2">যাওয়ার</span></div><div class="cap" id="cap6"><span id="w6_0">রাস্তাটা</span> <span id="w6_1">একটাই</span> <span id="w6_2">—</span></div><div class="cap" id="cap7"><span id="w7_0">SSW,</span></div><div class="cap" id="cap8"><span id="w8_0">মানে</span> <span id="w8_1">Specified</span> <span id="w8_2">Skilled</span></div><div class="cap" id="cap9"><span id="w9_0">Worker,</span></div><div class="cap" id="cap10"><span id="w10_0">নার্সিং</span> <span id="w10_1">কেয়ার।</span></div><div class="cap" id="cap11"><span id="w11_0">আর</span> <span id="w11_1">এখানে</span> <span id="w11_2">কোনো</span></div><div class="cap" id="cap12"><span id="w12_0">শর্টকাট</span> <span id="w12_1">নেই,</span></div><div class="cap" id="cap13"><span id="w13_0">৩টা</span> <span id="w13_1">পরীক্ষা</span> <span id="w13_2">দিতেই</span></div><div class="cap" id="cap14"><span id="w14_0">হবে।</span></div><div class="cap" id="cap15"><span id="w15_0">এক</span> <span id="w15_1">—</span></div><div class="cap" id="cap16"><span id="w16_0">নার্সিং</span> <span id="w16_1">কেয়ার</span> <span id="w16_2">স্কিল</span></div><div class="cap" id="cap17"><span id="w17_0">পরীক্ষা।</span></div><div class="cap" id="cap18"><span id="w18_0">দুই</span> <span id="w18_1">—</span></div><div class="cap" id="cap19"><span id="w19_0">জাপানি</span> <span id="w19_1">ভাষা,</span></div><div class="cap" id="cap20"><span id="w20_0">JFT-Basic-এ</span> <span id="w20_1">২০০</span> <span id="w20_2">নম্বর,</span></div><div class="cap" id="cap21"><span id="w21_0">অথবা</span> <span id="w21_1">JLPT</span> <span id="w21_2">N4।</span></div><div class="cap" id="cap22"><span id="w22_0">তিন</span> <span id="w22_1">—</span></div><div class="cap" id="cap23"><span id="w23_0">কেয়ার</span> <span id="w23_1">কাজের</span> <span id="w23_2">জন্য</span></div><div class="cap" id="cap24"><span id="w24_0">আলাদা</span> <span id="w24_1">জাপানি</span> <span id="w24_2">ভাষা</span></div><div class="cap" id="cap25"><span id="w25_0">পরীক্ষা।</span></div><div class="cap" id="cap26"><span id="w26_0">ভাষা</span> <span id="w26_1">ছাড়া</span> <span id="w26_2">জাপান</span></div><div class="cap" id="cap27"><span id="w27_0">হবে</span> <span id="w27_1">না</span> <span id="w27_2">—</span></div><div class="cap" id="cap28"><span id="w28_0">এটা</span> <span id="w28_1">মাথায়</span> <span id="w28_2">রাখবেন।</span></div><div class="cap" id="cap29"><span id="w29_0">কারণ</span> <span id="w29_1">কেয়ার</span> <span id="w29_2">মানে</span></div><div class="cap" id="cap30"><span id="w30_0">সারাদিন</span> <span id="w30_1">মানুষের</span> <span id="w30_2">সঙ্গে</span></div><div class="cap" id="cap31"><span id="w31_0">কথা</span> <span id="w31_1">বলা।</span></div><div class="cap" id="cap32"><span id="w32_0">আর</span> <span id="w32_1">একটা</span> <span id="w32_2">সত্যি</span></div><div class="cap" id="cap33"><span id="w33_0">কথা</span> <span id="w33_1">—</span></div><div class="cap" id="cap34"><span id="w34_0">SSW</span> <span id="w34_1">ভিসায়</span> <span id="w34_2">সর্বোচ্চ</span></div><div class="cap" id="cap35"><span id="w35_0">৫</span> <span id="w35_1">বছর</span> <span id="w35_2">থাকা</span></div><div class="cap" id="cap36"><span id="w36_0">যায়,</span></div><div class="cap" id="cap37"><span id="w37_0">আর</span> <span id="w37_1">পরিবার</span> <span id="w37_2">সঙ্গে</span></div><div class="cap" id="cap38"><span id="w38_0">নেওয়া</span> <span id="w38_1">যায়</span> <span id="w38_2">না।</span></div></div>
+  </div>
+</div>
+<script>
+const D = {"groups": [[[0.2, 0.76], [0.84, 1.32], [1.36, 1.48]], [[1.52, 1.72], [1.76, 2.52]], [[2.6, 3.32]], [[3.4, 3.64], [3.72, 4.12], [4.16, 4.36]], [[4.4, 4.6], [4.68, 4.96], [5.0, 5.64]], [[5.97, 6.408], [6.446, 6.883], [6.922, 7.426]], [[7.469, 8.04], [8.089, 8.461], [8.493, 8.599]], [[8.608, 8.913]], [[9.19, 9.453], [9.476, 10.024], [10.072, 10.506]], [[10.544, 10.978]], [[11.016, 11.45], [11.488, 11.922]], [[12.35, 12.51], [12.524, 12.868], [12.898, 13.18]], [[13.205, 13.672], [13.713, 13.995]], [[14.36, 14.564], [14.582, 15.013], [15.051, 15.369]], [[15.396, 15.657]], [[16.09, 16.239], [16.252, 16.344]], [[16.352, 16.787], [16.825, 17.203], [17.236, 17.557]], [[17.584, 18.077]], [[18.4, 18.668], [18.692, 18.811]], [[18.821, 19.313], [19.356, 19.774]], [[20.06, 20.926], [21.002, 21.271], [21.294, 21.787]], [[22.09, 22.616], [22.661, 23.187], [23.233, 23.644]], [[24.09, 24.295], [24.313, 24.405]], [[24.413, 24.789], [24.822, 25.141], [25.169, 25.432]], [[25.455, 25.774], [25.802, 26.179], [26.211, 26.474]], [[26.497, 26.987]], [[27.4, 27.701], [27.727, 28.093], [28.124, 28.49]], [[28.522, 28.757], [28.778, 28.948], [28.962, 29.067]], [[29.076, 29.311], [29.332, 29.763], [29.8, 30.297]], [[30.66, 30.926], [30.95, 31.332], [31.365, 31.631]], [[31.655, 32.095], [32.133, 32.573], [32.611, 32.936]], [[32.964, 33.172], [33.19, 33.457]], [[33.9, 34.082], [34.098, 34.42], [34.448, 34.839]], [[34.873, 35.125], [35.147, 35.259]], [[35.269, 35.521], [35.543, 36.005], [36.045, 36.646]], [[36.699, 36.811], [36.82, 37.072], [37.094, 37.416]], [[37.444, 37.836]], [[38.15, 38.269], [38.279, 38.581], [38.607, 38.863]], [[38.885, 39.187], [39.213, 39.423], [39.441, 39.606]]], "gend": [1.52, 2.6, 3.4, 4.4, 5.97, 7.469, 8.608, 9.19, 10.544, 11.016, 12.35, 13.205, 14.36, 15.396, 16.09, 16.352, 17.584, 18.4, 18.821, 20.06, 22.09, 24.09, 24.413, 25.455, 26.497, 27.4, 28.522, 29.076, 30.66, 31.655, 32.964, 33.9, 34.873, 35.269, 36.699, 37.444, 38.15, 38.885, 39.856], "words": [[0.2, 0.76], [0.84, 1.32], [1.36, 1.48], [1.52, 1.72], [1.76, 2.52], [2.6, 3.32], [3.4, 3.64], [3.72, 4.12], [4.16, 4.36], [4.4, 4.6], [4.68, 4.96], [5.0, 5.64], [5.97, 6.408], [6.446, 6.883], [6.922, 7.426], [7.469, 8.04], [8.089, 8.461], [8.493, 8.599], [8.608, 8.913], [9.19, 9.453], [9.476, 10.024], [10.072, 10.506], [10.544, 10.978], [11.016, 11.45], [11.488, 11.922], [12.35, 12.51], [12.524, 12.868], [12.898, 13.18], [13.205, 13.672], [13.713, 13.995], [14.36, 14.564], [14.582, 15.013], [15.051, 15.369], [15.396, 15.657], [16.09, 16.239], [16.252, 16.344], [16.352, 16.787], [16.825, 17.203], [17.236, 17.557], [17.584, 18.077], [18.4, 18.668], [18.692, 18.811], [18.821, 19.313], [19.356, 19.774], [20.06, 20.926], [21.002, 21.271], [21.294, 21.787], [22.09, 22.616], [22.661, 23.187], [23.233, 23.644], [24.09, 24.295], [24.313, 24.405], [24.413, 24.789], [24.822, 25.141], [25.169, 25.432], [25.455, 25.774], [25.802, 26.179], [26.211, 26.474], [26.497, 26.987], [27.4, 27.701], [27.727, 28.093], [28.124, 28.49], [28.522, 28.757], [28.778, 28.948], [28.962, 29.067], [29.076, 29.311], [29.332, 29.763], [29.8, 30.297], [30.66, 30.926], [30.95, 31.332], [31.365, 31.631], [31.655, 32.095], [32.133, 32.573], [32.611, 32.936], [32.964, 33.172], [33.19, 33.457], [33.9, 34.082], [34.098, 34.42], [34.448, 34.839], [34.873, 35.125], [35.147, 35.259], [35.269, 35.521], [35.543, 36.005], [36.045, 36.646], [36.699, 36.811], [36.82, 37.072], [37.094, 37.416], [37.444, 37.836], [38.15, 38.269], [38.279, 38.581], [38.607, 38.863], [38.885, 39.187], [39.213, 39.423], [39.441, 39.606]]};
+const DUR = 44.14, E = 39.89;
+
+const tl = gsap.timeline({ paused: true });
+const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({opacity:0, scale:.6}, from||{}), {opacity:1, scale:1, x:0, y:0, duration:.32, ease:"back.out(2)"}, t);
+const slam = (sel, t) => tl.fromTo(sel, {opacity:0, x:-500}, {opacity:1, x:0, duration:.28, ease:"power4.out"}, t);
+const fadeUp = (sel, t) => tl.fromTo(sel, {opacity:0, y:40}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, t);
+const out = (sel, t) => tl.to(sel, {opacity:0, y:-30, duration:.22, ease:"power2.in"}, t);
+const stamp = (sel, t, rot) => tl.fromTo(sel, {opacity:0, scale:2.4, rotation:rot}, {opacity:1, scale:1, rotation:rot, duration:.25, ease:"power4.in"}, t);
+const rowIn = (sel, t) => tl.fromTo(sel, {opacity:0, x:220}, {opacity:1, x:0, duration:.3, ease:"power3.out"}, t);
+const kb = (sel, t0, t1) => tl.fromTo(sel + " img", {scale:1.0}, {scale:1.12, duration:t1 - t0, ease:"none"}, t0);
+
+tl.fromTo("#plane", {backgroundPosition:"0px 0px"}, {backgroundPosition:"0px 900px", duration:DUR, ease:"none"}, 0);
+tl.fromTo("#logo", {scale:0, rotation:-90}, {scale:1, rotation:0, duration:.5, ease:"back.out(1.8)"}, 0);
+
+// S1 hook
+slam("#p1", 0.0);
+pop("#ph1", 0.15, {y:120}); kb("#ph1", 0.15, 5.9);
+fadeUp("#h1", 3.4);
+// S2 one road: SSW
+slam("#p2", 6.0);
+tl.fromTo("#big2", {opacity:0, scale:.3}, {opacity:1, scale:1, duration:.4, ease:"back.out(2.2)"}, 8.3);
+fadeUp("#h2", 9.2);
+pop("#c2", 11.0);
+// S3 no shortcut, 3 exams
+slam("#p3", 12.4);
+tl.fromTo("#big3", {opacity:0, scale:.3}, {opacity:1, scale:1, duration:.4, ease:"back.out(2.2)"}, 14.35);
+// S4 exams 1-2-3
+slam("#p41", 16.1);
+pop("#ph41", 16.25, {y:120}); kb("#ph41", 16.25, 18.3);
+out(["#p41","#ph41"], 18.2);
+slam("#p42", 18.4);
+fadeUp("#h42", 18.5);
+rowIn("#r421", 20.06);
+fadeUp("#h42or", 22.0);
+rowIn("#r422", 22.6);
+out(["#p42","#h42","#r421","#h42or","#r422"], 23.95);
+slam("#p43", 24.1);
+pop("#ph43", 24.25, {y:120}); kb("#ph43", 24.25, 27.3);
+// S4b language
+slam("#p5", 27.45);
+fadeUp("#h5", 27.6);
+pop("#ph5", 30.66, {y:120}); kb("#ph5", 30.66, 33.8);
+// S5 the truth
+slam("#p6", 33.95);
+fadeUp("#h6", 34.9);
+tl.fromTo("#big6", {opacity:0, scale:.3}, {opacity:1, scale:1, duration:.4, ease:"back.out(2.2)"}, 35.9);
+rowIn("#r6", 38.15);
+tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
+
+// end card
+tl.to("#end", {opacity:1, duration:.35}, E);
+tl.to(["#pip","#caps","#logo"], {opacity:0, duration:.3}, E);
+tl.fromTo("#endLogo", {scale:.4, rotation:-120}, {scale:1, rotation:0, duration:.6, ease:"back.out(1.6)"}, E + 0.05);
+fadeUp("#endTitle", E + 0.35);
+pop("#followBtn", E + 0.6);
+fadeUp("#disc", E + 0.6);
+tl.fromTo("#cursor", {opacity:0, x:160, y:160}, {opacity:1, x:0, y:-130, duration:.5, ease:"power2.out"}, E + 0.9);
+tl.to("#cursor", {scale:.8, duration:.08, yoyo:true, repeat:1}, E + 1.45);
+tl.to("#followDone", {opacity:1, duration:.15}, E + 1.5);
+// host pip
+[[6.0, 12.2], [27.45, 30.5], [33.95, 39.9]].forEach(([a, b]) => {
+  tl.fromTo("#pip", {opacity:0, scale:.5}, {opacity:1, scale:1, duration:.3, ease:"back.out(2)"}, a);
+  tl.to("#pip", {opacity:0, duration:.2}, b);
+});
+D.words.forEach(([s, e]) => {
+  for (let t = s; t < e - 0.05; t += 0.22) { tl.set("#pipTalk", {opacity:1}, t); tl.set("#pipTalk", {opacity:0}, Math.min(t + 0.12, e)); }
+});
+D.groups.forEach((g, i) => {
+  tl.set("#cap" + i, {opacity:1}, g[0][0]);
+  g.forEach((w, k) => { tl.set("#w" + i + "_" + k, {className:"on"}, w[0]); tl.set("#w" + i + "_" + k, {className:""}, w[1] + 0.02); });
+  tl.set("#cap" + i, {opacity:0}, D.gend[i]);
+});
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0);
+</script></body></html>

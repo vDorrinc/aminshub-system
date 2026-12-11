@@ -19,3 +19,4 @@ Owner (11 Dec 2026): "amar brand color use korbe ar amar logo ta left top e rakh
 **How to apply:**
 - In any style template (e.g. Breaking Update from [[3d-documentary-shorts-style]]), swap the reference's colours for brand green and gold. Reference red cards become green with gold text or gold bars.
 - Put the round logo top-left inside the safe area on every Short.
+- **Logo only (owner, 11 Dec 2026):** "shorts e tumi only amar logo use korbe but logo er nicher oi bar ta use korbe na". On Shorts, show just the round logo top-left: no gold ticker/news bar under it and no "Amin's Hub" name text beside it. Removed from agency-check/build_html.py and caregiver-shorts/make.py.
