@@ -1,0 +1,27 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {"start": 7.75, "end": 8.25, "why": "hush before 'কোম্পানিই নেই'"},
+  {"start": 190.6, "end": 191.08, "why": "hush before the 5 red flags"}
+ ],
+ "music": [
+  {"label": "A hook (tension pad)", "start": 0.0, "end": 33.24, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "B numbers + process + Italy (informational pulse)", "start": 33.24, "end": 142.96, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C real cases + red flags (tension)", "start": 142.96, "end": 219.12, "file": "nebula.mp3", "src_in": 80.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "D verify + Article 23 (informational)", "start": 219.12, "end": 272.0, "file": "level.mp3", "src_in": 60.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "E outro (resolve)", "start": 272.0, "end": 297.9, "file": "event_horizon.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 0.5}
+ ],
+ "ambience": [
+  {"name": "amb_city_light_traffic", "start": 0.0, "end": 9.3, "rel_lu": -27, "fade": 1.0, "why": "Naples street B-roll of the hook"}
+ ],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 8.24, "rel_lu": -12, "why": "'কোম্পানি নেই' stamp"},
+  {"name": "trans_small_sweep", "at": 71.52, "rel_lu": -17, "why": "chapter card: real permit"},
+  {"name": "trans_small_sweep", "at": 109.08, "rel_lu": -17, "why": "chapter card: Italy"},
+  {"name": "trans_small_sweep", "at": 142.96, "rel_lu": -17, "why": "chapter card: 3 real cases"},
+  {"name": "acc_short_bass_hit", "at": 154.96, "rel_lu": -14, "why": "'৯০% নকল' stamp"},
+  {"name": "acc_deep_impact", "at": 191.08, "rel_lu": -13, "why": "5 red flags slam"}
+ ]
+}

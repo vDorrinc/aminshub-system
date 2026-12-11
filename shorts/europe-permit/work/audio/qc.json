@@ -1,0 +1,29 @@
+{
+ "duration_s": 296.36,
+ "voice_lufs": -20.3,
+ "music_vs_voice_while_speaking_db": -21.1,
+ "premaster": {
+  "I": -20.2,
+  "LRA": 2.7,
+  "TP": -6.4
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.7,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "longest_silence_s": 0.28,
+ "sfx_events": 6,
+ "ambience_beds": 1,
+ "music_sections": 5,
+ "missing_assets": [],
+ "loudness_by_section": {
+  "A hook (tension pad)": -14.3,
+  "B numbers + process + Italy (informational pulse)": -14.0,
+  "C real cases + red flags (tension)": -13.8,
+  "D verify + Article 23 (informational)": -14.2,
+  "E outro (resolve)": -14.4
+ }
+}
