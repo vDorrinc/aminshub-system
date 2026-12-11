@@ -1,69 +1,92 @@
-# BanglaOrbit: 90-day content calendar (14 Dec 2026 – 13 Mar 2027)
+# BanglaOrbit: daily calendar, 90 days (12 Dec 2026 – 11 Mar 2027)
 
-**Status:** DRAFT. Waiting for owner approval of the publish slot, the order, and the 3 added non-history topics.
-**Cadence:** 1 long documentary a week, plus 2–3 Shorts cut from it.
-**Proposed slots (to test, then adjust from analytics):**
-- **Long-form:** Saturday, 20:00 Bangladesh time (14:00 GMT). Saturday is a BD weekend evening.
-- **Shorts:** the following Tuesday and Thursday, 20:00 BD.
-**Approval gates:** G1 topic, G2 research and outline, G3 script, G4 first finished videos. Every episode is researched before its script; a date on this calendar does not mean the topic has been verified.
+**Status:** v2 draft, 11 Dec 2026. It replaces the weekly v1 draft. Waiting for owner approval.
+**The full day-by-day list:** [CALENDAR_DAILY_90D.csv](CALENDAR_DAILY_90D.csv), 90 rows with the same columns as the Google Sheet plus 3 new ones.
+**Google Sheet:** "BanglaOrbit ডকুমেন্টারি - ৯০ দিনের ক্যালেন্ডার". It is view-only for Claude's account, so this file is the source until edit access is given.
 
-## Weeks
-| Wk | Dates | Publish (Sat) | Episode | Pillar | Production this week | Shorts (Tue / Thu) |
-|---|---|---|---|---|---|---|
-| 1 | 14–20 Dec | — | — | — | E01 research ✅ → **G2 outline approval** → script → G3. Lock the ElevenLabs voice. Amina master portrait. | — |
-| 2 | 21–27 Dec | — | — | — | E01 voiceover, visuals, edit, thumbnail. E10 research. | — |
-| 3 | 28 Dec–3 Jan | **2 Jan** | **E01 Operation Jackpot** (G4: first finished video, owner approves) | H | E10 script; C1 research | — |
-| 4 | 4–10 Jan | **9 Jan** | **E10 তারামন বিবি** | P | E03 research (sensitive → G2) | 5 Jan, 7 Jan: E01 Shorts ×2 |
-| 5 | 11–17 Jan | **16 Jan** | **C1 জামদানি: যে বুনন UNESCO-র তালিকায়** *(proposed)* | C | E03 script | 12, 14 Jan: E10 Shorts ×2 |
-| 6 | 18–24 Jan | **23 Jan** | **E03 ১৯৪৩-এর দুর্ভিক্ষ** | H | E07 research | 19, 21 Jan: C1 Shorts ×2 |
-| 7 | 25–31 Jan | **30 Jan** | **E07 খান জাহান আলী ও ষাট গম্বুজ** | M | E09 research | 26, 28 Jan: E03 Shorts ×2–3 |
-| 8 | 1–7 Feb | **6 Feb** | **E05 নীল বিদ্রোহ** | H | C2 research | 2, 4 Feb: E07 Shorts ×2 |
-| 9 | 8–14 Feb | **13 Feb** | **C2 পাট: সোনালি আঁশ কেন সোনা হারাল?** *(proposed)* | E | E09 script | 9, 11 Feb: E05 Shorts ×2 |
-| 10 | 15–21 Feb | **20 Feb** (eve of 21 Feb, Ekushey) | **E09 মুক্তিযুদ্ধে বই ও লাইব্রেরি** | H | E02 research | 16, 18 Feb: C2 Shorts ×2 |
-| 11 | 22–28 Feb | **27 Feb** | **E02 প্রথম বিশ্বযুদ্ধে বাংলার সৈনিক** | H | E06 research | 23, 25 Feb: E09 Shorts ×2 |
-| 12 | 1–7 Mar | **6 Mar** | **E06 রাজা প্রতাপাদিত্য** | P / M | C3 research | 2, 4 Mar: E02 Shorts ×2 |
-| 13 | 8–14 Mar | **13 Mar** | **C3 food-history topic** *(proposed; owner picks)* | C | **90-day review.** E04 and E08 research for the 26 March window. | 9, 11 Mar: E06 Shorts ×2 |
+## The rule: something goes out every day
+| Per week | What | Day | Time (Bangladesh) | Owner's voiceover? |
+|---|---|---|---|---|
+| 1 | **Documentary long-form** (E series), 8–9 min | Tuesday | 8 pm (14:00 GMT) | Yes |
+| 1 | **Heritage long-form** (H series, "ঐতিহ্যের গল্প"), 4–5 min, like the Old Dhaka and Lalbagh videos | Saturday | 8 pm | Yes |
+| 5 | **Shorts**, all cut from the long videos | Sun, Mon, Wed, Thu, Fri | 3 pm (09:00 GMT) | No |
 
-**After day 90:**
-- **E04 দেশভাগ ১৯৪৭** (H) goes in the next cycle.
-- **E08 ১৯৭১-এর স্টিমার ঘটনা** stays **ON HOLD** until two independent credible sources confirm the vessel, date, place and people. If it is verified, the natural slot is around **26 March** (Independence Day).
+**Why 2 long + 5 Shorts:**
+- The owner records only the voiceover, so the plan holds at **2 voiceovers a week**: one of about 9 minutes and one of about 5.
+- Everything else is made from those 2 videos: edit, visuals, thumbnails, SEO and the Shorts.
+- Each E episode gives 3 Shorts: a teaser on the Sunday before, then 2 more the following week.
+- Each H episode gives 2 Shorts.
+- That is 5 Shorts a week with no extra recording.
+- The 3 pm Shorts slot matches the 6 cartoon Shorts that are already scheduled, so their time doesn't change.
 
-## Moved in from Amin's Hub (owner decision, 10 Dec 2026)
-Amin's Hub now focuses on প্রবাসী and immigration, so these two topics move here. Each one still goes through G1–G4, and neither has a date yet.
+**Voiceover deadline:**
+- H episodes: 4 days before publishing.
+- E episodes: 5–6 days before, because they are longer and need fact checks.
 
-| Code | Topic | Pillar | Note |
-|---|---|---|---|
-| E11 | সুন্দরবনের রহস্য | M | The Amin's Hub Lalbagh video (17 Dec) ends with a "পরের পর্ব: সুন্দরবনের রহস্য" placard. Its description and pinned comment now point to Bangla Orbit. The sooner it goes out, the better. |
-| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? আসল হিসাবটা (script ready: `shorts/bdindia-neon/script.txt`) | E | This fills the light economy pillar, so it could take one of the history slots. |
+## December (fitting in what is already uploaded)
+| Date | Day | Type | Content | Status |
+|---|---|---|---|---|
+| 12 Dec | Sat | Long | **H01 পুরান ঢাকার ইতিহাস** | Uploaded, Private → schedule for 8 pm |
+| 13 Dec | Sun | Short | Cartoon: মায়ের ৩৭টা ভয়েস | Scheduled for 12 Dec → move to 13 Dec |
+| 14 Dec | Mon | Short | From H01 | To make |
+| 15 Dec | Tue | Long | **H02 লালবাগ কেল্লার সুড়ঙ্গ রহস্য** | Uploaded, Private → schedule for 8 pm |
+| 16 Dec | Wed | Short | Cartoon: মায়ের শেষ ভয়েস | 15 Dec → 16 Dec |
+| 17 Dec | Thu | Short | From H01 | To make |
+| 18 Dec | Fri | Short | From H02 | To make |
+| 19 Dec | Sat | Long | H03 আহসান মঞ্জিল | Voice by 15 Dec |
+| 20 Dec | Sun | Short | Cartoon: সবাই লিস্ট পাঠাল | 19 Dec → 20 Dec |
+| 21 Dec | Mon | Short | From H02 | To make |
+| 22 Dec | Tue | Long | H04 তারা মসজিদ | Voice by 18 Dec |
+| 23 Dec | Wed | Short | Cartoon: ছেঁড়া শার্ট | 22 Dec → 23 Dec |
+| 24–25 Dec | Thu–Fri | Short | From H03 | To make |
+| 26 Dec | Sat | Long | H05 ঢাকেশ্বরী মন্দির | Voice by 22 Dec |
+| 27 Dec | Sun | Short | Cartoon: প্রবাসে প্রথম দিন | 26 Dec → 27 Dec |
+| 28 Dec | Mon | Short | E01 teaser: the Mangro eight | To make |
+| 29 Dec | Tue | Long | **E01 অপারেশন জ্যাকপট** (owner-approved date) | Script locked; voice by 23 Dec |
+| 30 Dec | Wed | Short | Cartoon: প্রবাসী রুমের নিয়ম | 29 Dec → 30 Dec |
+| 31 Dec | Thu | Short | From H04 | To make |
 
-**Proposal (owner decides):** swap E12 into wk 9 or 10, and put E11 in place of a later history slot, such as E02 on 27 Feb.
+**Note on 22 Dec:** Tuesday is the E slot, but E01 isn't ready until 29 Dec, so H04 runs there instead. From January the pattern is regular: E on Tuesday, H on Saturday.
 
-## Pillar check (11 long videos in the 90 days)
-| Pillar | Episodes | Share | Target |
-|---|---|---|---|
-| H history | E01, E03, E05, E09, E02 | 45% | 30–35% |
-| C culture and food | C1, C3 | 18% | 20–25% |
-| E economy and society | C2 | 9% | 20% |
-| M mystery and places | E07, (E06) | ~14% | 10–15% |
-| P people | E10, (E06) | ~14% | 10–15% |
+## Long-form order
+| Tue (E, documentary) | Sat (H, heritage) |
+|---|---|
+| 15 Dec H02 Lalbagh (already made) | 12 Dec H01 Old Dhaka (already made) |
+| 22 Dec H04 তারা মসজিদ | 19 Dec H03 আহসান মঞ্জিল |
+| 29 Dec **E01 অপারেশন জ্যাকপট** | 26 Dec H05 ঢাকেশ্বরী মন্দির |
+| 5 Jan E02 তারামন বিবি | 2 Jan H06 বড় কাটরা ও ছোট কাটরা |
+| 12 Jan E03 খান জাহান আলী ও বাগেরহাট | 9 Jan H07 মহাস্থানগড় |
+| 19 Jan E04 নীল বিদ্রোহ | 16 Jan H08 পাহাড়পুর বৌদ্ধ বিহার |
+| 26 Jan E05 প্রথম বিশ্বযুদ্ধে বাঙালি সৈনিক | 23 Jan H09 কান্তজীর মন্দির |
+| 2 Feb E06 ১৯৪৩-এর মন্বন্তর | 30 Jan H10 পানাম নগর |
+| 9 Feb E07 রাজা প্রতাপাদিত্য | 6 Feb H11 জামদানি |
+| 16 Feb E08 মুক্তিযুদ্ধে বই ও পাঠাগার | 13 Feb H12 পাট: সোনালি আঁশ |
+| 23 Feb E09 ১৯৪৭-এর বাংলা ভাগ | 20 Feb H13 শহীদ মিনারের ইতিহাস (eve of 21 Feb) |
+| 2 Mar E10 ১৯৭১-এর স্টিমার ঘটনা (alternative if not verified) | 27 Feb H14 শশী লজ |
+| 9 Mar buffer / Q&A | 6 Mar H15 বলধা গার্ডেন |
 
-The owner's first 10 topics are mostly history, so even with three added topics, history runs heavy and economy runs light. **Proposal:** in the next cycle, replace two history slots with economy or society topics, such as how remittance shaped village Bangladesh, or the story of the garment industry. Research comes first, as always.
+- The E order follows the owner's Google Sheet.
+- **H topics H03–H15 are proposals and need G1 approval.** They continue the Old Dhaka / Lalbagh direction: heritage places that are well documented and easy to research fast.
+- **Special Shorts:**
+  - 7 Mar: the 7 March speech (the only Short that needs its own voiceover).
+  - 11 Mar: season highlights.
 
-## Why this order
-- **E01 first:** it is the strongest hook in the set (a secret mission, radio songs, a submarine defection), and it is already researched.
-- **E10 next:** a biography of a woman freedom fighter, which also changes the voice of the channel early.
-- **Mixing:** a culture or economy video after every two or three heavy history episodes keeps the channel from feeling like a war-only channel.
-- **E03 (famine) and E09 (libraries) are sensitive:** each gets a G2 research and outline approval.
-- **E09 on 20 Feb:** this ties a memory-and-culture story to Ekushey (21 Feb).
-- **E08 stays out** until verified, as the brief requires.
+## Voiceover deadlines for the owner
+| Voice due | Episode | Publishes |
+|---|---|---|
+| 15 Dec | H03 আহসান মঞ্জিল | 19 Dec |
+| 18 Dec | H04 তারা মসজিদ | 22 Dec |
+| 22 Dec | H05 ঢাকেশ্বরী মন্দির | 26 Dec |
+| 23 Dec | E01 অপারেশন জ্যাকপট | 29 Dec |
+| 29 Dec | H06 কাটরা | 2 Jan |
+| 31 Dec | E02 তারামন বিবি | 5 Jan |
+| From Jan | Every Tuesday and Thursday, one voiceover | — |
 
-## Resolved: cartoon Shorts (10 Dec)
-The owner chose to post them on Bangla Orbit. All 6 are scheduled for 12–29 Dec (IDs are in `youtube/upload-bangla-orbit-shorts-dec.md`).
+- I send each script at least 3 days before its voice deadline.
 
-## Original note (kept for record)
-Bangla Orbit already has **6 cartoon Shorts (প্রবাসীর গল্প)** planned for 12–29 Dec, in `youtube/upload-bangla-orbit-shorts-dec.md`. They are fiction about overseas workers and point viewers to Amin's Hub. They don't fit the new "documentary and history" identity, and they would train the algorithm on a different audience just before E01 launches.
-**Options:**
-- **(a)** Move them to Amin's Hub, where that series lives (recommended).
-- **(b)** Post them on Bangla Orbit anyway, then stop.
-- **(c)** Drop them.
-**Owner decides.**
+## Risks
+- **The first 3 weeks are tight.** H03–H05 need research, scripts and voice within days.
+  - If a voiceover is late, that day's long slot takes a Short and the episode moves back one slot.
+- **Old off-topic videos on the channel:** 2024 news and politics clips, and 2026 political Shorts.
+  - They don't match the history identity and can confuse YouTube about who the channel is for.
+  - Hiding them is the owner's decision. I won't change them.
