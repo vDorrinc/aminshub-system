@@ -3,7 +3,7 @@
 > - B: **rTbtSMtgKz0** (Tue 15 Dec, 9:00)
 > - C: **XRrBiDRRSlk** (Wed 16 Dec, 9:00)
 >
-> The old copies with the bar (id8IuOkGI20, pGR_WfJsN7Y) are now **Private**. Agency fg8RnFqpdP0 (old bar) was also set to **Private** on 11 Dec, so 12 Dec has no Short.
+> The old copies with the bar (id8IuOkGI20, pGR_WfJsN7Y) are now **Private**. Agency fg8RnFqpdP0 (old bar) was also set to **Private** on 11 Dec, and the logo-only version was re-uploaded as **KfrRy9mCb3Y** (Sat 12 Dec, 9:00).
 
 # Upload package: daily Shorts, 12–20 Dec 2026 (Amin's Hub)
 
