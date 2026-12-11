@@ -61,7 +61,7 @@ m2[h0:h1] *= np.linspace(1, 0.25, h1 - h0)[:, None]; m2[h1:h1 + int(.4 * SR)] *=
 fx = np.zeros((N, 2))
 for s in (S[2], S[3], S[4]):
     place(fx, load_sfx('trans_small_sweep', VL, -16), s)
-place(fx, load_sfx('acc_short_bass_hit', VL, -12), 3.61 + 0.25)        # 'most asked' stamp lands
+place(fx, load_sfx('acc_short_bass_hit', VL, -12), 3.5 + 0.25)        # 'most asked' stamp lands
 place(fx, load_sfx('foley_page_turn', VL, -14), S[2] + 1.3)            # licence card
 place(fx, load_sfx('foley_slow_typing', VL, -16, fade_out=.2, max_len=1.3), S[3] + 2.5)  # typing URL/RL
 place(fx, load_sfx('acc_deep_impact', VL, -11, max_len=2.5, fade_out=.6), S[4] + 4.55)   # don't hand over money/passport

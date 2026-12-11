@@ -1,0 +1,9 @@
+﻿<!doctype html><html><body style="margin:0;background:transparent"><canvas id="c" width="708" height="708"></canvas>
+<script type="module">
+import { drawPerson, CAST } from './rig.js';
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+window.draw = (face) => { ctx.clearRect(0,0,708,708); drawPerson(ctx, CAST.host, { x: 354, y: 380 + 740*1.95, s: 1.95, shadow: false, noLegs: true, face }); return c.toDataURL('image/png'); };
+window.ready = 1;
+</script></body></html>
+
+

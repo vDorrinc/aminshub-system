@@ -243,15 +243,15 @@ fadeUp("#brandTxt", .1);
 // S1
 slam("#s1pill", 0.0);
 pop("#c1", 0.25);
-pop("#c2", 1.77);
-pop("#c3", 2.97);
-tl.fromTo("#stamp", {{opacity:0, scale:2.4, rotation:-8}}, {{opacity:1, scale:1, rotation:-8, duration:.25, ease:"power4.in"}}, 3.61);
-out(["#c1","#c2","#c3","#stamp","#s1pill"], 5.0);
-fadeUp("#noName", 5.25);
-tl.fromTo("#strike", {{scaleX:0}}, {{scaleX:1, duration:.3, ease:"power2.out"}}, 6.33);
-out("#noName", 6.95);
-fadeUp("#s1h", 7.15);
-tl.fromTo("#three", {{opacity:0, scale:.3}}, {{opacity:1, scale:1, duration:.4, ease:"back.out(2.2)"}}, 8.7);
+pop("#c2", 1.85);
+pop("#c3", 2.85);
+tl.fromTo("#stamp", {{opacity:0, scale:2.4, rotation:-8}}, {{opacity:1, scale:1, rotation:-8, duration:.25, ease:"power4.in"}}, 3.5);
+out(["#c1","#c2","#c3","#stamp","#s1pill"], 4.85);
+fadeUp("#noName", 5.1);
+tl.fromTo("#strike", {{scaleX:0}}, {{scaleX:1, duration:.3, ease:"power2.out"}}, 6.3);
+out("#noName", 6.85);
+fadeUp("#s1h", 7.1);
+tl.fromTo("#three", {{opacity:0, scale:.3}}, {{opacity:1, scale:1, duration:.4, ease:"back.out(2.2)"}}, 8.95);
 
 // S2
 const s2 = S[2];
@@ -301,7 +301,7 @@ fadeUp("#disc", s5 + 4.9);
 tl.to(["#pip","#caps","#brandTxt","#logo","#ticker"], {{opacity:0, duration:.3}}, s5 + 3.95);
 
 // host pip windows
-[[5.1, 10.0], [S[3] + 1.0, S[4] - 0.05], [S[5] - 0.05, S[5] + 3.9]].forEach(([a, b]) => {{
+[[5.0, S[2] - 0.3], [S[3] + 1.0, S[4] - 0.05], [S[5] - 0.05, S[5] + 3.9]].forEach(([a, b]) => {{
   tl.fromTo("#pip", {{opacity:0, scale:.5}}, {{opacity:1, scale:1, duration:.3, ease:"back.out(2)"}}, a);
   tl.to("#pip", {{opacity:0, duration:.2}}, b);
 }});
