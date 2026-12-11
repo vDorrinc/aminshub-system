@@ -156,7 +156,7 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:var(--g);
     <div class="card" id="c2" style="top:695px"><div class="cmt"><div class="av" style="background:#5a7f3e">ক</div><div><div class="who">আরেকজন দর্শক</div><div class="txt">কোন এজেন্সির সাথে কথা বলবো?</div></div></div></div>
     <div class="card" id="c3" style="top:880px"><div class="cmt"><div class="av" style="background:#8a6d1f">স</div><div><div class="who">আরেকজন দর্শক</div><div class="txt">ভালো এজেন্সি আর কত টাকা লাগবে?</div></div></div></div>
     <div id="stamp">সবচেয়ে বেশি প্রশ্ন</div>
-    <div id="noName"><div class="big">এজেন্সির নাম<div id="strike"></div></div><div class="sub">আমরা কারো নাম সুপারিশ করি না</div></div>
+    <div id="noName"><div class="big">এজেন্সির নাম<div id="strike"></div></div><div class="sub">আমি কারো নাম সুপারিশ করি না</div></div>
     <div class="head narrow" id="s1h" style="top:600px">আসল এজেন্সি চেনার</div>
     <div id="three"><div class="n">৩</div><div class="t">ধাপ</div></div>
   </div>
@@ -205,13 +205,13 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:var(--g);
       <div class="li"><div class="tk" id="t2">✓</div>ভিসা ও চাকরির চুক্তি</div>
       <div class="li"><div class="tk" id="t3">✓</div>মেডিকেল ও ট্রেনিং</div>
       <div class="li" style="border:0"><div class="tk" id="t4">✓</div>বিএমইটি ছাড়পত্র</div>
-      <div class="lt" id="lt">পুরো চেকলিস্ট আমাদের চ্যানেলে</div>
+      <div class="lt" id="lt">পুরো চেকলিস্ট আমার চ্যানেলে</div>
     </div>
     <div id="end"><div id="endLogo"><img src="assets/logo_round.png"></div>
       <div id="endName">Amin's Hub</div><div id="endSub">প্রবাসীদের জন্য সঠিক তথ্য</div>
       <div id="followBtn">ফলো করুন<div id="followDone">✓ ফলো করা হলো</div></div>
       <svg id="cursor" viewBox="0 0 70 96"><path d="M6 4 L6 78 L24 62 L36 90 L48 84 L36 57 L60 57 Z" fill="#fff" stroke="#072016" stroke-width="5" stroke-linejoin="round"/></svg>
-      <div id="disc">আমরা কোনো এজেন্সি নই<br>সিদ্ধান্তের আগে সরকারি সূত্রে যাচাই করুন</div></div>
+      <div id="disc">আমি কোনো এজেন্সি নই<br>সিদ্ধান্তের আগে সরকারি সূত্রে যাচাই করুন</div></div>
   </div>
 
   <!-- persistent brand + host + captions -->

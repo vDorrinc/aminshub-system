@@ -225,7 +225,7 @@ tl.to("#s5 > *", {opacity:0, duration:.25}, 47.7);
     ]
     photos = ['bigben_blue', 'padlock_gate', 'care_home', 'nurse_scrubs']
     endt = 'UK কেয়ারগিভার ভিসা: <span class="gold">নতুন নিয়ম</span>'
-    disc = 'সূত্র: gov.uk (Skilled Worker visa)<br>আমরা কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
+    disc = 'সূত্র: gov.uk (Skilled Worker visa)<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
     return html, js, pip, sfx, photos, endt, disc
 
 def scenes_B():
@@ -312,7 +312,7 @@ tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
     ]
     photos = ['care_wheel', 'exam_test', 'jp_books', 'care_tea']
     endt = 'জাপানে কেয়ারগিভার: <span class="gold">৩টা পরীক্ষা</span>'
-    disc = 'সূত্র: ssw.go.jp • jpf.go.jp/jft-basic<br>আমরা কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
+    disc = 'সূত্র: ssw.go.jp • jpf.go.jp/jft-basic<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
     return html, js, pip, sfx, photos, endt, disc
 
 def scenes_C():
@@ -392,7 +392,7 @@ tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
     ]
     photos = ['diploma', 'train_manikin']
     endt = 'কেয়ারগিভার কোর্স: <span class="gold">গ্যারান্টি নেই</span>'
-    disc = 'সূত্র: boesl.gov.bd • কোর্সের তথ্য প্রতিষ্ঠান থেকে যাচাই করুন<br>আমরা কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
+    disc = 'সূত্র: boesl.gov.bd • কোর্সের তথ্য প্রতিষ্ঠান থেকে যাচাই করুন<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
     return html, js, pip, sfx, photos, endt, disc
 
 SCENES = {'A': scenes_A, 'B': scenes_B, 'C': scenes_C}

@@ -32,3 +32,4 @@
 - [Amin voice + host](amin-voice-and-host.md) — ALL videos: Amin clone on eleven_v4 s50/sim75 (UK video setup); host = Dhaka Naam CAST.host, not Shanto
 - [Daily publishing rule](daily-publishing-rule.md) — publish daily: long Mon/Thu + Fri cartoon, Shorts Tue/Wed/Sat/Sun; preview Shorts to owner before uploading
 - [Shorts cover style](shorts-cover-style.md) — Shorts covers copy the রসগোল্লা cover: full-bleed photo, big white+yellow headline, red banner; builder shorts/covers/make_covers.mjs
+- [First person singular](first-person-singular.md) — one-person channel: always আমি/আমার, never আমরা/আমাদের in scripts, text, descriptions
