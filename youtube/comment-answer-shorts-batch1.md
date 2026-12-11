@@ -1,6 +1,6 @@
 # Comment-answer Shorts, batch 1 (Amin's Hub)
 
-**Written:** 10 Dec 2026. **Status:** scripts drafted, waiting for the owner's OK. Nothing has been recorded or uploaded.
+**Written:** 10 Dec 2026. **Status (11 Dec):** Short 1 is rendered in the **Breaking Update** style with brand colours and the logo top-left: `shorts/agency-check/out/agency-check-short.mp4` (40.7 s, −14 LUFS). It is not uploaded yet. Shorts 2–5 are scripts only.
 
 **Source of the questions:** the 37 viewer comments collected on 6 Dec (`comment-replies-2026-12-06.md`), grouped by topic. The five most-asked or most useful topics are picked below.
 
@@ -34,7 +34,8 @@
 
 ---
 
-## Short 1: এজেন্সি আসল নাকি ভুয়া? ৩ ধাপে যাচাই
+## Short 1: এজেন্সি আসল নাকি ভুয়া? ৩ ধাপে যাচাই (RENDERED 11 Dec)
+Build: `shorts/agency-check` (tts.py → prep.py → build_html.py → hyperframes render → mix.py → ffmpeg mux). The voice script was lightly adapted from the draft below; the final text is in `lines.json`. Host Shanto (our cartoon host) appears in a PiP; the certificate and BMET-site visuals are labelled "নমুনা ছবি". Upload: turn on the altered/synthetic content label (AI voice).
 **Title:** এজেন্সি আসল নাকি ভুয়া? ৩ ধাপে যাচাই করুন #shorts #বিদেশে_চাকরি
 **On screen at 0:00:** the comment "কোন এজেন্সি ভালো"
 

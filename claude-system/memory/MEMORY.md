@@ -28,3 +28,4 @@
 - [Bangla Orbit channel](banglaorbit-channel.md) — 2nd channel: Bangla history documentaries; system in banglaorbit/, 4 owner gates, E01 Jackpot outline awaiting G2
 - [Bangla Orbit Shorts](bangla-orbit-shorts.md) — cartoon Shorts go to the other channel @Banglaorbit, not Amin's Hub; builder shorts/cartoon-shorts
 - [3D Story, 3D Map, Dark Map, Red Grid News, Breaking Update styles](3d-documentary-shorts-style.md) — Shorts styles 9–13 (models+archive / satellite map / dark map / red-grid news / breaking step cards); all 13 style names in youtube/STYLES.md
+- [Brand kit](amins-hub-brand-kit.md) — green #072016 + gold #E7C037 + white; round logo shorts/nz/assets/logo_round.png top-left on every Short

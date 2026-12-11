@@ -51,3 +51,6 @@ youtube/desh-deulia/captioned/
 career/
 
 shorts/fb-reels/work/
+
+# EULA font copies inside projects
+shorts/**/assets/fonts/ador-*.ttf
