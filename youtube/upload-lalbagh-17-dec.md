@@ -89,3 +89,5 @@ lalbagh fort, lalbagh kella, লালবাগ কেল্লা, লালব
 - **Accuracy:** no fake "ghost" figure. That would contradict the video's honest framing.
 
 - [x] 10 Dec: Studio description line changed from 'পরের পর্ব: সুন্দরবনের রহস্য।' to the Bangla Orbit pointer (verified after reload). Pinned comment still to post after it goes live.
+
+- **11 Dec 2026:** the Amin's Hub copy (https://youtu.be/pPBrt6ZIDBU) was set to **Private** at the owner's request. The 17 Dec slot now goes to the visa check video.
