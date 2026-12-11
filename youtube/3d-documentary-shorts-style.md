@@ -102,3 +102,29 @@ Learned 11 Dec 2026 from reference D: [r5jYQSuFS6w](https://www.youtube.com/shor
 - Keep our informational audio profile (music 20–25 dB under the voice, very few SFX); the reference is louder.
 
 **Caution:** this reference is small (8.8K views, 0 comments, lowest engagement of the four refs). The look is worth copying for news speed, but it is not proven to drive comments the way Dark Map was.
+
+---
+
+# Breaking Update (style 13)
+
+Learned 11 Dec 2026 from reference E: [eC6nLbYSyk0](https://www.youtube.com/shorts/eC6nLbYSyk0) "Germany Updates Visa Rules 2025" (Vedantu Study Abroad, Hindi, 0:56, 108K views, 4.3K likes, engagement 4.0%, the best of the 5 refs).
+
+**Look**
+- **Hook:** a "BREAKING NEWS" banner in red and blue blocks snaps in on black, with a news riser SFX. The voice says "Big news for Indian students…" (the audience is named in the first line).
+- **Graphics:** a waving 3D country flag; flat vector passport, visa form and stamp icons pop up from below.
+- **Big text cards, not running captions.** Text is 1–3 words in ALL CAPS, heavy condensed sans, white on solid red `#FF0000` boxes with navy blue accents, centred mid-screen ("FEB 2025", "STEP 1", "SLOT CONFIRM", "JULY 2025").
+- **Step list:** "FOLLOW THESE STEPS" → STEP 1–4, each a red card followed by a matching stock shot (calendar on a laptop, visa centre, files).
+- **Money and date callouts:** an infographic card with a big red price badge (blocked account amount).
+- **Presenter:** short talking-head jump cuts in front of a red grid. A circular PiP head floats over a screen mock-up (email, official portal).
+- **Rhythm:** a new visual every 1–1.8 s, cycling text card → stock → presenter → infographic. Cuts are hard; snap wipes, pops and thuds land on the text.
+- **Sound:** high-energy human voice, a steady corporate/electronic beat, swooshes.
+- **Ending:** "check the official German mission website", then a thumbnail-style end card.
+
+**Best for:** Amin's Hub "নতুন নিয়ম" Shorts, e.g. "মালয়েশিয়ার নতুন নিয়ম: ৪ ধাপে আবেদন", Italy Nulla Osta steps, UK rule changes.
+
+**Our version**
+- Text cards in Li Ador Noirrit Bold (white on red). Hook line names the audience: "প্রবাসী ভাইদের জন্য বড় খবর".
+- **Presenter:** AI Presenter Amina (style 7) or our cartoon host, never a fake real person. The PiP circle sits over a screenshot of the official page (GOV.UK, BMET, embassy) with its URL visible as the source.
+- **Stock:** Pexels or Pixabay, ask before each download. Flag and passport icons are our own vectors.
+- **Amounts and dates:** every number on a card needs an official source in the description, plus the "এজেন্সি নই / আইনি পরামর্শ নয়" line. The reference has no sources; we must.
+- **Voice:** energetic but no fake urgency ("🤯", "viral") per voice.md. Music stays under the voice per our audio profile.

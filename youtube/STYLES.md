@@ -16,5 +16,6 @@ Say the name and I build in that style. Before every video I still ask which sty
 | 10 | **3D Map** | 9:16 Shorts | 3D globe/satellite terrain, glowing borders, routes, rivers, icons, cross-sections | youtube/3d-documentary-shorts-style.md (ref B) |
 | 11 | **Dark Map** | 9:16 Shorts | Dark relief map, one continuous camera (no cuts), colour-coded regions, HUD cards, chat bubbles, red key words | youtube/3d-documentary-shorts-style.md (ref C) |
 | 12 | **Red Grid News** | 9:16 Shorts | Red-tinted stock B-roll over a glowing synthwave grid, yellow-on-black stacked pills, centre keyword slams, glitch cuts every 2 s | youtube/3d-documentary-shorts-style.md (ref D) |
+| 13 | **Breaking Update** | 9:16 Shorts | "Breaking news" snap-in, white-on-red 1–3 word cards, STEP 1–4 list, waving flag + passport icons, presenter PiP over official site, cut every 1–2 s | youtube/3d-documentary-shorts-style.md (ref E) |
 
 All styles: Li Ador Noirrit Bold on-screen text, informational audio profile (−14 LUFS), sources cited, ask before downloads.
