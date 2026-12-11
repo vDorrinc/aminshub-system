@@ -1,0 +1,75 @@
+# 3D Story and 3D Map: two named Shorts styles (styles 9 and 10)
+
+The owner calls a style by name and production starts in that style:
+- **"3D Story"** = reference A: 3D models (planes, buildings, generic people) + real archive photos as proof + explainer graphics (airflow arrows, cost bar, scale comparison). For a person, building or event story.
+- **"3D Map"** = reference B: 3D globe and satellite terrain + glowing borders, routes, rivers, fault lines, icons, cross-section diagrams. For geography, routes, "where/how far/how many".
+
+Both share the hook card, captions, sound and credit rules below.
+
+Learned 11 Dec 2026 from two Bangla Shorts the owner shared. Copy the STYLE only: never their scripts, models, footage or layouts.
+
+| Ref | Channel | Length | Views (11 Dec) | Look |
+|---|---|---|---|---|
+| A. [UgVunH2CPbo](https://www.youtube.com/shorts/UgVunH2CPbo) "এসি ছাড়াই জেদ্দা এয়ারপোর্ট ঠান্ডা রাখার বাঙালি কৌশল!" | Mahbub Rahman | 1:47 | 470K, 17K likes, 4,752 views/hour, outlier 3.4× | ~70% 3D models (plane, tents, crowds), ~25% real archive photos, ~5% 2D graphics |
+| B. [sy_e8PZ-ZoM](https://www.youtube.com/shorts/sy_e8PZ-ZoM) "১৩ কোটি বছর আগে বাংলাদেশ কোথায় ছিল? 🌍" | Bongo Specter | 2:50 | 60K | 3D globe and satellite terrain + 2D map graphics; no photos, no AI footage |
+
+**Not really "AI video".** Neither uses AI-generated footage. Both are 3D renders (models or satellite terrain) plus motion graphics, with a calm human-sounding narrator. That is good news: it is honest, rights-clean and buildable with our own tools.
+
+## What makes them work
+1. **Hook = a contradiction or a big number in sentence 1.** A: "ইস্পাতের ইঞ্জিনিয়ার, কাপড়ের ছাদ". B: "১৩ কোটি বছর আগে". The hook card sits top-centre in 2 lines (line 1 white, line 2 yellow).
+2. **A Bangladeshi link to a global thing.** A: a Dhaka-born engineer built the Hajj terminal every Bangladeshi pilgrim stands under. B: your own district's soil.
+3. **The camera never stops.** Slow push, orbit, tilt, fly-through; a new focal point every 2.5–4 s.
+4. **Explain with graphics, not words.** Airflow arrows (blue in, orange out), a red cost bar filling up, a 15-storey building next to a pylon for scale, plates drifting with a speed tag "বছরে ১৮ সেমি", glowing outlines, red fault lines, green "নতুন চর" / red "ভাঙন".
+5. **Real proof cut in** (A): archive photos with Ken Burns, a 1979 aerial photo, a magazine cover. Each has a small credit line on screen.
+6. **Captions:** bottom third, 2–4 words, white with black stroke; A highlights the active word in yellow.
+7. **Sound:** calm documentary voice (~130–140 wpm), low ambient music, real ambience (jet engines, wind), soft whooshes on moves, UI pops when a label appears, a low rumble for impacts.
+8. **Credits:** micro-text on screen + a full source list in the description (A lists 12 sources plus every image/model/sound licence).
+9. **Ending:** an emotional or personal CTA. A: "হজে যাওয়া পরিবারের মানুষকে পাঠিয়ে দিন". B: "আপনার জেলা কোন মাটির উপর? কমেন্টে জানান". A also teases the long video.
+
+## Palette and type
+- Text: yellow `#FFD200` + white, soft drop shadow, Li Ador Noirrit Bold (our rule), topic card top-centre.
+- A: warm desert ochre / gold / sky blue. B: ocean blue `#0E2A47`, terrain green `#2D5A27`, gold `#E5A93C`, red/cyan for lines.
+- Light vignette top and bottom so text reads on bright sky or sand.
+
+## How we can build it
+- **Maps (style B):** a Three.js or HyperFrames scene with a terrain/DEM texture and our own vector overlays (borders, routes, arrows). Imagery licence must allow video use with credit: check before each download (Esri/Maxar terms, NASA Blue Marble and Natural Earth are free). Google Earth Studio needs Google's attribution and terms; ask first.
+- **Models (style A):** simple low-poly 3D in Three.js (planes, buildings, people), or CC BY / CC0 models from Sketchfab or Poly Haven with credit. Ask before each download.
+- **Archive photos:** Wikimedia Commons PD / CC with the credit on screen, logged in ASSETS.md.
+- **Captions, cards, arrows, bars:** HyperFrames (registry has map overlays, kinetic captions, charts).
+- **Sound:** our sfx-kit + informational audio profile (music 20–25 dB under voice, −14 LUFS).
+- Format 1080×1920, 30 fps, 60–110 s (A's 1:47 is the stronger performer).
+
+## Topic fit
+- **Amin's Hub (immigration):** routes and maps suit it well, e.g. "ঢাকা থেকে কুয়ালালামপুর: একজন শ্রমিকের ভিসা কোন কোন অফিস ঘুরে যায়", "কোন দেশে কত বাংলাদেশি কাজ করেন" (map with sourced numbers), the comment-answer Shorts.
+- **Bangla Orbit (history/geography):** style B is almost made for it (বদ্বীপ, নদী, পুরনো জনপদ).
+
+## Rules that still apply
+- Every number needs a cited source; myths labelled.
+- No fabricated photos of real people; 3D figures are generic.
+- Owner picks the style before each video.
+
+---
+
+# Dark Map (style 11)
+
+Learned 11 Dec 2026 from reference C: [UdsiB9ydaBg](https://www.youtube.com/shorts/UdsiB9ydaBg) "একই দেশ, তবু ৩টা ভাষা? ঢাকা থেকে ২০০ কিমি দূরেই সব বদলে যায়!" (Bongo Specter, 1:57, 135K views, 393 comments, outlier 3.9×). This is a sibling of **3D Map**, but different enough to name on its own.
+
+**How it differs from 3D Map**
+- **Dark mode.** The map is a dark, desaturated relief map (oceans charcoal `#0d0f12`) with a heavy vignette, where 3D Map uses natural green/blue satellite colours.
+- **One canvas, no cuts.** The whole video is one map with a 2.5D virtual camera that zooms into region 1, pans to region 2, then pulls out to summarise.
+- **Colour-coded regions.** Each region has its own soft colour (purple, sea green, slate blue, ochre) and lights up when discussed. Alerts and key words are neon red `#FF3B30`, paths gold.
+- **HUD cards.** Dark frosted rounded cards with a thin white border, white text, grey secondary text, plus drop pins with a pulse.
+- **Chat bubbles** pop up on the map to show what people say in each region.
+- **Dashed distance lines** shoot out from a centre city with a km label ("২০০ কিলোমিটার দূরে").
+- **Rivers and routes glow** as they trace in (trim-path reveal); boats or arrows move along trade routes; coloured arrows converge to show rival powers.
+- **Hook card:** line 1 white, line 2 big glowing red ("একই দেশ, তবু / ভাষা আলাদা!"); it returns at the end over the fully lit map.
+- **Captions:** bottom, 2–4 words, white with key words in red.
+- **Sound:** brisk documentary voice, low pulsing ambient synth, whoosh on each pan, pop/click for each card, a soft "laser" hum as lines trace.
+- **Credits:** map imagery credit in micro-text (Esri etc.).
+- **Ending:** an identity question ("আপনার জেলার ভাষায় প্রিয় একটা বাক্য কমেন্টে লিখুন"). That one line drew 393 comments.
+
+**Best for:** comparing regions or countries. For example:
+- On Amin's Hub: "কোন দেশে বাংলাদেশিরা কোন কাজ করেন" (sourced map), "মালয়েশিয়া বনাম সৌদি: খরচ, বেতন, নিয়ম", and visa routes from Dhaka.
+- On Bangla Orbit: regional history.
+
+**Build:** HyperFrames or Three.js. Make one large map plate (licensed DEM/hillshade, darkened) and drive the camera with one timeline; region masks come from GeoJSON (Natural Earth or GADM, check each licence before download).

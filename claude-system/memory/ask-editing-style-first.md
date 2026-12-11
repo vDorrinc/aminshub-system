@@ -18,6 +18,10 @@ Options to offer (one line each):
 - [[bangla-cartoon-video-style]] (cartoon host, bright look)
 - [[neon-explainer-style]] (dark canvas, lime keyword captions, node graphs, chapter cards)
 - [[ai-presenter-style]] (AI host Amina talks to camera, podcast look, stacked keyword captions)
+- 2D Cartoon Story ([[ferar-ticket-series]], [[weekly-cartoon-story-slot]])
+- 3D Story, 3D Map and Dark Map ([[3d-documentary-shorts-style]], Shorts)
+
+Full name index: youtube/STYLES.md. When the owner just says a style name (e.g. "3D Map e short banao"), that IS the pick: start in that style without asking again.
 
 **Why:** user instruction on 4 Dec 2026: "ekhon theke tumi amake jiggesh korbe kon editing style e video hobe".
 **How to apply:** every new video, even when one style seems obvious from the topic. Put the recommended style first, marked (Recommended).
