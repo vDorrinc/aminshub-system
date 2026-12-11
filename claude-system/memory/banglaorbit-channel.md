@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 357e5d74-5af0-458c-aa20-98cf3f0e748a
-  modified: 2026-12-11T16:52:14.434Z
+  modified: 2026-12-11T16:58:02.531Z
 ---
 
 On 10 Dec 2026 the user handed Claude full production management of **Bangla Orbit**, a separate channel from Amin's Hub. Its positioning is "অজানা গল্প। অবিশ্বাস্য সত্য। ইতিহাসের নতুন দৃষ্টিভঙ্গি।": cinematic 8–10 min Bangla documentaries, 1 a week, plus 2–3 Shorts each. Amina is the presenter, ElevenLabs voices a female Bangla narrator, and the style is cinekit.
@@ -42,6 +42,13 @@ The PDF playbook the user sent lost all its English text, so use BRIEF.md instea
 - **Videos made Private:** at the owner's request, 18 old off-topic long videos and 32 Shorts (news and politics) were set to Private. The 90s TV ads video stayed Public; it is the top performer.
 - **Studio:** Bangla Orbit is a brand channel on the same Google account. Switch through youtube.com/account → All channels.
 - **Nostalgia:** the owner likes "old is gold" emotional nostalgia (BTV era) as a content direction. 14 ideas are in the sheet (N01–N14), true events only, and no old clips or songs because of copyright.
+- **Styles chosen by the owner on 11 Dec:** E documentaries use **Cinematic Editorial**; N nostalgia uses **Story Film**. Both carry Bangla Orbit's saffron-yellow colours and logo, not Amin's Hub branding. Styles for the H heritage episodes and the Shorts are still open.
+- **Nostalgia slots:**
+  - N05 Meena: 26 Dec. No Meena art, because UNICEF owns the copyright.
+  - N10 games: 9 Jan.
+  - N11 school-gate snacks: 23 Jan.
+  - N06 clay bank: 27 Feb.
+  - N09 Eid card: 6 Mar.
 - **Still open:** owner approval for the schedule dates of the 2 Private long videos and the 6 cartoon Shorts.
 
 Related: [[ai-presenter-style]], [[cinematic-editorial-system]], [[script-writing-system]].
