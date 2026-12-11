@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      .broll { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; z-index: 1; }
+      #overlay { z-index: 5; } #captions { z-index: 6; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="302.400" data-width="1920" data-height="1080">
+      <video id="v1" class="clip broll" src="assets/clips/departure_board.mp4" data-start="0.000" data-duration="2.400" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v2" class="clip broll" src="assets/clips/plane_takeoff.mp4" data-start="2.400" data-duration="2.440" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v3" class="clip broll" src="assets/clips/checkin_queue.mp4" data-start="4.840" data-duration="3.080" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v4" class="clip broll" src="assets/clips/boarding.mp4" data-start="7.920" data-duration="2.760" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v5" class="clip broll" src="assets/clips/airport_busy.mp4" data-start="10.680" data-duration="3.080" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v6" class="clip broll" src="assets/clips/cash_count.mp4" data-start="13.760" data-duration="6.320" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v7" class="clip broll" src="assets/clips/phone_hands.mp4" data-start="20.080" data-duration="5.480" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v8" class="clip broll" src="assets/clips/riyadh_highway.mp4" data-start="25.560" data-duration="6.560" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v9" class="clip broll" src="assets/clips/man_head_shake.mp4" data-start="32.120" data-duration="5.280" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v10" class="clip broll" src="assets/clips/docs_working.mp4" data-start="37.400" data-duration="5.093" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v11" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="42.493" data-duration="5.093" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v12" class="clip broll" src="assets/clips/signing_docs.mp4" data-start="47.587" data-duration="5.093" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v13" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="52.680" data-duration="4.973" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v14" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="57.653" data-duration="4.973" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v15" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="62.627" data-duration="4.973" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v16" class="clip broll" src="assets/clips/phone_typing.mp4" data-start="67.600" data-duration="4.080" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v17" class="clip broll" src="assets/clips/riyadh_highway.mp4" data-start="71.680" data-duration="4.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v18" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="75.780" data-duration="4.100" data-media-start="4.97" data-track-index="0" muted playsinline></video>
+      <video id="v19" class="clip broll" src="assets/clips/riyadh_drive.mp4" data-start="79.880" data-duration="4.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v20" class="clip broll" src="assets/clips/riyadh_highway.mp4" data-start="83.980" data-duration="4.100" data-media-start="4.10" data-track-index="0" muted playsinline></video>
+      <video id="v21" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="88.080" data-duration="4.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v22" class="clip broll" src="assets/clips/riyadh_drive.mp4" data-start="92.180" data-duration="4.100" data-media-start="4.10" data-track-index="0" muted playsinline></video>
+      <video id="v23" class="clip broll" src="assets/clips/riyadh_highway.mp4" data-start="96.280" data-duration="4.560" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v24" class="clip broll" src="assets/clips/riyadh_highway.mp4" data-start="100.840" data-duration="4.560" data-media-start="4.56" data-track-index="0" muted playsinline></video>
+      <video id="v25" class="clip broll" src="assets/clips/dubai_skyline.mp4" data-start="105.400" data-duration="4.160" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v26" class="clip broll" src="assets/clips/dubai_streets.mp4" data-start="109.560" data-duration="4.160" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v27" class="clip broll" src="assets/clips/dubai_skyline.mp4" data-start="113.720" data-duration="4.160" data-media-start="4.16" data-track-index="0" muted playsinline></video>
+      <video id="v28" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="117.880" data-duration="4.150" data-media-start="4.97" data-track-index="0" muted playsinline></video>
+      <video id="v29" class="clip broll" src="assets/clips/dubai_drive.mp4" data-start="122.030" data-duration="4.150" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v30" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="126.180" data-duration="4.150" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v31" class="clip broll" src="assets/clips/dubai_drive.mp4" data-start="130.330" data-duration="4.150" data-media-start="4.15" data-track-index="0" muted playsinline></video>
+      <video id="v32" class="clip broll" src="assets/clips/dubai_drive.mp4" data-start="134.480" data-duration="4.560" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v33" class="clip broll" src="assets/clips/kl_petronas.mp4" data-start="139.040" data-duration="4.280" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v34" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="143.320" data-duration="4.280" data-media-start="4.10" data-track-index="0" muted playsinline></video>
+      <video id="v35" class="clip broll" src="assets/clips/kl_petronas.mp4" data-start="147.600" data-duration="4.280" data-media-start="4.28" data-track-index="0" muted playsinline></video>
+      <video id="v36" class="clip broll" src="assets/clips/laptop_person.mp4" data-start="151.880" data-duration="4.280" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v37" class="clip broll" src="assets/clips/kl_aerial.mp4" data-start="156.160" data-duration="3.933" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v38" class="clip broll" src="assets/clips/phone_typing.mp4" data-start="160.093" data-duration="3.933" data-media-start="4.08" data-track-index="0" muted playsinline></video>
+      <video id="v39" class="clip broll" src="assets/clips/kl_aerial.mp4" data-start="164.027" data-duration="3.933" data-media-start="3.93" data-track-index="0" muted playsinline></video>
+      <video id="v40" class="clip broll" src="assets/clips/doha_dhow.mp4" data-start="167.960" data-duration="4.016" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v41" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="171.976" data-duration="4.016" data-media-start="4.15" data-track-index="0" muted playsinline></video>
+      <video id="v42" class="clip broll" src="assets/clips/doha_promenade.mp4" data-start="175.992" data-duration="4.016" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v43" class="clip broll" src="assets/clips/doha_dhow.mp4" data-start="180.008" data-duration="4.016" data-media-start="4.02" data-track-index="0" muted playsinline></video>
+      <video id="v44" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="184.024" data-duration="4.016" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v45" class="clip broll" src="assets/clips/doha_promenade.mp4" data-start="188.040" data-duration="4.100" data-media-start="4.02" data-track-index="0" muted playsinline></video>
+      <video id="v46" class="clip broll" src="assets/clips/doha_promenade.mp4" data-start="192.140" data-duration="4.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v47" class="clip broll" src="assets/clips/dhaka_aerial.mp4" data-start="196.240" data-duration="5.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v48" class="clip broll" src="assets/clips/dhaka_street.mp4" data-start="201.340" data-duration="5.100" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v49" class="clip broll" src="assets/clips/phone_hands.mp4" data-start="206.440" data-duration="5.480" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v50" class="clip broll" src="assets/clips/phone_hands.mp4" data-start="211.920" data-duration="5.480" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v51" class="clip broll" src="assets/clips/cash_hand.mp4" data-start="217.400" data-duration="3.640" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v52" class="clip broll" src="assets/clips/cash_hand.mp4" data-start="221.040" data-duration="3.640" data-media-start="3.64" data-track-index="0" muted playsinline></video>
+      <video id="v53" class="clip broll" src="assets/clips/man_head_shake.mp4" data-start="224.680" data-duration="4.440" data-media-start="5.28" data-track-index="0" muted playsinline></video>
+      <video id="v54" class="clip broll" src="assets/clips/worried_head.mp4" data-start="229.120" data-duration="4.440" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v55" class="clip broll" src="assets/clips/phone_typing.mp4" data-start="233.560" data-duration="5.480" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v56" class="clip broll" src="assets/clips/phone_hands.mp4" data-start="239.040" data-duration="5.040" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v57" class="clip broll" src="assets/clips/signing_docs.mp4" data-start="244.080" data-duration="5.200" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v58" class="clip broll" src="assets/clips/cash_count.mp4" data-start="249.280" data-duration="3.640" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v59" class="clip broll" src="assets/clips/cash_hand.mp4" data-start="252.920" data-duration="3.640" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v60" class="clip broll" src="assets/clips/docs_working.mp4" data-start="256.560" data-duration="4.424" data-media-start="5.09" data-track-index="0" muted playsinline></video>
+      <video id="v61" class="clip broll" src="assets/clips/signing_docs.mp4" data-start="260.984" data-duration="4.424" data-media-start="5.20" data-track-index="0" muted playsinline></video>
+      <video id="v62" class="clip broll" src="assets/clips/laptop_typing.mp4" data-start="265.408" data-duration="4.424" data-media-start="4.02" data-track-index="0" muted playsinline></video>
+      <video id="v63" class="clip broll" src="assets/clips/worried_head.mp4" data-start="269.832" data-duration="4.424" data-media-start="4.44" data-track-index="0" muted playsinline></video>
+      <video id="v64" class="clip broll" src="assets/clips/docs_working.mp4" data-start="274.256" data-duration="4.424" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v65" class="clip broll" src="assets/clips/window_clouds.mp4" data-start="278.680" data-duration="4.744" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <video id="v66" class="clip broll" src="assets/clips/airport_busy.mp4" data-start="283.424" data-duration="4.744" data-media-start="3.08" data-track-index="0" muted playsinline></video>
+      <video id="v67" class="clip broll" src="assets/clips/plane_takeoff.mp4" data-start="288.168" data-duration="4.744" data-media-start="2.44" data-track-index="0" muted playsinline></video>
+      <video id="v68" class="clip broll" src="assets/clips/window_clouds.mp4" data-start="292.912" data-duration="4.744" data-media-start="4.74" data-track-index="0" muted playsinline></video>
+      <video id="v69" class="clip broll" src="assets/clips/airport_busy.mp4" data-start="297.656" data-duration="4.744" data-media-start="0.00" data-track-index="0" muted playsinline></video>
+      <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="302.400" data-track-index="3" data-volume="1"></audio>
+      <div id="overlay" data-composition-id="overlay" data-composition-src="compositions/overlay.html" data-start="0" data-duration="302.400" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="302.400" data-track-index="5" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#v1", {scale: 1.000}, {scale: 1.120, duration: 2.400, ease: "none"}, 0.000);
+      tl.fromTo("#v2", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.120, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 2.400);
+      tl.to("#v1", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 2.100);
+      tl.fromTo("#v2", {scale: 1.120}, {scale: 1.000, duration: 1.990, ease: "none"}, 2.850);
+      tl.fromTo("#v3", {scale: 1.000}, {scale: 1.120, duration: 3.080, ease: "none"}, 4.840);
+      tl.fromTo("#v4", {scale: 1.120}, {scale: 1.140, duration: 1.880, ease: "none"}, 7.920);
+      tl.fromTo("#v4", {scale: 1.140, filter: "blur(0px)"}, {keyframes: [{scale: 1.42, filter: "blur(6px)", duration: 0.1, ease: "power4.out"}, {filter: "blur(0px)", duration: 0.12}]}, 9.800);
+      tl.fromTo("#v4", {scale: 1.420}, {scale: 1.480, duration: 0.630, ease: "none"}, 10.050);
+      tl.fromTo("#v5", {scale: 1.000}, {scale: 1.120, duration: 3.080, ease: "none"}, 10.680);
+      tl.fromTo("#v6", {scale: 1.120}, {scale: 1.000, duration: 6.320, ease: "none"}, 13.760);
+      tl.fromTo("#v7", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 20.080);
+      tl.to("#v6", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 19.780);
+      tl.fromTo("#v7", {scale: 1.000}, {scale: 1.120, duration: 5.030, ease: "none"}, 20.530);
+      tl.fromTo("#v8", {scale: 1.120}, {scale: 1.000, duration: 6.560, ease: "none"}, 25.560);
+      tl.fromTo("#v9", {scale: 1.000}, {scale: 1.020, duration: 1.000, ease: "none"}, 32.120);
+      tl.fromTo("#v9", {scale: 1.020, filter: "blur(0px)"}, {keyframes: [{scale: 1.42, filter: "blur(6px)", duration: 0.1, ease: "power4.out"}, {filter: "blur(0px)", duration: 0.12}]}, 33.120);
+      tl.fromTo("#v9", {scale: 1.420}, {scale: 1.480, duration: 4.030, ease: "none"}, 33.370);
+      tl.fromTo("#v10", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.120, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 37.400);
+      tl.to("#v9", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 37.100);
+      tl.fromTo("#v10", {scale: 1.120}, {scale: 1.000, duration: 4.643, ease: "none"}, 37.850);
+      tl.fromTo("#v11", {scale: 1.000}, {scale: 1.120, duration: 5.093, ease: "none"}, 42.493);
+      tl.fromTo("#v12", {scale: 1.120}, {scale: 1.000, duration: 5.093, ease: "none"}, 47.587);
+      tl.fromTo("#v13", {scale: 1.000}, {scale: 1.120, duration: 4.973, ease: "none"}, 52.680);
+      tl.fromTo("#v14", {scale: 1.120}, {scale: 1.000, duration: 4.973, ease: "none"}, 57.653);
+      tl.fromTo("#v15", {scale: 1.000}, {scale: 1.120, duration: 4.973, ease: "none"}, 62.627);
+      tl.fromTo("#v16", {scale: 1.120}, {scale: 1.000, duration: 4.080, ease: "none"}, 67.600);
+      tl.fromTo("#v17", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 71.680);
+      tl.to("#v16", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 71.380);
+      tl.fromTo("#v17", {scale: 1.000}, {scale: 1.120, duration: 3.650, ease: "none"}, 72.130);
+      tl.fromTo("#v18", {scale: 1.120}, {scale: 1.000, duration: 4.100, ease: "none"}, 75.780);
+      tl.fromTo("#v19", {scale: 1.000}, {scale: 1.120, duration: 4.100, ease: "none"}, 79.880);
+      tl.fromTo("#v20", {scale: 1.120}, {scale: 1.000, duration: 4.100, ease: "none"}, 83.980);
+      tl.fromTo("#v21", {scale: 1.000}, {scale: 1.120, duration: 4.100, ease: "none"}, 88.080);
+      tl.fromTo("#v22", {scale: 1.120}, {scale: 1.000, duration: 4.100, ease: "none"}, 92.180);
+      tl.fromTo("#v23", {scale: 1.000}, {scale: 1.120, duration: 4.560, ease: "none"}, 96.280);
+      tl.fromTo("#v24", {scale: 1.120}, {scale: 1.000, duration: 4.560, ease: "none"}, 100.840);
+      tl.fromTo("#v25", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 105.400);
+      tl.to("#v24", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 105.100);
+      tl.fromTo("#v25", {scale: 1.000}, {scale: 1.120, duration: 3.710, ease: "none"}, 105.850);
+      tl.fromTo("#v26", {scale: 1.120}, {scale: 1.000, duration: 4.160, ease: "none"}, 109.560);
+      tl.fromTo("#v27", {scale: 1.000}, {scale: 1.120, duration: 4.160, ease: "none"}, 113.720);
+      tl.fromTo("#v28", {scale: 1.120}, {scale: 1.000, duration: 4.150, ease: "none"}, 117.880);
+      tl.fromTo("#v29", {scale: 1.000}, {scale: 1.120, duration: 4.150, ease: "none"}, 122.030);
+      tl.fromTo("#v30", {scale: 1.120}, {scale: 1.000, duration: 4.150, ease: "none"}, 126.180);
+      tl.fromTo("#v31", {scale: 1.000}, {scale: 1.120, duration: 4.150, ease: "none"}, 130.330);
+      tl.fromTo("#v32", {scale: 1.120}, {scale: 1.000, duration: 4.560, ease: "none"}, 134.480);
+      tl.fromTo("#v33", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 139.040);
+      tl.to("#v32", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 138.740);
+      tl.fromTo("#v33", {scale: 1.000}, {scale: 1.120, duration: 3.830, ease: "none"}, 139.490);
+      tl.fromTo("#v34", {scale: 1.120}, {scale: 1.000, duration: 4.280, ease: "none"}, 143.320);
+      tl.fromTo("#v35", {scale: 1.000}, {scale: 1.120, duration: 4.280, ease: "none"}, 147.600);
+      tl.fromTo("#v36", {scale: 1.120}, {scale: 1.000, duration: 4.280, ease: "none"}, 151.880);
+      tl.fromTo("#v37", {scale: 1.000}, {scale: 1.120, duration: 3.933, ease: "none"}, 156.160);
+      tl.fromTo("#v38", {scale: 1.120}, {scale: 1.000, duration: 3.933, ease: "none"}, 160.093);
+      tl.fromTo("#v39", {scale: 1.000}, {scale: 1.120, duration: 3.933, ease: "none"}, 164.027);
+      tl.fromTo("#v40", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.120, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 167.960);
+      tl.to("#v39", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 167.660);
+      tl.fromTo("#v40", {scale: 1.120}, {scale: 1.000, duration: 3.566, ease: "none"}, 168.410);
+      tl.fromTo("#v41", {scale: 1.000}, {scale: 1.120, duration: 4.016, ease: "none"}, 171.976);
+      tl.fromTo("#v42", {scale: 1.120}, {scale: 1.000, duration: 4.016, ease: "none"}, 175.992);
+      tl.fromTo("#v43", {scale: 1.000}, {scale: 1.120, duration: 4.016, ease: "none"}, 180.008);
+      tl.fromTo("#v44", {scale: 1.120}, {scale: 1.000, duration: 4.016, ease: "none"}, 184.024);
+      tl.fromTo("#v45", {scale: 1.000}, {scale: 1.120, duration: 4.100, ease: "none"}, 188.040);
+      tl.fromTo("#v46", {scale: 1.120}, {scale: 1.000, duration: 4.100, ease: "none"}, 192.140);
+      tl.fromTo("#v47", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 196.240);
+      tl.to("#v46", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 195.940);
+      tl.fromTo("#v47", {scale: 1.000}, {scale: 1.120, duration: 4.650, ease: "none"}, 196.690);
+      tl.fromTo("#v48", {scale: 1.120}, {scale: 1.000, duration: 5.100, ease: "none"}, 201.340);
+      tl.fromTo("#v49", {scale: 1.000}, {scale: 1.120, duration: 5.480, ease: "none"}, 206.440);
+      tl.fromTo("#v50", {scale: 1.120}, {scale: 1.000, duration: 5.480, ease: "none"}, 211.920);
+      tl.fromTo("#v51", {scale: 1.000}, {scale: 1.120, duration: 3.640, ease: "none"}, 217.400);
+      tl.fromTo("#v52", {scale: 1.120}, {scale: 1.000, duration: 3.640, ease: "none"}, 221.040);
+      tl.fromTo("#v53", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.000, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 224.680);
+      tl.to("#v52", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 224.380);
+      tl.fromTo("#v53", {scale: 1.000}, {scale: 1.120, duration: 3.990, ease: "none"}, 225.130);
+      tl.fromTo("#v54", {scale: 1.120}, {scale: 1.000, duration: 4.440, ease: "none"}, 229.120);
+      tl.fromTo("#v55", {scale: 1.000}, {scale: 1.120, duration: 5.480, ease: "none"}, 233.560);
+      tl.fromTo("#v56", {scale: 1.120}, {scale: 1.000, duration: 5.040, ease: "none"}, 239.040);
+      tl.fromTo("#v57", {scale: 1.000}, {scale: 1.120, duration: 5.200, ease: "none"}, 244.080);
+      tl.fromTo("#v58", {scale: 1.120}, {scale: 1.000, duration: 3.640, ease: "none"}, 249.280);
+      tl.fromTo("#v59", {scale: 1.000}, {scale: 1.020, duration: 1.680, ease: "none"}, 252.920);
+      tl.fromTo("#v59", {scale: 1.020, filter: "blur(0px)"}, {keyframes: [{scale: 1.42, filter: "blur(6px)", duration: 0.1, ease: "power4.out"}, {filter: "blur(0px)", duration: 0.12}]}, 254.600);
+      tl.fromTo("#v59", {scale: 1.420}, {scale: 1.480, duration: 1.710, ease: "none"}, 254.850);
+      tl.fromTo("#v60", {scale: 1.7, filter: "blur(16px)"}, {scale: 1.120, filter: "blur(0px)", duration: 0.45, ease: "power3.out"}, 256.560);
+      tl.to("#v59", {scale: 1.8, filter: "blur(12px)", duration: 0.3, ease: "power2.in"}, 256.260);
+      tl.fromTo("#v60", {scale: 1.120}, {scale: 1.000, duration: 3.974, ease: "none"}, 257.010);
+      tl.fromTo("#v61", {scale: 1.000}, {scale: 1.120, duration: 4.424, ease: "none"}, 260.984);
+      tl.fromTo("#v62", {scale: 1.120}, {scale: 1.000, duration: 4.424, ease: "none"}, 265.408);
+      tl.fromTo("#v63", {scale: 1.000}, {scale: 1.120, duration: 4.424, ease: "none"}, 269.832);
+      tl.fromTo("#v64", {scale: 1.120}, {scale: 1.000, duration: 4.424, ease: "none"}, 274.256);
+      tl.fromTo("#v65", {scale: 1.000}, {scale: 1.120, duration: 4.744, ease: "none"}, 278.680);
+      tl.fromTo("#v66", {scale: 1.120}, {scale: 1.000, duration: 4.744, ease: "none"}, 283.424);
+      tl.fromTo("#v67", {scale: 1.000}, {scale: 1.120, duration: 4.744, ease: "none"}, 288.168);
+      tl.fromTo("#v68", {scale: 1.120}, {scale: 1.000, duration: 4.744, ease: "none"}, 292.912);
+      tl.fromTo("#v69", {scale: 1.000}, {scale: 1.120, duration: 4.744, ease: "none"}, 297.656);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

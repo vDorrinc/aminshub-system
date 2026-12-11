@@ -1,0 +1,27 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {"start": 12.35, "end": 12.85, "why": "hush before the 'নকল' reveal"},
+  {"start": 224.2, "end": 224.7, "why": "hush before the 5 red flags"}
+ ],
+ "music": [
+  {"label": "A hook (tension pad)", "start": 0.0, "end": 37.4, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "B how-to portals (informational pulse)", "start": 37.4, "end": 224.7, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C red flags + match (tension)", "start": 224.7, "end": 278.7, "file": "nebula.mp3", "src_in": 80.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "D outro (resolve)", "start": 278.7, "end": 302.4, "file": "event_horizon.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 0.5}
+ ],
+ "ambience": [
+  {"name": "amb_airport_terminal", "start": 0.0, "end": 10.6, "rel_lu": -27, "fade": 1.0, "why": "airport B-roll of the hook"}
+ ],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 12.8, "rel_lu": -12, "why": "'নকল ভিসা' stamp"},
+  {"name": "trans_small_sweep", "at": 71.7, "rel_lu": -17, "why": "chapter card Saudi"},
+  {"name": "trans_small_sweep", "at": 105.4, "rel_lu": -17, "why": "chapter card UAE"},
+  {"name": "trans_small_sweep", "at": 139.05, "rel_lu": -17, "why": "chapter card Malaysia"},
+  {"name": "trans_small_sweep", "at": 167.96, "rel_lu": -17, "why": "chapter card Qatar"},
+  {"name": "acc_short_bass_hit", "at": 222.64, "rel_lu": -14, "why": "'বৈধ রাস্তা না' stamp"},
+  {"name": "acc_deep_impact", "at": 224.7, "rel_lu": -13, "why": "5 red flags slam"}
+ ]
+}

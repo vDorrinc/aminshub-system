@@ -49,6 +49,6 @@ The PDF playbook the user sent lost all its English text, so use BRIEF.md instea
   - N11 school-gate snacks: 23 Jan.
   - N06 clay bank: 27 Feb.
   - N09 Eid card: 6 Mar.
-- **Still open:** owner approval for the schedule dates of the 2 Private long videos and the 6 cartoon Shorts.
+- **Done 11 Dec:** H01 scheduled 12 Dec + H02 scheduled 15 Dec, both 14:00 GMT (8pm BD), cinekit thumbnails (cine/projects/puran-dhaka + lalbagh) uploaded; 6 cartoon Shorts moved to 13/16/20/23/27/30 Dec 09:00 GMT. Studio date-picker: click date field, pick day; time list option needs scroll_to; time zone GMT+0.
 
 Related: [[ai-presenter-style]], [[cinematic-editorial-system]], [[script-writing-system]].

@@ -4,8 +4,8 @@ Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · �
 
 | Ep | Topic | Pillar | Planned publish | G1 topic | Research | G2 outline | Script / G3 | VO | Edit | G4 / QA | Published | 24h | 7d | 28d |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| H01 | পুরান ঢাকার ইতিহাস | Heritage | Sat 12 Dec 2026 | ✅ | ✅ | — | ✅ | ✅ | ✅ | ⏸ schedule approval | ⬜ (Private) | | | |
-| H02 | লালবাগ কেল্লার সুড়ঙ্গ রহস্য | Heritage | Tue 15 Dec 2026 | ✅ | ✅ | — | ✅ | ✅ | ✅ | ⏸ schedule approval | ⬜ (Private) | | | |
+| H01 | পুরান ঢাকার ইতিহাস | Heritage | Sat 12 Dec 2026 | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ | 📅 Scheduled 8pm BD + thumbnail | | | |
+| H02 | লালবাগ কেল্লার সুড়ঙ্গ রহস্য | Heritage | Tue 15 Dec 2026 | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ | 📅 Scheduled 8pm BD + thumbnail | | | |
 | E01 | Operation Jackpot | H | Sat 2 Jan 2027 | ✅ (brief) | ✅ round 1 (round 2 books pending) | ✅ 10 Dec | ⏸ v01 written, awaiting G3 | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E10 | তারামন বিবি | P | Sat 9 Jan | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | C1 | জামদানি | C | Sat 16 Jan | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
