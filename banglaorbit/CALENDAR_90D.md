@@ -39,6 +39,7 @@
 | 22 Dec | Tue | Long | H04 তারা মসজিদ | Voice by 18 Dec |
 | 23 Dec | Wed | Short | Cartoon: ছেঁড়া শার্ট | 22 Dec → 23 Dec |
 | 24–25 Dec | Thu–Fri | Short | From H03 | To make |
+| 24 Dec | Thu | Long (extra) | E12 টাকার মান (YSvAD_wySVk), 8 pm BD | Scheduled |
 | 26 Dec | Sat | Long | N05 মীনা কার্টুনের গল্প | Voice by 22 Dec |
 | 27 Dec | Sun | Short | Cartoon: প্রবাসে প্রথম দিন | 26 Dec → 27 Dec |
 | 28 Dec | Mon | Short | E01 teaser: the Mangro eight | To make |

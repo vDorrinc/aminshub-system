@@ -18,7 +18,7 @@ Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · �
 | E06 | রাজা প্রতাপাদিত্য | P/M | Sat 6 Mar | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | C3 | food history (owner picks) | C | Sat 13 Mar | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E11 | সুন্দরবনের রহস্য (from Amin's Hub) | M | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
-| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? (from Amin's Hub; Amin's Hub copy eNew4N-rg3Q set Private 12 Dec; **uploaded to Bangla Orbit 12 Dec as YSvAD_wySVk, Private, date not set**; file downloaded from Studio as 720p, same title/tags/thumbnail, Bangla Orbit footer, Education) | E | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? (from Amin's Hub; Amin's Hub copy eNew4N-rg3Q set Private 12 Dec; **uploaded to Bangla Orbit 12 Dec as YSvAD_wySVk, scheduled Thu 24 Dec 2026 8 pm BD (14:00 GMT)**; file downloaded from Studio as 720p, same title/tags/thumbnail, Bangla Orbit footer, Education) | E | Thu 24 Dec 8 pm | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E04 | দেশভাগ ১৯৪৭ | H | next cycle | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E08 | ১৯৭১ স্টিমার ঘটনা | H | ~26 Mar if verified | ⛔ needs 2 sources | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 
@@ -26,5 +26,5 @@ Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · �
 - [ ] Pick and lock the ElevenLabs Bangla female documentary voice (`voice-preset.md`).
 - [ ] Amina master portrait (`shorts/ai-host/character/amina-master-*.png`) for the 16:9 studio framing.
 - [x] Cartoon Shorts: posted on Bangla Orbit, all 6 scheduled for 12–29 Dec (10 Dec).
-- [ ] Give E11 and E12 dates (owner).
+- [ ] Give E11 date (owner). E12 set: Thu 24 Dec.
 - [ ] Owner signs in to the Bangla Orbit YouTube channel in Chrome when it is time to upload.
