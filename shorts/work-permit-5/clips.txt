@@ -1,0 +1,18 @@
+32979972 tokyo_street
+32979955 tokyo_traffic
+37596049 japan_factory
+29051561 chalkboard_hello
+6672346 exam_class
+29233121 seoul_street
+29078492 seoul_market
+38415766 shipyard_weld
+41007989 riyadh_traffic
+33532478 desert_workers
+35779294 kl_aerial
+15668868 kl_petronas
+31005377 palm_plantation
+9902316 tv_news
+6046350 welder
+32243654 warehouse_forklift
+# removed after QC 12 Dec: passport_map (shows a Russian passport), riyadh_highway (skyline not clearly Riyadh)
+# shipyard_weld looks South Asian, use only for generic work, not for Korea
