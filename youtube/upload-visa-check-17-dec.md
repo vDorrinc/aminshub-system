@@ -52,5 +52,5 @@ visa check online, ভিসা চেক, saudi visa check, dubai visa check, m
 
 ## Status
 - [x] 11 Dec 2026: uploaded to Amin's Hub as https://youtu.be/MSwnp0837eU and scheduled for **Thu 17 Dec 2026, 9:00 AM GMT**. Title, description, tags and thumbnail are set. Not made for kids. Altered content: No. Monetization: On. Ad suitability: "None of the above".
-- [ ] End screen: add it once HD processing finishes.
+- [x] 12 Dec 2026: end screen saved for the last 20 s: video element → বিদেশ যেতে কি কি লাগে? (4TebfyWpCiA) (left, below the logo) + Subscribe (top right).
 - [x] 11 Dec: the owner chose to set the Lalbagh Amin's Hub copy (pPBrt6ZIDBU) to Private; "Changes saved" confirmed.

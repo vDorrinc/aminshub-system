@@ -49,4 +49,4 @@ The visa check video (MSwnp0837eU, goes live 17 Dec) plus the subscribe element.
 ## Status
 - [x] 11 Dec 2026: owner approved the preview ("Ha, schedule koro").
 - [x] 11 Dec 2026: uploaded to Amin's Hub as https://youtu.be/BV1Chruwpc8 and scheduled for **Mon 21 Dec 2026, 9:00 AM GMT** ("Video scheduled" confirmed). Title, description, 12 tags and thumbnail are set. Not made for kids. Altered content: No. Monetization: On. Ad suitability: "None of the above".
-- [ ] End screen: add it once HD processing finishes.
+- [x] 12 Dec 2026: end screen saved for the last 20 s: video element → visa check MSwnp0837eU (Studio warns it shows only once that video is public, which is 17 Dec, before this one goes live) (left, below the logo) + Subscribe (top right).
