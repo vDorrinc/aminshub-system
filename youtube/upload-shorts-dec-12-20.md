@@ -2,6 +2,10 @@
 > - A: **MCXhXEjihzU** (Sun 13 Dec, 9:00)
 > - B: **rTbtSMtgKz0** (Tue 15 Dec, 9:00)
 > - C: **XRrBiDRRSlk** (Wed 16 Dec, 9:00)
+> - D: **jcDqnNd6qYg** (Sat 19 Dec, 9:00), built 12 Dec, owner approved the preview
+> - E: **qKH9GsvZPjw** (Sun 20 Dec, 9:00), built 12 Dec, owner approved the preview
+>
+> D and E settings: cover from `shorts/covers/out/cover-D.jpg` / `cover-E.jpg`, not made for kids, altered content No, category Education, ad suitability "None of the above". Studio confirmed "Video scheduled" for both.
 >
 > The old copies with the bar (id8IuOkGI20, pGR_WfJsN7Y) are now **Private**. Agency fg8RnFqpdP0 (old bar) was also set to **Private** on 11 Dec, and the logo-only version was re-uploaded as **KfrRy9mCb3Y** (Sat 12 Dec, 9:00).
 

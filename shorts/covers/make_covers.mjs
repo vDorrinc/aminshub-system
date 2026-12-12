@@ -17,6 +17,8 @@ const COVERS = [
   { id: 'A', photo: 'bigben_fog', pos: '40% 50%', head: 'UK কেয়ারগিভার<br>ভিসা কি <y>বন্ধ?</y>', band: '২০২৫ থেকে নতুন নিয়ম' },
   { id: 'B', photo: 'tokyo_elder', pos: '50% 50%', head: 'জাপানে কেয়ারগিভার<br><y>কোন ৩টা পরীক্ষা?</y>', band: 'SSW ভিসার আসল নিয়ম' },
   { id: 'C', photo: 'diploma', pos: '62% 50%', head: 'কোর্স করলেই কি<br><y>ভিসা নিশ্চিত?</y>', band: 'আসল সত্যিটা জানুন' },
+  { id: 'D', photo: 'berlin', pos: '50% 50%', head: 'ইউরোপ কেয়ারগিভার<br><y>ভিসা প্যাকেজ?</y>', band: 'টাকা দেওয়ার আগে ৩ প্রশ্ন' },
+  { id: 'E', photo: 'care_wheel', pos: '50% 50%', head: 'কেয়ারগিভার হয়ে<br><y>বিদেশ যাবেন?</y>', band: '৪ ধাপের চেকলিস্ট' },
 ];
 
 const css = `
