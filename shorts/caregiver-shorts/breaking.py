@@ -395,7 +395,146 @@ tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
     disc = 'সূত্র: boesl.gov.bd • কোর্সের তথ্য প্রতিষ্ঠান থেকে যাচাই করুন<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
     return html, js, pip, sfx, photos, endt, disc
 
-SCENES = {'A': scenes_A, 'B': scenes_B, 'C': scenes_C}
+def scenes_D():
+    S = [0, 5.6, 9.1, 14.9, 17.85]   # hook | myth | truth | countries | 3 questions
+    q = '<div class="row" id="{i}" style="top:{top}px;font-size:62px"><div class="bx">?</div>{t}</div>'
+    html = f'''
+  <div id="s1" class="clip layer" data-start="0" data-duration="{S[1]}" data-track-index="1">
+    <div class="pill" id="p1">সাবধান</div>
+    <div class="photo" id="ph1" style="top:520px"><img src="assets/money_cash.jpg"><div class="lab">"ইউরোপ ভিসা প্যাকেজ"</div></div>
+    <div class="head" id="h1" style="top:1010px;font-size:76px">টাকা দেওয়ার আগে <span class="gold">শুনুন</span></div>
+  </div>
+  <div id="s2" class="clip layer" data-start="{S[1]}" data-duration="{round(S[2]-S[1],3)}" data-track-index="1">
+    <div class="pill" id="p2">অনেকেই ভাবেন</div>
+    <div class="head narrow" id="h2" style="top:600px">ইউরোপ মানে<br><span class="gold">একটাই ভিসা?</span></div>
+  </div>
+  <div id="s3" class="clip layer" data-start="{S[2]}" data-duration="{round(S[3]-S[2],3)}" data-track-index="1">
+    <div class="pill" id="p3">আসল সত্যি</div>
+    <div class="head" id="h3" style="top:560px;font-size:80px">ইউরোপে কেয়ারগিভারের</div>
+    <div class="stamp" id="st3" style="left:170px;top:760px">একটাই ভিসা নেই</div>
+    <div class="badge" id="b3" style="top:1020px">প্রত্যেক দেশের <span class="gold">নিয়ম আলাদা</span></div>
+  </div>
+  <div id="s4" class="clip layer" data-start="{S[3]}" data-duration="{round(S[4]-S[3],3)}" data-track-index="1">
+    <div class="pill" id="p4">দেশ ধরে</div>
+    <div class="photo" id="ph4" style="top:500px"><img src="assets/berlin.jpg"><div class="lab">সবার রাস্তা আলাদা</div></div>
+    <div class="chips" style="top:1020px"><div class="chip" id="c41">জার্মানি</div><div class="chip" id="c42">ইতালি</div><div class="chip" id="c43">রোমানিয়া</div></div>
+  </div>
+  <div id="s5" class="clip layer" data-start="{S[4]}" data-duration="{{DUR_S5}}" data-track-index="1">
+    <div class="pill" id="p5">জিজ্ঞেস করুন</div>
+    <div class="chat" id="ch5" style="top:660px"><div class="who">কেউ যদি বিক্রি করে…</div><div class="txt">ইউরোপ কেয়ারগিভার ভিসা প্যাকেজ</div></div>
+    {q.format(i='r51', top=600, t='কোন দেশ?')}
+    {q.format(i='r52', top=770, t='কোন ভিসা?')}
+    {q.format(i='r53', top=940, t='অফিসিয়াল লিংক কোথায়?')}
+  </div>'''
+    js = '''
+// S1 hook
+slam("#p1", 0.0);
+pop("#ph1", 0.15, {y:120}); kb("#ph1", 0.15, 5.6);
+fadeUp("#h1", 3.5);
+// S2 myth
+slam("#p2", 5.7);
+fadeUp("#h2", 6.6);
+// S3 truth
+slam("#p3", 9.2);
+fadeUp("#h3", 10.3);
+stamp("#st3", 11.95, -6);
+pop("#b3", 13.35, {y:80});
+// S4 countries
+slam("#p4", 14.95);
+pop("#ph4", 14.95, {y:120}); kb("#ph4", 14.95, 17.85);
+pop("#c41", 14.98, {y:40});
+pop("#c42", 15.6, {y:40});
+pop("#c43", 16.05, {y:40});
+// S5 questions
+slam("#p5", 17.95);
+pop("#ch5", 18.6, {y:80});
+out("#ch5", 23.4);
+rowIn("#r51", 24.0);
+rowIn("#r52", 24.85);
+rowIn("#r53", 25.7);
+tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
+'''
+    pip = [[5.7, 9.0], [18.0, 23.3]]
+    sfx = [('trans_small_sweep', s, -16, {}) for s in (5.6, 9.1, 14.9, 17.85)] + [
+        ('acc_short_bass_hit', 11.95 + 0.25, -12, {}),     # একটাই ভিসা নেই stamp
+    ]
+    photos = ['money_cash', 'berlin']
+    endt = 'ইউরোপে কেয়ারগিভার: <span class="gold">দেশ ধরে যাচাই</span>'
+    disc = 'সূত্র: প্রতিটি দেশের সরকারি ইমিগ্রেশন সাইট<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
+    return html, js, pip, sfx, photos, endt, disc
+
+def scenes_E():
+    S = [0, 4.85, 11.4, 16.15, 19.4]   # hook | step 1 | step 2 | step 3 | step 4
+    r = '<div class="row" id="{i}" style="top:{top}px;font-size:56px"><div class="bx{c}">{m}</div>{t}</div>'
+    inst = 'style="top:{top}px;padding:22px 30px 16px"><div style="font-size:54px;line-height:1.15">{t}</div><div style="font-size:42px;color:#2d6b4c;font-weight:600;margin-top:6px">{s}</div>'
+    html = f'''
+  <div id="s1" class="clip layer" data-start="0" data-duration="{S[1]}" data-track-index="1">
+    <div class="pill" id="p1">চেকলিস্ট</div>
+    <div class="head" id="h1" style="top:600px">কেয়ারগিভার হয়ে<br><span class="gold">বিদেশ যাবেন?</span></div>
+    <div class="badge" id="b1" style="top:960px">সেভ করে রাখুন <span class="gold">৪ ধাপ</span></div>
+  </div>
+  <div id="s2" class="clip layer" data-start="{S[1]}" data-duration="{round(S[2]-S[1],3)}" data-track-index="1">
+    <div class="pill" id="p2">ধাপ ১</div>
+    <div class="head" id="h2" style="top:500px;font-size:84px">দেশ ঠিক করুন</div>
+    {r.format(i='r21', top=700, c=' ok', m='✓', t='জাপান: খোলা')}
+    {r.format(i='r22', top=850, c='', m='✕', t='UK: বিদেশ থেকে বন্ধ')}
+    {r.format(i='r23', top=1000, c='', m='!', t='ইউরোপ: দেশ ধরে যাচাই')}
+  </div>
+  <div id="s3" class="clip layer" data-start="{S[2]}" data-duration="{round(S[3]-S[2],3)}" data-track-index="1">
+    <div class="pill" id="p3">ধাপ ২</div>
+    <div class="head" id="h3" style="top:500px;font-size:84px;right:330px;text-align:left">ভাষা শুরু করুন</div>
+    <div class="card" id="k31" {inst.format(top=700, t='জাপান', s='জাপানি ভাষা')}</div>
+    <div class="card" id="k32" {inst.format(top=910, t='UK', s='ইংরেজি B2')}</div>
+  </div>
+  <div id="s4" class="clip layer" data-start="{S[3]}" data-duration="{round(S[4]-S[3],3)}" data-track-index="1">
+    <div class="pill" id="p4">ধাপ ৩</div>
+    <div class="photo" id="ph4" style="top:520px"><img src="assets/diploma.jpg"><div class="lab">কোর্স সার্টিফিকেট</div></div>
+    <div class="stamp" id="st4" style="left:230px;top:1020px">যাচাই করুন</div>
+  </div>
+  <div id="s5" class="clip layer" data-start="{S[4]}" data-duration="{{DUR_S5}}" data-track-index="1">
+    <div class="pill" id="p5">ধাপ ৪</div>
+    <div class="photo" id="ph5" style="top:520px"><img src="assets/money_hand.jpg"><div class="lab">এজেন্টকে টাকা দেওয়ার আগে</div></div>
+    {r.format(i='r51', top=640, c=' ok', m='✓', t='অফিসিয়াল সাইট দেখুন')}
+    {r.format(i='r52', top=800, c=' ok', m='✓', t='BOESL-এর বিজ্ঞপ্তি দেখুন')}
+  </div>'''
+    js = '''
+// S1 hook
+slam("#p1", 0.0);
+fadeUp("#h1", 0.3);
+pop("#b1", 3.4, {y:80});
+// S2 step 1
+slam("#p2", 4.93);
+fadeUp("#h2", 5.2);
+rowIn("#r21", 6.13);
+rowIn("#r22", 7.15);
+rowIn("#r23", 8.86);
+// S3 step 2
+slam("#p3", 11.47);
+fadeUp("#h3", 11.8);
+pop("#k31", 12.69, {y:80});
+pop("#k32", 14.11, {y:80});
+// S4 step 3
+slam("#p4", 16.25);
+pop("#ph4", 16.6, {y:120}); kb("#ph4", 16.6, 19.4);
+stamp("#st4", 18.55, -6);
+// S5 step 4
+slam("#p5", 19.48);
+pop("#ph5", 19.8, {y:120}); kb("#ph5", 19.8, 21.5);
+out("#ph5", 21.45);
+rowIn("#r51", 21.56);
+rowIn("#r52", 23.2);
+tl.to("#s5 > *", {opacity:0, duration:.25}, E - 0.15);
+'''
+    pip = [[11.5, 16.0]]
+    sfx = [('trans_small_sweep', s, -16, {}) for s in (4.85, 11.4, 16.15, 19.4)] + [
+        ('acc_short_bass_hit', 18.55 + 0.25, -12, {}),     # যাচাই করুন stamp
+    ]
+    photos = ['diploma', 'money_hand']
+    endt = 'কেয়ারগিভার: <span class="gold">৪ ধাপের চেকলিস্ট</span>'
+    disc = 'সূত্র: boesl.gov.bd • প্রতিটি দেশের সরকারি সাইট<br>আমি কোনো এজেন্সি নই • এটা আইনি পরামর্শ নয়'
+    return html, js, pip, sfx, photos, endt, disc
+
+SCENES = {'A': scenes_A, 'B': scenes_B, 'C': scenes_C, 'D': scenes_D, 'E': scenes_E}
 
 def build(sid):
     cfg = {c['id']: c for c in json.load(open('shorts.json', encoding='utf-8'))}[sid]
