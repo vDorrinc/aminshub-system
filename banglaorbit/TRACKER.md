@@ -18,7 +18,7 @@ Status codes: ⬜ not started · 🔵 in progress · ⏸ waiting for owner · �
 | E06 | রাজা প্রতাপাদিত্য | P/M | Sat 6 Mar | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | C3 | food history (owner picks) | C | Sat 13 Mar | ⏸ proposed | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E11 | সুন্দরবনের রহস্য (from Amin's Hub) | M | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
-| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? (from Amin's Hub; rendered, Amin's Hub copy eNew4N-rg3Q now Private 12 Dec; file not on this PC, Bangla Orbit upload pending) | E | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
+| E12 | টাকার মান দিয়ে ভারতকে ছাড়িয়ে গেছি? (from Amin's Hub; Amin's Hub copy eNew4N-rg3Q set Private 12 Dec; **uploaded to Bangla Orbit 12 Dec as YSvAD_wySVk, Private, date not set**; file downloaded from Studio as 720p, same title/tags/thumbnail, Bangla Orbit footer, Education) | E | unscheduled | ✅ owner 10 Dec | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E04 | দেশভাগ ১৯৪৭ | H | next cycle | ✅ (brief) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 | E08 | ১৯৭১ স্টিমার ঘটনা | H | ~26 Mar if verified | ⛔ needs 2 sources | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | | | |
 
