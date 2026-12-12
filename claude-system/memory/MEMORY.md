@@ -33,3 +33,4 @@
 - [Daily publishing rule](daily-publishing-rule.md) — publish daily: long Mon/Thu + Fri cartoon, Shorts Tue/Wed/Sat/Sun; preview Shorts to owner before uploading
 - [Shorts cover style](shorts-cover-style.md) — Shorts covers copy the রসগোল্লা cover: full-bleed photo, big white+yellow headline, red banner; builder shorts/covers/make_covers.mjs
 - [First person singular](first-person-singular.md) — one-person channel: always আমি/আমার, never আমরা/আমাদের in scripts, text, descriptions
+- [Next year in titles](next-year-in-titles.md) — from mid-Dec use the coming year (2027) in titles/topics, not 2026
