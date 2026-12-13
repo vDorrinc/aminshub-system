@@ -56,8 +56,8 @@
 | প্ল্যাটফর্ম | অবস্থা | ফরম্যাট | লিংক কোথায় | কী মাপবেন |
 |---|---|---|---|---|
 | **Facebook** (meftahulofficial) | চালু [F] | রোজ Reel (BD রাত ৮টা), রিলিজ দিনে থাম্বনেইল পোস্ট (BD দুপুর ৩টা), বুধবার carousel | প্রথম কমেন্টে [F] | Views, non-follower %, ৩ সেকেন্ড views |
-| **Pinterest** | শুরু হয়নি | Video pin (9:16 ক্লিপ), 2:3 ছবির পিন (১০০০×১৫০০: থাম্বনেইল বা চেকলিস্ট), বিষয় অনুযায়ী board [A] | পিনের destination link-এ সরাসরি [A] | Impressions, outbound clicks |
-| **Quora** | শুরু হয়নি | প্রশ্নের পূর্ণ, কাজের উত্তর (বিদেশ যাওয়া, UK/জাপান ভিসা, বাংলার ইতিহাস); নিজের Space [A]; বাংলা Quora আর ইংরেজি Quora দুটোই দেখা | উত্তরের শেষে "বিস্তারিত ভিডিও", নিজের চ্যানেল বলে পরিচয় দিয়ে [A] | Answer views, link clicks |
+| **Pinterest** (uk.pinterest.com/aminshub) | শুরু ১৩ ডিসেম্বর | Video pin (9:16 ক্লিপ), 2:3 ছবির পিন (১০০০×১৫০০: থাম্বনেইল বা চেকলিস্ট), বিষয় অনুযায়ী board [A] | পিনের destination link-এ সরাসরি [A] | Impressions, outbound clicks |
+| **Quora** (Amins-Hub) | চালু ১০ ডিসেম্বর | প্রশ্নের পূর্ণ, কাজের উত্তর (বিদেশ যাওয়া, UK/জাপান ভিসা, বাংলার ইতিহাস); নিজের Space [A]; বাংলা Quora আর ইংরেজি Quora দুটোই দেখা | উত্তরের শেষে "বিস্তারিত ভিডিও", নিজের চ্যানেল বলে পরিচয় দিয়ে [A] | Answer views, link clicks |
 | **X (Twitter)** | শুরু হয়নি | নেটিভ ভিডিও ক্লিপ, ছোট thread (তথ্য ১-২-৩) [A] | প্রথম reply-তে; মূল পোস্টে লিংক reach কমায় বলে ধারণা [A] | Impressions, link clicks |
 | **Reddit** | শুরু হয়নি | আলোচনায় অংশ নেওয়া, কাজের লেখা পোস্ট; ভিডিও শুধু যেখানে নিয়মে অনুমতি আছে [A] | প্রতিটা subreddit-এর নিয়ম অনুযায়ী; অনেক জায়গায় self-promotion নিষেধ বা সীমিত [A] | Upvotes, comments, YouTube external traffic |
 

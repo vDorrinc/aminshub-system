@@ -41,3 +41,9 @@ Facebook specifics: [[facebook-page-posting]]. Related: [[youtube-growth-manager
   - Typing "1. " starts an auto list, so type later items WITHOUT numbers. Otherwise you get "2. 2.". Fix: Home + Delete x3.
   - Pasted URLs turn into page-title links.
   - After Post, a "Choose answer credential" dialog opens. Choose the profile credential, then Done.
+
+**Pinterest (started 13 Dec 2026):**
+- Account: business account "Amin's Hub", uk.pinterest.com/aminshub (hub: uk.pinterest.com/business/hub/). 22 followers, 8 monthly views. Old boards don't match the channel.
+- Pin images: `shorts/pinterest/make_pins.py` + `pins.json` → `shorts/pinterest/out/<id>.jpg`, 1000×1500. Layout: brand green/gold, logo on a white circle, label pill, Bangla headline, framed thumbnail, English subline, "Watch on YouTube" pill. Run from PowerShell.
+- The link goes on the pin itself. Use English + Bangla keywords in the title and description.
+- Batch 1 draft: `youtube/pinterest-batch1.md` (2 new boards + 3 pins), waiting for approval.
