@@ -6,7 +6,7 @@ Made 13 Dec with the social-content-distribution skill. It follows `cross-platfo
 ---
 
 ## 0. Problem to fix first ⚠️
-- **The Facebook post on Thu 17 Dec at 3 pm (09:00) is a Lalbagh thumbnail post.** The Lalbagh video was made **Private** on 11 Dec and moved to Bangla Orbit. The 17 Dec slot now goes to **ভিসা আসল নাকি নকল?** (MSwnp0837eU).
+- ✅ **Fixed 13 Dec:** the 17 Dec post is now the visa-check post. (Before: a Lalbagh post.) The Lalbagh video was made **Private** on 11 Dec and moved to Bangla Orbit. The 17 Dec slot now goes to **ভিসা আসল নাকি নকল?** (MSwnp0837eU).
 - **Fix:** edit that scheduled post in Planner: new image `shorts/visa-check/thumbnail.jpg` and the new caption in 3B below.
 - The Quora Lalbagh answer (held for 17 Dec) is cancelled. A visa-check answer replaces it.
 

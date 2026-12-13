@@ -27,3 +27,10 @@ The user's Facebook Page for the channel is **facebook.com/meftahulofficial** (s
 - The copyright check can still be running at schedule time. That's fine; Facebook reports the result later.
 - Photo posts: facebook.com/post/create has the same Schedule dialog. Boost is off by default; check it.
 - Week 1 (11–17 Dec) is all scheduled except the carousel. First-comment links are added after each post goes live.
+
+**Editing a scheduled post (learned 13 Dec 2026):**
+1. Open business.facebook.com/latest/content_calendar. The asset switcher may be on the wrong page (it was on "Fresh & Tasty Bangladesh"). Switch to Meftahul Amin (page_id 100978465496409) by typing "Meftahul" in the asset search.
+2. Click the post, then ⋯, then Edit Post.
+3. Text: click the textbox ref first (find "Write in the dialogue box"), then press ctrl+a. Clicking blindly selects the whole page.
+4. Image: trash the old one. "Add photo/video" opens the native picker, so first hook `HTMLInputElement.prototype.click` to catch the file input. Then use file_upload on that ref.
+5. Click Schedule. The date and time are kept.
