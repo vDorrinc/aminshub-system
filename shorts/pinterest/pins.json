@@ -1,8 +1,44 @@
 [
- {"id":"mayer-37","thumb":"shorts/mayer-voice/ep1/thumb-ep1.jpg","label":"প্রবাসীর গল্প · কার্টুন",
-  "head":"মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো","sub":"A Bangla animated story about a migrant worker and his mother"},
- {"id":"caregiver","thumb":"shorts/caregiver-edit/renders/Caregiver-thumbnail.jpg","label":"বিদেশে চাকরি · গাইড",
-  "head":"কেয়ার গিভার ভিসা: জাপান খোলা, UK বন্ধ","sub":"Caregiver visa 2026: Japan vs UK vs Europe (Bangla guide)"},
- {"id":"ferar-ticket","thumb":"shorts/ferar-ticket/ep1/thumb-ep1.jpg","label":"প্রবাসীর গল্প · ৩ পর্বের সিরিজ",
-  "head":"ফেরার টিকিট: বিদেশে গিয়ে জানলো ভিসাটাই মিথ্যা","sub":"Bangla cartoon drama series about a fake visa abroad"}
+ {
+  "id": "mayer-37",
+  "thumb": "shorts/mayer-voice/ep1/thumb-ep1.jpg",
+  "label": "প্রবাসীর গল্প · কার্টুন",
+  "head": "মায়ের ৩৭টা ভয়েস মেসেজ শোনা হয়নি… তারপর যা হলো",
+  "sub": "A Bangla animated story about a migrant worker and his mother"
+ },
+ {
+  "id": "caregiver",
+  "thumb": "shorts/caregiver-edit/renders/Caregiver-thumbnail.jpg",
+  "label": "বিদেশে চাকরি · গাইড",
+  "head": "কেয়ার গিভার ভিসা: জাপান খোলা, UK বন্ধ",
+  "sub": "Caregiver visa 2026: Japan vs UK vs Europe (Bangla guide)"
+ },
+ {
+  "id": "ferar-ticket",
+  "thumb": "shorts/ferar-ticket/ep1/thumb-ep1.jpg",
+  "label": "প্রবাসীর গল্প · ৩ পর্বের সিরিজ",
+  "head": "ফেরার টিকিট: বিদেশে গিয়ে জানলো ভিসাটাই মিথ্যা",
+  "sub": "Bangla cartoon drama series about a fake visa abroad"
+ },
+ {
+  "id": "uk-kemon",
+  "thumb": "shorts/ukkemon-edit/renders/UK-Kemon-thumbnail.jpg",
+  "label": "UK জীবন · গাইড",
+  "head": "UK কেমন দেশ? বেতন, খরচ, NHS আর আবহাওয়া",
+  "sub": "Living in the UK: wages, rent, NHS and weather, honestly (Bangla)"
+ },
+ {
+  "id": "visa-check",
+  "thumb": "shorts/visa-check/thumbnail.jpg",
+  "label": "বিদেশ যাওয়ার আগে · গাইড",
+  "head": "ভিসা আসল নাকি নকল? অনলাইনে চেক করবেন যেভাবে",
+  "sub": "How to check a Saudi, UAE, Malaysia or Qatar visa online (Bangla)"
+ },
+ {
+  "id": "luggage-32kg",
+  "thumb": "shorts/luggage/ep1/thumb-ep1.jpg",
+  "label": "প্রবাসীর গল্প · কার্টুন",
+  "head": "৩২ কেজির লাগেজে সবার জিনিস, নিজের জন্য শুধু একটা ছেঁড়া শার্ট",
+  "sub": "A Bangla animated story about a migrant worker going home"
+ }
 ]
