@@ -82,3 +82,10 @@ The visuals there are on the left and middle, so put the elements on the right s
 3. **"জাপান নাকি UK?"** with both flags and "কেয়ার গিভার ২০২৬".
 
 Style: the video's grid-paper look, with a nurse or caregiver photo cut-out and the big black and blue text. The flags are drawn in SVG, not emoji (emoji flags render as letters).
+
+## Thumbnail A/B test (started 13 Dec 2026)
+Studio "A/B Testing" → Thumbnail only, 3 thumbnails, saved ("Changes saved"):
+1. Original: কেয়ার গিভার ভিসা ২০২৬ collage
+2. Owner's reference image (red/green split, UK ✗ / Japan ✓, real-looking shocked man, "UK বন্ধ! জাপান খোলা!") → `shorts/caregiver/abtest/thumb-B-reference.jpg`
+3. Same layout with the brand cartoon host + "কেয়ারগিভার ভিসা" tag → `shorts/caregiver/abtest/thumb-C-host.jpg` (builder `abtest/thumb.mjs`)
+YouTube picks the winner by watch time share; check the result in Studio after about 2 weeks.
