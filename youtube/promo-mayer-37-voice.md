@@ -1,7 +1,7 @@
 # Promotion: মায়ের ৩৭টা ভয়েস মেসেজ (CplUA3pKVa0, live 11 Dec 2026)
 
 **Video:** https://youtu.be/CplUA3pKVa0 · **Thumbnail:** `shorts/mayer-voice/ep1/thumb-ep1.jpg`
-**Status:** draft, waiting for approval (13 Dec)
+**Status:** ✅ FB post scheduled for 15 Dec 09:00 London (Business Suite, no boost; "Share to story" was on by default). ✅ Quora answer posted (quora.com/.../answer/Amins-Hub). First-comment link to add on 15 Dec after it goes live.
 
 ---
 
