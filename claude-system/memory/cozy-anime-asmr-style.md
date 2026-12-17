@@ -13,3 +13,5 @@ User-named idea (17 Dec 2026), learned from FB reel facebook.com/reel/1161363040
 **Why:** the user wants AI-type videos with only natural sound. Sound source decided 17 Dec 2026: ElevenLabs Sound Effects (the user has the Creator plan). Generated and community-library SFX are both cleared for commercial use, with no attribution, as long as they are mixed into a video and never shared as standalone files. Epidemic Sound is optional.
 
 **How to apply:** clips are made with vidIQ generate_video from locked key frames (quote credits first). Use original characters with a Bangla village setting. Mix at −14 LUFS and muffle the rain indoors. Ask whether the brand logo rule ([[amins-hub-brand-kit]]) applies to this style. See also [[sound-design-standard]], [[sfx-kit]].
+
+**Look decided 17 Dec 2026 (after test 1):** a SIMPLE flat 2D cartoon (vidIQ look `cartoon`) with bold outlines and little detail. The detailed painted/realistic look was rejected. Lock the character key frame first and pass it as a reference to every shot. Write the rain into every exterior prompt.

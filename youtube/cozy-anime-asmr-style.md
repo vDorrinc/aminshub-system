@@ -19,6 +19,9 @@ Learned on 17 Dec 2026 from a Facebook reel by "Anime ASMR Kitchen": *Rainy Stor
 | 10.0–11.8 | Close-up, hands only | She pats a folded futon or quilt by the door. | Soft cloth rustle |
 | 11.8–15.1 | Wide exterior, night (final hold of about 3 s) | The same cottage, now dark blue-green. The window glows warm. Smoke rises from the chimney. The fire glows in the coop. | Rain outside, faint crackle from inside |
 
+## Owner decision (17 Dec 2026, after test 1)
+The test 1 look, a detailed storybook painting (vidIQ look `pastoral-anime`), came out **too detailed and too realistic**. The owner wants a **simple 2D cartoon look**: flat colours, clean bold outlines, simple shapes, little texture and few background details, and cartoon faces (not realistic wrinkles). Use the vidIQ look `cartoon` (2D cartoon). Lock the character in one key-frame image first, and pass it as a reference to every shot. Write the weather ("heavy rain, grey sky") into every exterior prompt.
+
 ## Rules of the style
 
 1. **Story = cold outside → warm inside.** It is one tiny, complete task, like a mini ritual: shelter the animals, light the fire, make the bed. The ending shot is the **same wide shot as the opening**, but now the house is warm. That bookend is the payoff.
