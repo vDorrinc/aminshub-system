@@ -10,3 +10,5 @@ Plan: 60 Shorts a month (about 2 a day). The owner chooses topics from 90 drafts
 
 **Why:** PH grew to 3.7M views in a month; archaeology and mystery Shorts beat tech topics by about 50×.
 **How to apply:** after the owner marks হ্যাঁ, build a 60-slot month plan, fact-check each with sources before scripting, ask for the editing style before production, and copy the format only, never PH's scripts, titles or footage. Related: [[banglaorbit-channel]], [[bangla-orbit-shorts]].
+
+**Picked 17 Dec 2026:** all 30 W topics plus R08, R11, R13, R16, R21, R23, R27, R28, B08, B22, B24 = 41 Shorts. Dated 2 a day (11 am and 8 pm Bangladesh time = 05:00 and 14:00 GMT) from 1 Jan to 21 Jan 2027, W alternating with R/B (column H of the tab). 19 of the 60 monthly slots are still open.
