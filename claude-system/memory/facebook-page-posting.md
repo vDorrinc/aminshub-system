@@ -34,3 +34,8 @@ The user's Facebook Page for the channel is **facebook.com/meftahulofficial** (s
 3. Text: click the textbox ref first (find "Write in the dialogue box"), then press ctrl+a. Clicking blindly selects the whole page.
 4. Image: trash the old one. "Add photo/video" opens the native picker, so first hook `HTMLInputElement.prototype.click` to catch the file input. Then use file_upload on that ref.
 5. Click Schedule. The date and time are kept.
+
+## First-comment links (learned 17 Dec 2026)
+- Open `https://www.facebook.com/100978465496409/posts/<content_id>` (content_id = "Select item with ID …" checkbox labels in the Business Suite published list). Reels redirect to /reel/… with the comment box on the right (~1100,460).
+- Comment identity can default to the PERSONAL profile: click the small avatar beside the box and pick the Page Meftahul Amin (the second entry, same photo as the Page) before typing.
+- Check existing comments first; the owner sometimes adds the link himself.

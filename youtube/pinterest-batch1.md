@@ -2,7 +2,7 @@
 
 **Account:** business account "Amin's Hub" (@aminshub), 22 followers, 8 monthly views (13 Dec 2026). The old boards (business, embroidery) don't match the channel.
 **Images:** `shorts/pinterest/out/*.jpg` (1000×1500), built with `shorts/pinterest/make_pins.py` + `pins.json` (run from PowerShell).
-**Status:** ✅ Posted 14 Dec 2026 (London time) with user OK. Boards: "Bangla Cartoon Stories | প্রবাসীর গল্প" and "Work Abroad Guide | বিদেশে চাকরি ও ভিসা" (shortened to fit). Pins: মায়ের ভয়েস /pin/292522938320180934, caregiver /pin/292522938320180941, ফেরার টিকিট /pin/292522938320180942.
+**Status:** ✅ Posted 14 Dec 2026 (London time) with user OK. Boards: "Bangla Cartoon Stories | প্রবাসীর গল্প" and "Work Abroad Guide | বিদেশে চাকরি ও ভিসা" (shortened to fit). Pins: মায়ের ভয়েস /pin/292522938320180934, caregiver /pin/292522938320180941, ফেরার টিকিট /pin/292522938320180942. Batch 2 (17 Dec): visa-check /pin/292522938320203581, UK /pin/292522938320203596.
 
 **Pinterest rules [A, check while posting]:**
 - The link goes straight on the pin (destination link). This is the opposite of Facebook.

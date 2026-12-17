@@ -177,3 +177,11 @@ Thread for 17 Dec:
 | Quora | Answer views, upvotes | Profile stats |
 | Pinterest | Impressions, outbound clicks, saves | Business Hub |
 **Week 1 target:** 300+ external views to YouTube from all platforms combined. The guides should beat the cartoons on Pinterest and Quora.
+
+---
+
+## Log: 17 Dec 2026
+- **Facebook first comments added (as the Page):** visa photo (17 Dec), checklist Reel (17 Dec), মায়ের ভয়েস photo (15 Dec), UK cost Reel (15 Dec), caregiver Reel (12 Dec), and the channel link on the টাকা, ঢাকা and ফুচকা Reels. The 14 Dec UK photo already had the owner's own link comment, so it was skipped.
+- **Comment trap:** the post page can default to the personal profile. Click the avatar next to the comment box and pick the Page "Meftahul Amin" (the profile picture used on the Page) before typing.
+- **Pinterest:** visa-check pin /pin/292522938320203581 and UK pin /pin/292522938320203596 published on Work Abroad Guide. The luggage pin goes after 18 Dec.
+- **Quora:** 2 answers (Saudi e-work visa check, best/worst of UK life) and a reply to Rafsan Ahmed's comment are drafted in `quora-batch2-17-dec.md`, waiting for approval.
