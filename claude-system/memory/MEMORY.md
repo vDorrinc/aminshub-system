@@ -35,3 +35,4 @@
 - [First person singular](first-person-singular.md) — one-person channel: always আমি/আমার, never আমরা/আমাদের in scripts, text, descriptions
 - [Next year in titles](next-year-in-titles.md) — from mid-Dec use the coming year (2027) in titles/topics, not 2026
 - [Bangla Orbit Shorts strategy](bangla-orbit-shorts-strategy.md) — follow PH Explain format (2:30–3:00 mysteries); owner picks 60/month from Sheet tab Shorts টপিক খসড়া
+- [Cozy Anime ASMR style](cozy-anime-asmr-style.md) — style 14: AI painted-anime Short, cold→warm task, no voice/music/text, natural sound only (Epidemic Sound)
