@@ -36,7 +36,9 @@ Learned on 17 Dec 2026 from a Facebook reel by "Anime ASMR Kitchen": *Rainy Stor
 | Idea + shot list (8–10 shots) | Claude | One calm task, cold → warm, Bangla-village setting (for example: monsoon, a grandmother brings in the ducks and lights the clay stove (চুলা)) |
 | Character + key frames | AI image (vidIQ image / Canva) | Lock one character sheet first, then one image per shot |
 | Animate each shot (4–6 s) | vidIQ `generate_video` (MiniMax H3, start frame = key frame) | Paid in credits: quote first, owner approves |
-| Natural sound | Epidemic Sound (owner's account; the owner downloads) + our 17-SFX Mixkit kit | Rain bed, thunder, hens/ducks, wood creak, latch, drips, match, fire crackle, cloth |
+| Natural sound | **ElevenLabs Sound Effects** (we already have the Creator plan) + our 17-SFX Mixkit kit. Epidemic Sound is optional. | Rain bed, thunder, hens/ducks, wood creak, latch, drips, match, fire crackle, cloth. Generate each one from a prompt that fits the shot. Do not use the "Epic" category, which is fantasy/trailer sound. |
 | Edit + sound mix | FFmpeg (cinekit-style build.py) | Hard cuts, rain bed under everything, muffle (low-pass) indoors, −14 LUFS |
+
+**ElevenLabs SFX licence** (ElevenCreative Terms, Exhibit 4, updated 9 Oct 2026; checked 17 Dec 2026): sounds we generate AND sounds taken from the community library can both be used commercially on a paid plan. No attribution is needed. The one condition: they must be mixed inside a video, never shared or sold as separate audio files. Free-plan output is not for commercial use. Source: https://elevenlabs.io/creative-terms
 
 Original characters and our own setting only: we copy the *mood* of the reference, not the studio look or any of its characters.
