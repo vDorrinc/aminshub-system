@@ -34,3 +34,4 @@
 - [Shorts cover style](shorts-cover-style.md) — Shorts covers copy the রসগোল্লা cover: full-bleed photo, big white+yellow headline, red banner; builder shorts/covers/make_covers.mjs
 - [First person singular](first-person-singular.md) — one-person channel: always আমি/আমার, never আমরা/আমাদের in scripts, text, descriptions
 - [Next year in titles](next-year-in-titles.md) — from mid-Dec use the coming year (2027) in titles/topics, not 2026
+- [Bangla Orbit Shorts strategy](bangla-orbit-shorts-strategy.md) — follow PH Explain format (2:30–3:00 mysteries); owner picks 60/month from Sheet tab Shorts টপিক খসড়া
