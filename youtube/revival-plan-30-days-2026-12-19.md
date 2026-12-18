@@ -19,8 +19,8 @@ All at 09:00 GMT (3 pm in Bangladesh). This replaces the daily-upload rule for 3
 | Date | Working title | Why | State |
 |---|---|---|---|
 | Mon 21 Dec | ইউরোপে ওয়ার্ক পারমিট: আসল সুযোগ নাকি দালালের ফাঁদ? | Scam and Europe demand | Scheduled |
-| Thu 24 Dec | ২০২৭ সালে ওয়ার্ক পারমিটে যাওয়া যায় যে ৫টি দেশ | Country list + year | **Needs your voice by Mon 21 Dec** |
-| Mon 28 Dec | আপনার পেশায় কোন দেশে যাওয়া যায়? (ওয়েল্ডার, ড্রাইভার, টেকনিশিয়ান) | Most common comment question | New; replaces "UK first year" |
+| Thu 24 Dec | কোন দেশে কাজের ভিসা খোলা? ২০২৭: সৌদি, মালয়েশিয়া, জাপান, কোরিয়া, ইতালি (proposed new title) | Country list + year | **Needs your voice by Mon 21 Dec** |
+| Mon 28 Dec | ওয়েল্ডারের কাজে কোন দেশে বেতন বেশি? ২০২৭ | Most common comment question, narrowed to one job (see `best-vs-worst-2026-12-18.md`) | New; replaces "UK first year" |
 | Thu 31 Dec | সৌদি আরবে কোন কাজের বেতন বেশি? ২০২৭ | Replaces the fading 76K-view winner | New, open slot |
 | Mon 4 Jan | ২০২৭ শুরু: বিদেশ যাওয়ার যে নিয়মগুলো বদলাল | Timely; aim it at people about to go | In January draft |
 | Thu 7 Jan | BOESL দিয়ে মালয়েশিয়া: আবেদন করবেন যেভাবে | Official low-cost route | In January draft; check the notice first |
@@ -57,8 +57,8 @@ Each links to its guide as the Related video.
 
 | Video | Thumbnail words | Picture |
 |---|---|---|
-| Work permit, 5 countries | ৫ দেশ খোলা? | Worker with passport |
-| Your profession | আপনার কাজ কী? | Welder, driver, technician |
+| Work permit, 5 countries | কোন দেশ খোলা? | Real presenter vs worker in helmet |
+| Welder | ওয়েল্ডার? + sourced figure | Welder at work |
 | Saudi salary | মাসে কত? + sourced figure | Worker, Saudi flag |
 | Ireland | জব অফার কোথায়? | Worker, Irish flag |
 | New Zealand | খরচ কত? + sourced figure | Farm worker, landscape |
