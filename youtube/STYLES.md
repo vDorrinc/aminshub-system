@@ -19,4 +19,8 @@ Say the name and I build in that style. Before every video I still ask which sty
 | 13 | **Breaking Update** | 9:16 Shorts | "Breaking news" snap-in, white-on-red 1–3 word cards, STEP 1–4 list, waving flag + passport icons, presenter PiP over official site, cut every 1–2 s | youtube/3d-documentary-shorts-style.md (ref E) |
 | 14 | **Cozy Anime ASMR** | 9:16 Shorts | AI-made painted anime, one calm task cold → warm (storm outside, fire inside), 8–10 hard cuts in ~15 s, no voice/music/text, natural sound only | youtube/cozy-anime-asmr-style.md |
 
+### lemo-opuscar library (99 more styles, installed 18 Dec 2026)
+Library: `~/lemo-opuscar` (sparse clone; code MIT, films we make are ours). Index: `styles/README.md`. Best for 30–60 s Shorts or segments, not whole long videos.
+Tested: **3D Map Explainer** (`shorts/jackpot-map-test`). Suggested, untested: Urban Sketch (old Dhaka, Panam), Copperplate Engraving (indigo revolt), Archive Light Table (WWI soldiers), Woodcut (1943 famine), Crayon Picture Book (childhood), Broadcast News Package (weekly 5 news), Halftone Dossier (scam warnings).
+
 All styles: Li Ador Noirrit Bold on-screen text, informational audio profile (−14 LUFS), sources cited, ask before downloads.

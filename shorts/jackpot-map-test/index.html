@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Operation Jackpot map test</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>@font-face{font-family:Ador;src:url(fonts/LiAdor-Bold.ttf);font-weight:700}@font-face{font-family:Ador;src:url(fonts/LiAdor-SemiBold.ttf);font-weight:600}
+html,body{margin:0;background:#04070c;overflow:hidden}canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}</style></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+import { LineGeometry } from 'three/addons/lines/LineGeometry.js';
+import { makePost } from './post.js';
+import { clamp, lerp, seg, ss, eo, eio, track, env } from '/core/lib.js';
+const W=1080,H=1920,R=6371,D=Math.PI/180; window.DUR=30;
+const meta=await (await fetch('assets/meta.json')).json();
+const buf=async n=>new Float32Array(await (await fetch(`assets/${n}_h.bin`)).arrayBuffer());
+const hB=await buf('bengal'),hR=await buf('region');
+const renderer=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(W,H);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
+document.body.appendChild(renderer.domElement);
+const cv=document.createElement('canvas');cv.width=W;cv.height=H;document.body.appendChild(cv);const g=cv.getContext('2d');
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x03060b);
+const cam=new THREE.PerspectiveCamera(40,W/H,10,60000);
+const P=(lon,lat,h=0)=>{const r=R+h,c=Math.cos(lat*D);return new THREE.Vector3(r*c*Math.sin(lon*D),r*Math.sin(lat*D),r*c*Math.cos(lon*D));};
+const my=lat=>Math.asinh(Math.tan(lat*D)), iy=y=>Math.atan(Math.sinh(y))/D;
+const tl=new THREE.TextureLoader(),tex=async(u,srgb=true)=>{const t=await tl.loadAsync('assets/'+u);t.colorSpace=srgb?THREE.SRGBColorSpace:THREE.NoColorSpace;t.anisotropy=16;return t;};
+const black=new THREE.DataTexture(new Uint8Array([0,0,0,255]),1,1);black.needsUpdate=true;
+const U={night:{value:.5},glow:{value:0}};
+function mat(map,river,feather,order){return new THREE.ShaderMaterial({transparent:feather>0,depthWrite:true,uniforms:{map:{value:map},river:{value:river||black},f:{value:feather},night:U.night,glow:U.glow},
+ vertexShader:`varying vec2 vU;varying vec3 vN,vW;void main(){vU=uv;vW=position;vN=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`varying vec2 vU;varying vec3 vN,vW;uniform sampler2D map,river;uniform float f,night,glow;
+ void main(){vec3 c=texture2D(map,vU).rgb;float l=dot(c,vec3(.2126,.7152,.0722));
+  c=c/(1.+3.2*l)*1.25;                                   // hold the deserts down
+  vec3 n=mix(vec3(l),c,.35)*vec3(.34,.50,.80)*.62+vec3(.002,.005,.012);
+  vec3 o=mix(c,n,night);float r=texture2D(river,vU).r*smoothstep(.10,.27,vU.y);o+=r*glow*vec3(.10,.42,.62);
+  float rim=pow(1.-max(dot(vN,normalize(cameraPosition-vW)),0.),4.);o+=rim*vec3(.05,.13,.26)*smoothstep(1800.,6000.,distance(cameraPosition,vW));
+  float a=1.;if(f>0.){vec2 e=min(vU,1.-vU);a=smoothstep(0.,f,min(e.x,e.y));}gl_FragColor=vec4(o,a);}`});}
+const bil=(b,m,u,v)=>{const x=u*(m.gw-1),y=v*(m.gh-1),i=Math.min(m.gw-2,x|0),j=Math.min(m.gh-2,y|0),a=x-i,c=y-j,q=j*m.gw+i;return (b[q]*(1-a)+b[q+1]*a)*(1-c)+(b[q+m.gw]*(1-a)+b[q+m.gw+1]*a)*c;};
+function patch(box,nx,ny,h){const [w,s,e,n]=box,y0=my(n),y1=my(s),pos=[],uv=[],ix=[];
+ for(let j=0;j<=ny;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/ny,p=P(lerp(w,e,u),iy(lerp(y0,y1,v)),h(u,v));pos.push(p.x,p.y,p.z);uv.push(u,1-v);}
+ for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+nx+1;ix.push(a,b,a+1,b,b+1,a+1);}
+ const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));G.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));G.setIndex(ix);return G;}
+const add=(G,M,o)=>{const m=new THREE.Mesh(G,M);m.renderOrder=o;m.frustumCulled=false;scene.add(m);return m;};
+const mB=meta.bengal,mR=meta.region;
+add(patch([-180,-85,180,85],240,160,()=>-24),mat(await tex('world.jpg'),null,0),0);
+add(patch(mR.box,400,260,(u,v)=>-9+Math.max(0,bil(hR,mR,u,v))/1000*9*.0+Math.max(0,bil(hR,mR,u,v))/1000*5),mat(await tex('region.jpg'),null,.05),1);
+const eB=(u,v)=>clamp(Math.min(u,1-u,v,1-v)/.06);
+const hb=(u,v)=>Math.max(0,bil(hB,mB,u,v))/1000*6;
+add(patch(mB.box,520,440,(u,v)=>.5+hb(u,v)*eB(u,v)),mat(await tex('bengal.jpg'),await tex('river.jpg',false),.07),2);
+// stars
+{const a=[];let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<900;i++){const z=r()*2-1,t=r()*6.283,q=Math.sqrt(1-z*z);a.push(q*Math.cos(t)*45000,z*45000,q*Math.sin(t)*45000);}
+ const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(a,3));scene.add(new THREE.Points(G,new THREE.PointsMaterial({size:1.8,sizeAttenuation:false,color:0x8fa6c4})));}
+const post=makePost(renderer,scene,cam,W,H,{ssaa:1});post.dof.maxCoc=0;post.bloom.strength=.42;post.bloom.radius=.55;post.bloom.threshold=1.0;post.vig.uniforms.amt.value=.5;
+// ---- places and schematic lines
+const C={toulon:[5.93,43.12],delhi:[77.21,28.61],camp:[88.25,23.80],ctg:[91.80,22.31],mongla:[89.60,22.49],chandpur:[90.65,23.23],ngonj:[90.50,23.62]};
+const slerp=(a,b,n,lift,bend=0)=>{const A=P(...a).normalize(),B=P(...b).normalize(),w=A.angleTo(B),N=A.clone().cross(B).normalize(),o=[];
+ for(let i=0;i<=n;i++){const t=i/n,k=Math.sin(Math.PI*t);o.push(A.clone().multiplyScalar(Math.sin((1-t)*w)/Math.sin(w)).addScaledVector(B,Math.sin(t*w)/Math.sin(w)).addScaledVector(N,bend*w*k).normalize().multiplyScalar(R+lift*k+3));}return o;};
+function line(pts,w,col){const m=new LineMaterial({linewidth:w,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,toneMapped:false});m.color.setRGB(...col);m.resolution.set(W,H);
+ const o=new Line2(new LineGeometry(),m);o.frustumCulled=false;o.renderOrder=9;scene.add(o);
+ return {o,m,pts,at(f){const x=clamp(f)*(pts.length-1),i=Math.min(pts.length-2,x|0);return pts[i].clone().lerp(pts[i+1],x-i);},
+  set(a,b,op){o.visible=b-a>.002&&op>.01;if(!o.visible)return;const q=[];const n=60;for(let i=0;i<=n;i++){const p=this.at(lerp(a,b,i/n));q.push(p.x,p.y,p.z);}o.geometry.dispose();o.geometry=new LineGeometry();o.geometry.setPositions(q);m.opacity=op;}};}
+const amber=[2.6,1.35,.36],cyan=[.5,1.7,2.3];
+const r1=line(slerp(C.toulon,C.delhi,160,330,.05),6,amber), r2=line(slerp(C.delhi,C.camp,80,50,-.04),5,amber);
+const ports=[['ctg','চট্টগ্রাম',-.05,'l',34,58],['mongla','মোংলা',.10,'l',-20,66],['chandpur','চাঁদপুর',.02,'r',26,20],['ngonj','নারায়ণগঞ্জ',-.10,'r',-6,-34]].map(([k,n,b,al,dx,dy])=>({k,n,al,dx,dy,l:line(slerp(C.camp,C[k],70,16,b),5,amber)}));
+// ---- camera: lon, lat, log(dist), pitch, heading
+const CT=track([[0,[7,43.6,Math.log(1750),58,8]],[4.8,[8.5,43,Math.log(2350),62,28]],[8.4,[45,37,Math.log(9800),66,96]],[10.8,[74,29.5,Math.log(4300),62,82]],[13.6,[88.0,23.9,Math.log(560),54,18]],[17.6,[88.5,23.85,Math.log(430),50,4]],[20.2,[90.25,23.15,Math.log(1120),66,0]],[26,[90.3,23.1,Math.log(1040),64,-3]],[30,[90.3,23.3,Math.log(1330),68,-4]]]);
+function aim(t){const [lo,la,ld,p,hd]=CT(t),d=Math.exp(ld),T=P(lo,la),n=T.clone().normalize(),e=new THREE.Vector3(0,1,0).cross(n).normalize(),no=n.clone().cross(e);
+ const fw=no.clone().multiplyScalar(Math.cos(hd*D)).addScaledVector(e,Math.sin(hd*D));
+ cam.position.copy(T).addScaledVector(n,d*Math.sin(p*D)).addScaledVector(fw,-d*Math.cos(p*D));cam.up.copy(fw);cam.near=d*.12;cam.far=60000;cam.lookAt(T);cam.updateProjectionMatrix();cam.updateMatrixWorld();}
+const sp=v=>{const q=v.clone().project(cam);const vis=v.clone().normalize().dot(cam.position.clone().sub(v).normalize())>.03&&q.z<1;return {x:(q.x+1)/2*W,y:(1-q.y)/2*H,vis};};
+// ---- 2D
+const bn=n=>String(n);
+function T(s,x,y,size,{a=1,col='#F6EEE0',al='center',w=700,sh=1}={}){if(a<=0)return;g.save();g.globalAlpha=a;g.font=`${w} ${size}px Ador`;g.textAlign=al;g.textBaseline='alphabetic';if(sh){g.shadowColor='rgba(2,6,12,.9)';g.shadowBlur=size*.35;}g.fillStyle=col;g.fillText(s,x,y);if(sh)g.fillText(s,x,y);g.restore();}
+function glow(p,r,c,a){if(a<=0)return;const G=g.createRadialGradient(p.x,p.y,0,p.x,p.y,r);G.addColorStop(0,`rgba(${c},${a})`);G.addColorStop(.25,`rgba(${c},${a*.45})`);G.addColorStop(1,`rgba(${c},0)`);g.save();g.globalCompositeOperation='lighter';g.fillStyle=G;g.beginPath();g.arc(p.x,p.y,r,0,7);g.fill();g.restore();}
+function ring(p,r,c,a,w=4){if(a<=0||r<=0)return;g.save();g.globalAlpha=a;g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.arc(p.x,p.y,r,0,7);g.stroke();g.restore();}
+function dot(p,t,t0,c='255,178,84'){const k=eo(seg(t,t0,t0+.4));if(!k||!p.vis)return;glow(p,70*k,c,.75);g.fillStyle='#FFF3DC';g.beginPath();g.arc(p.x,p.y,9*k,0,7);g.fill();for(let i=0;i<2;i++){const u=seg(t,t0+i*.35,t0+1.3+i*.35);ring(p,16+90*eo(u),`rgb(${c})`,(1-u)*.8*(u>0),4);}}
+function head(t,a,b,small,lines,y=300,size=88){const f=env(t,a,b,.35,.3);if(f<=0)return;const G=g.createLinearGradient(0,0,0,760);G.addColorStop(0,`rgba(3,7,13,${.82*f})`);G.addColorStop(.55,`rgba(3,7,13,${.5*f})`);G.addColorStop(1,'rgba(3,7,13,0)');g.fillStyle=G;g.fillRect(0,0,W,760);
+ if(small)T(small,W/2,y-size*.98-22,50,{a:f,col:'#FFC36B',w:600});
+ lines.forEach((s,i)=>{const k=eo(seg(t,a+.12+i*.22,a+.6+i*.22));T(s,W/2,y+i*size*1.28+(1-k)*36,size,{a:Math.min(f,k),col:i===lines.length-1&&lines.hot?'#FFB347':'#F6EEE0'});});}
+const hot=a=>(a.hot=1,a);
+const TB=23.0;                                       // the one moment all four ports light up
+window.render=t=>{
+ aim(t);U.night.value=lerp(lerp(lerp(.45,.74,ss(seg(t,5,7.5))),.32,ss(seg(t,11.6,14))),1,ss(seg(t,17.4,20)));U.glow.value=.12+.75*ss(seg(t,18,20.4));
+ const fl=t>TB?Math.exp(-(t-TB)*3.2):0;U.glow.value+=fl*1.1;post.bloom.strength=.42+fl*.35;
+ const f1=eio(seg(t,5.2,10.4)),o1=1-seg(t,12.2,13.4);r1.set(0,f1,o1);const f2=ss(seg(t,10.5,13));r2.set(0,f2,1-seg(t,14.5,16));
+ ports.forEach((p,i)=>p.l.set(0,ss(seg(t,19.6+i*.12,TB)),1-.35*seg(t,TB+.5,TB+2)));
+ post.composer.render();
+ g.clearRect(0,0,W,H);
+ const a=sp(P(...C.toulon,4)),d=sp(P(...C.delhi,4)),c=sp(P(...C.camp,2));
+ if(t<9){const k=1-seg(t,7.6,8.8);g.globalAlpha=k;dot(a,t,.5);g.globalAlpha=1;T('তুলোঁ',a.x+30,a.y+64,50,{a:env(t,.8,7.6),al:'left'});}
+ if(f1>0&&f1<1)glow(sp(r1.at(f1)),80,'255,190,110',1);
+ if(d.vis){g.globalAlpha=1-seg(t,12.4,13.2);dot(d,t,10.3);g.globalAlpha=1;T('দিল্লি',d.x-30,d.y+70,50,{a:env(t,10.5,12.6),al:'right'});}
+ if(f2>0&&f2<1)glow(sp(r2.at(f2)),80,'255,190,110',1);
+ dot(c,t,13);T('পলাশী',c.x+34,c.y+64,t>18.5?40:60,{a:env(t,13.3,18.2)+env(t,18.9,30,.4,.1),al:'left'});
+ ports.forEach((p,i)=>{const q=sp(P(...C[p.k],2)),f=ss(seg(t,19.6+i*.12,TB));if(f>0&&f<1)glow(sp(p.l.at(f)),55,'255,190,110',1);
+  const s=eo(seg(t,19.2+i*.15,19.7+i*.15));ring(q,14*s,'#F6EEE0',s*(t<TB?1:0),4);
+  if(t>=TB){const u=t-TB;glow(q,lerp(230,95,eo(seg(u,0,1))),'255,120,60',lerp(1,.7,seg(u,0,1))*(.9+.1*Math.sin(t*9+i)));g.fillStyle='#FFF3DC';g.beginPath();g.arc(q.x,q.y,10,0,7);g.fill();
+   for(let j=0;j<3;j++){const v=seg(u,j*.28,1.5+j*.28);ring(q,20+170*eo(v),'#FF9A52',(1-v)*(v>0),5);}}
+  T(p.n,q.x+(p.al==='r'?p.dx:p.dx),q.y+p.dy,46,{a:seg(t,19.6+i*.15,20+i*.15),al:p.al==='r'?'left':'right'});});
+ head(t,.25,4.9,'তুলোঁ, ফ্রান্স · ১৯৭১',hot(['পাকিস্তানি সাবমেরিন ছেড়ে','পালালেন বাঙালি নাবিকেরা']),340,80);
+ head(t,5.5,11.6,'',hot(['ইউরোপের কয়েকটি দেশ ঘুরে','পৌঁছালেন ভারতে']),300,84);
+ head(t,13.1,17.9,'ভাগীরথীর তীরে, গোপন ক্যাম্পে',hot(['তৈরি হলো','নৌ-কমান্ডো']),350,110);
+ head(t,18.5,TB-.35,'',hot(['১৫ আগস্ট ১৯৭১','মধ্যরাতের পর']),300,104);
+ head(t,TB,26.3,'',hot(['এক রাতে, একসঙ্গে','চার বন্দরে আঘাত']),300,112);
+ head(t,26.6,30.4,'১৯৭১',hot(['অপারেশন','জ্যাকপট']),370,168);
+ T('রেখাগুলো প্রতীকী, আসল পথ নয়',W/2,1470,32,{a:Math.max(env(t,6,11.8),env(t,19.8,26.2))*.85,w:600,col:'#D9E6EE'});
+ T('মানচিত্র: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0',W/2,1516,26,{a:.75,w:600,col:'#D9E6EE'});T('উচ্চতা: AWS Terrain Tiles (বাড়িয়ে দেখানো)',W/2,1552,26,{a:.75,w:600,col:'#D9E6EE'});
+ const fo=seg(t,29.5,30);if(fo){g.fillStyle=`rgba(3,6,11,${fo})`;g.fillRect(0,0,W,H);}
+};
+await Promise.all([document.fonts.load('700 50px Ador','অ'),document.fonts.load('600 50px Ador','অ')]);
+window.render(0);window.READY=true;
+</script></body></html>
