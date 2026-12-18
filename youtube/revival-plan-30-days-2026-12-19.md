@@ -35,7 +35,7 @@ Each links to its guide as the Related video.
 | Date | Short | Leads to |
 |---|---|---|
 | Sat 19, Sun 20 Dec | Caregiver D and E | Caregiver course (scheduled) |
-| Tue 22 Dec | এজেন্সি আসল নাকি ভুয়া? ৩ ধাপে যাচাই | Europe work permit (already rendered) |
+| Tue 22 Dec | One moment cut from the Europe guide: দালাল চেনার লক্ষণ | Europe work permit |
 | Sat 26 Dec | কেয়ারগিভার হতে আসলে কী লাগে? | Caregiver course |
 | Tue 29 Dec | ওয়েল্ডার হলে কোন দেশ? (আমার পেশায় কোন দেশ #1) | 28 Dec guide |
 | Sat 2 Jan | Amin's Hub-এর নামে কেউ টাকা চাইলে? | Checklist |
