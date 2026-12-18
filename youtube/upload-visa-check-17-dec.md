@@ -8,6 +8,11 @@
 - **Voice:** Amin clone, eleven_v4 s50/sim75
 - **Audience / settings:** Not made for kids. No altered or synthetic content disclosure is needed: the voice is the owner's own clone and the screens are labelled mock-ups. Language: Bangla.
 
+## Repackaging (18 Dec 2026): PROPOSED, waiting for owner approval
+- **New title (87 chars):** ভিসা আসল না নকল? মোবাইলে ৫ মিনিটে চেক করুন | সৌদি, দুবাই, মালয়েশিয়া, কাতার Visa Check
+- **New thumbnail:** `shorts/visa-check/thumbnail-v2.jpg` (builder `shorts/visa-check/work/thumb_v2.mjs`; real person from the video's own licensed footage)
+- Old thumbnail kept as `thumbnail.jpg`, old title below.
+
 ## Title (68 chars)
 ভিসা আসল নাকি নকল? অনলাইনে চেক করবেন যেভাবে | Visa Check Online 2026
 
