@@ -48,7 +48,7 @@ The cartoons took 35% of all thumbnail impressions (19,037 of 53,743) and return
 | Old immigration long videos (11) | 3,621 | 21 | 5.8 |
 | Shorts (21 listed) | 5,501 | 3 | 0.5 |
 | Cartoon stories (4) | 439 | 1 | 2.3 (tiny sample) |
-| New guides (4) | 618 | 3 | 4.9 (tiny sample) |
+| New guides (4; the 17 Dec one is too new) | 618 | 3 | 4.9 (tiny sample) |
 
 **5. No returning audience.** 95% new, 4% casual, 0% regular. [F] The channel has been tutorials, UK vlogs, visas, quota news, election opinion, history and cartoons. Each brought different people. [A]
 
@@ -79,7 +79,7 @@ The cartoons took 35% of all thumbnail impressions (19,037 of 53,743) and return
 |---|---|---|
 | Net subscribers | 13 | 40 |
 | CTR on new guides | 2.0–2.7% | 5% |
-| Immigration guides published | 4 | 8 |
+| Immigration guides published | 5 | 8 |
 | Watch hours | 132 | 200 |
 
 If CTR on new guides is still under 3% after thumbnail tests, the problem is topic choice, not packaging.
