@@ -1,6 +1,6 @@
 # ওয়েল্ডারের কাজে কোন দেশে বেতন বেশি? ২০২৭
 
-**Slot:** Mon 28 Dec 2026, 09:00 GMT (3 pm BD) · **Status:** draft, waiting for owner review · **Style:** owner to pick
+**Slot:** Mon 28 Dec 2026, 09:00 GMT (3 pm BD) · **Status:** approved by owner 19 Dec 2026 · **Style:** owner to pick
 **Viewer:** a welder (or someone learning welding) in Bangladesh who wants to work abroad.
 **Angle:** the highest pay and the easiest legal route are in different countries. Most videos show only the pay.
 **Viewer's result:** knows the pay, the legal route and the main obstacle in 5 countries, and what to prepare first.
@@ -26,7 +26,7 @@
 বাংলাদেশি টাকায় মাসে প্রায় ছয় লাখ।
 পথটার নাম স্কিলস ইন ডিমান্ড ভিসা, সাবক্লাস চারশো বিরাশি। ওয়েল্ডার এই ভিসার পেশার তালিকায় আছে।
 তাহলে আটকায় কোথায়? স্পনসরে। অস্ট্রেলিয়ার একজন অনুমোদিত নিয়োগকর্তাকে আপনাকে চাইতে হবে। আর বেতন দিতে হবে বছরে অন্তত ঊনআশি হাজার চারশো তেইশ ডলার।
-এত বেতন দিয়ে কোম্পানি সাধারণত নতুন লোক খোঁজে না, খোঁজে প্রমাণিত অভিজ্ঞ লোক। সাথে ইংরেজি লাগে, আর দক্ষতা যাচাইও লাগতে পারে।
+এত বেতন দিয়ে কোম্পানি সাধারণত নতুন লোক খোঁজে না, খোঁজে প্রমাণিত অভিজ্ঞ লোক। নিয়মে লাগে অন্তত এক বছরের অভিজ্ঞতা। সাথে ইংরেজি, আর দক্ষতা যাচাইও লাগতে পারে।
 
 ### ৪. কানাডা
 দুই নম্বরে কানাডা। এখানে হিসাবটা সবচেয়ে পরিষ্কার, কারণ কানাডা সরকার নিজেই শুধু ওয়েল্ডারদের বেতন প্রকাশ করে।
@@ -71,7 +71,7 @@
 
 ### ১০. তাহলে আপনি কী করবেন
 এবার আসল প্রশ্ন। আপনি কোনটা ধরবেন?
-এক। আপনি যদি এখনো কাজ শিখছেন, আগে হাত আর সার্টিফিকেট পাকা করুন। ঢাকার বাংলাদেশ কোরিয়া টিটিসিতে ফ্রি অ্যাডভান্সড ওয়েল্ডিং কোর্সের তথ্য আছে। ভর্তি কবে, ফোন করে জেনে নিন।
+এক। আপনি যদি এখনো কাজ শিখছেন, আগে হাত আর সার্টিফিকেট পাকা করুন। ঢাকার বাংলাদেশ কোরিয়া টিটিসির তালিকায় চার মাসের একটা ফ্রি অ্যাডভান্সড ওয়েল্ডিং কোর্স আছে। জেএসসি পাস হলেই আবেদন করা যায়। পরের ভর্তি কবে, ফোন করে জেনে নিন।
 দুই। আপনার যদি দুই তিন বছরের অভিজ্ঞতা থাকে, সেটার লিখিত প্রমাণ জোগাড় করুন। নিয়োগপত্র, বেতনের রসিদ, কাজের ছবি আর ভিডিও।
 তিন। আর যদি অভিজ্ঞতার সাথে ইংরেজিও থাকে, তাহলে আয়ারল্যান্ড, কানাডা আর অস্ট্রেলিয়ার নিয়োগকর্তাদের কাছে সরাসরি আবেদন শুরু করুন।
 বেতনের লোভে সিরিয়াল উল্টাবেন না। আগে প্রমাণ, তারপর জব অফার, তারপর ভিসা।
@@ -90,10 +90,10 @@ Taka figures are my arithmetic, gross. Rates: Bangladesh Bank 10 Dec 2026 (AUD 8
 
 | Claim | Working | Source | Confidence |
 |---|---|---|---|
-| Australia AUD 1,688/week, May 2025 | × 52 ÷ 12 × 82.35 = Tk 6.02 lakh | [Jobs and Skills Australia, group 3223](https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/3223-structural-steel-and-welding-trades-workers) | Medium: official page blocks automated reading; figure seen in two search extracts. Covers steel **and** welding trades |
+| Australia AUD 1,688/week, May 2025 | × 52 ÷ 12 × 82.35 = Tk 6.02 lakh | [Jobs and Skills Australia, group 3223](https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/3223-structural-steel-and-welding-trades-workers) | High: checked on page 19 Dec. Covers steel **and** welding trades |
 | Welder on the 482 list | Welder (First Class) 322313 | [Occupation instrument](https://www.legislation.gov.au/F2024L01620/2025-11-07/2025-11-07/text/original/epub/OEBPS/document_1/document_1.html) | High (Nov 2025 version) |
 | AUD 79,423 floor from 1 Jul 2026 | – | [KPMG alert 2026-181](https://www.kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-181.html) | Medium: read on page, secondary source |
-| English and possible skills assessment | – | Home Affairs page not readable | Medium: confirm on immi.homeaffairs.gov.au |
+| 1 year's experience, English, skills assessment if required | – | [Home Affairs, Core Skills stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream) | High: checked on page 19 Dec |
 | Canada CAD 22 / 31 / 48.42 an hour | 31 × 40 × 52 ÷ 12 × 87.24 = Tk 4.69 lakh | [Job Bank](https://www.jobbank.gc.ca/marketreport/wages-occupation/23242/ca), updated 18 Nov 2026 | High: checked on page |
 | Canada trades programme rules | 2 years in 5; job offer or certificate; language test | [Canada.ca](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html) | High |
 | Ireland €36,605, 50:50 rule, market test | ÷ 12 × 135.81 = Tk 4.14 lakh | [Enterprise.gov.ie](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/) | High: checked on page. 2027 figure not published |
@@ -105,12 +105,10 @@ Taka figures are my arithmetic, gross. Rates: Bangladesh Bank 10 Dec 2026 (AUD 8
 | Brunei welder BND 600/month; closed 15 Dec | × 105 = Tk 63,000 | [OEP circular](https://www.oep.gov.bd/job-circulars/srkarivabe-brunai-er-hajah-mr-sdn-bhd-kompanite-bivinn-pde-ovijng-krmee-nizog-bijngpti) | High |
 | Qatar interest, May 2026 | – | [Prothom Alo](https://en.prothomalo.com/bangladesh/ergi7d9oj9) | Medium |
 | New Zealand change 8 Mar 2027 | – | [Immigration NZ](https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/) | High: welder checked on page |
-| Free advanced welding course, Dhaka | – | [BKTTC](https://bkttc.dhaka.gov.bd/pages/static-pages/list-of-all-trainings-huxsue-69d36965d47e90032cfd3b07) | Medium: site did not open; phone before recording |
+| Free advanced welding course, Dhaka | – | [BKTTC](https://bkttc.dhaka.gov.bd/pages/static-pages/list-of-all-trainings-huxsue-69d36965d47e90032cfd3b07) | High for the listing (4 months, JSC, free under SICIP; page updated 6 Apr 2026). Next intake date unknown |
 
 **On-screen label needed on every pay figure:** "ট্যাক্স কাটার আগে".
 
 ## Check again on 27 Dec
-1. Open the Australian pay and visa pages by hand.
-2. Korea's 2027 minimum for E-7-3, if published.
-3. Any new BOESL welder notice (then mention it).
-4. Phone the Dhaka TTC about the free course, or drop that line.
+1. Korea's 2027 minimum for E-7-3, if published.
+2. Any new BOESL welder notice (then mention it).
