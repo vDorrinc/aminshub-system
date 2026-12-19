@@ -20,6 +20,11 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - Owner confirmed the plan; January calendar changed to match (31 Dec to 25 Jan guides, Shorts to 16 Jan). Friday cartoons paused after 25 Dec, decide 18 Jan.
 - Owner asked for a regular visa update and confirmed every Friday: weekly "ভিসা আপডেট" every Friday from 8 Jan. Next action: pick news and draft script on Tue 5 Jan (collect candidates in the Sunday check on 3 Jan).
 - Owner chose ElevenLabs (Amin voice) for the 24 Dec and 28 Dec videos. Only 323 credits left; reset 20 Dec 20:33 GMT. Tool: `shorts/long_tts.py`. Next action: after the reset, run it for `work-permit-5 WorkPermit5`, then `welder Welder`.
+- **Old winners linked to follow-ups (owner's yes, 19 Dec):**
+  - Saudi demand (wGfa1UtGngo): first description line and pinned comment point to Saudi salary (zXJaL9Qa0Hk). Thumbnail still says 2024.
+  - Saudi salary (zXJaL9Qa0Hk): caregiver video (Yb2_H1a1DNM) added to the end screen, where Saudi women (VmGFSJDu-cc) already was; pinned comment links both. Description left alone to protect its search ranking.
+  - Australia/NZ Short (gyF7hUPNfDg): Related video changed from the Short "যে ৩ কারণে জব পাচ্ছেন না" to the New Zealand guide (BwHhnaEpwHo).
+  - Check end-screen and Short-to-guide views on 27 Dec.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
