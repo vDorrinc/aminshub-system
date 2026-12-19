@@ -8,7 +8,7 @@
 - **Voice:** Amin clone, eleven_v4 s50/sim75
 - **Audience / settings:** Not made for kids. Altered content: No (the voice is the owner's own clone; screens are labelled mock-ups). Language: Bangla.
 
-## Repackaging (18 Dec 2026): PROPOSED, waiting for owner approval
+## Repackaging: SET in Studio 19 Dec 2026 (owner approved; still scheduled 21 Dec; check CTR on 28 Dec, goal 5%)
 - **New title (84 chars):** ইউরোপে ওয়ার্ক পারমিট কিভাবে পাবেন? কোন দেশ সত্যিই কর্মী নিচ্ছে | Europe Work Permit
 - **New thumbnail:** `shorts/europe-permit/thumbnail-v2.jpg` (builder `shorts/visa-check/work/thumb_v2.mjs`; real person from the video's own licensed footage)
 - Old thumbnail kept as `thumbnail.jpg`, old title below.

@@ -43,8 +43,8 @@ Why the recommended one: same "list of countries for Bangladeshis + year" struct
 - ১৯% টাকা দিয়েও যেতে পারেননি: https://www.thedailystar.net/news/overseas-manpower-recruitment-approval-252-agencies-raises-red-flags-4084581
 
 আরও দেখুন:
-- ভিসা আসল নাকি নকল? অনলাইনে চেক: https://youtu.be/MSwnp0837eU
-- ইউরোপে ওয়ার্ক পারমিট: আসল সুযোগ নাকি দালালের ফাঁদ?: https://youtu.be/BV1Chruwpc8
+- ভিসা আসল না নকল? মোবাইলে ৫ মিনিটে চেক: https://youtu.be/MSwnp0837eU
+- ইউরোপে ওয়ার্ক পারমিট কিভাবে পাবেন?: https://youtu.be/BV1Chruwpc8
 
 আপনি কোন দেশে যেতে চান? কমেন্টে দেশের নামটা লিখুন।
 
