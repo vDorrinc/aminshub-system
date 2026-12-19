@@ -15,6 +15,8 @@
 39272192 dublin_people 57.0
 3987749 dublin_bus 21.2
 32416611 busan_bridge 108.1
-11870833 busan_dock 14.7
+11870833 port_generic 14.7
 9056910 brunei_flag 5.1
 38854036 auckland_tower 3.8
+# QC 19 Dec: port_generic looks like Cape Town, not Busan: never use it for Korea
+# dublin_bus: use 0-3 s only (a "Croatia" shop sign follows); toronto_skyline is only 3.3 s long
