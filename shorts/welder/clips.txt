@@ -1,0 +1,20 @@
+# Pexels (free licence). PROPOSED, not downloaded: needs the owner's yes. id name MB
+32243438 weld_night 40.3
+14314645 weld_workshop 10.4
+6046354 weld_team 53.9
+14314931 training_hall 6.0
+11935870 weld_closeup 4.8
+10641848 weld_blue 16.6
+31806784 weld_factory 15.3
+37096388 weld_smoke 20.7
+37217200 sydney_bridge 56.3
+29955812 sydney_opera 54.0
+27686805 toronto_skyline 27.1
+20086776 toronto_sign 39.1
+4003029 dublin_river 31.2
+39272192 dublin_people 57.0
+3987749 dublin_bus 21.2
+32416611 busan_bridge 108.1
+11870833 busan_dock 14.7
+9056910 brunei_flag 5.1
+38854036 auckland_tower 3.8

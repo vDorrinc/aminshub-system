@@ -1,6 +1,6 @@
 # ওয়েল্ডারের কাজে কোন দেশে বেতন বেশি? ২০২৭
 
-**Slot:** Mon 28 Dec 2026, 09:00 GMT (3 pm BD) · **Status:** approved by owner 19 Dec 2026 · **Style:** owner to pick
+**Slot:** Mon 28 Dec 2026, 09:00 GMT (3 pm BD) · **Status:** approved by owner 19 Dec 2026 · **Style:** Footage Explainer (owner, 19 Dec)
 **Viewer:** a welder (or someone learning welding) in Bangladesh who wants to work abroad.
 **Angle:** the highest pay and the easiest legal route are in different countries. Most videos show only the pay.
 **Viewer's result:** knows the pay, the legal route and the main obstacle in 5 countries, and what to prepare first.
