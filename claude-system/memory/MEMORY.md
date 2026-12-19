@@ -37,3 +37,4 @@
 - [Bangla Orbit Shorts strategy](bangla-orbit-shorts-strategy.md) — follow PH Explain format (2:30–3:00 mysteries); owner picks 60/month from Sheet tab Shorts টপিক খসড়া
 - [Cozy Anime ASMR style](cozy-anime-asmr-style.md) — style 14: AI painted-anime Short, cold→warm task, no voice/music/text, natural sound only (Epidemic Sound)
 - [lemo-opuscar library](lemo-opuscar-library.md) — 99 code-made styles at ~/lemo-opuscar, for 30–60 s pieces; 3D Map tested in shorts/jackpot-map-test
+- [30-day revival plan](revival-plan-30-days.md) — working plan to 17 Jan 2027: 2 guides + 2 Shorts a week; Sunday check task; log youtube/revival-log.md
