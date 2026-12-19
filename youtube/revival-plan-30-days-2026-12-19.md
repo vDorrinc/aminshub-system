@@ -1,16 +1,24 @@
 # Amin's Hub: 30-day revival plan (19 Dec 2026 – 17 Jan 2027)
 
 Built on three reports from 18 Dec: `growth-diagnosis`, `view-recovery-plan`, `audience-fit`.
-**Status:** proposal. Nothing is scheduled or changed on YouTube because of this plan. Every fact, fee and salary needs an official source before scripting.
+**Status:** confirmed by the owner 19 Dec 2026 and entered in the Google Sheet calendar. Publishing and YouTube changes still need a yes each time. Every fact, fee and salary needs an official source before scripting.
 
 ## The plan in one line
 Two guides a week for people in Bangladesh who want to work abroad, two Shorts that lead to them, and new thumbnails on what already exists.
+
+## Added 19 Dec: weekly "ভিসা আপডেট" (owner's request)
+Every **Friday 09:00 GMT from 8 Jan**, in the paused cartoon slot, so the Monday and Thursday guides stay. Mon 4 Jan (২০২৭-এর নতুন নিয়ম) opens the subject.
+- **Length:** 4–5 minutes, 3–5 news items, ending with one fraud warning and a link to that week's guide.
+- **Title:** the biggest news of the week, never "এই সপ্তাহের ৫ খবর". Every item needs an official source.
+- **Rhythm:** news picked and script drafted Tuesday, voice Wednesday, edit and preview Thursday, live Friday.
+- **Rule:** if a week has no real news, skip it. Compare CTR and subscribers with the guides on 18 Jan (two episodes only, so an early read).
 
 ## Upload frequency
 | | Now | Next 30 days |
 |---|---|---|
 | Long guides | 2 a week | **2 a week (Mon, Thu)** |
 | Shorts | 4 a week | **2 a week (Tue, Sat)**, after the booked 19 and 20 Dec ones |
+| ভিসা আপডেট | – | **1 a week (Fri)** from 8 Jan |
 | Cartoons | 1 a week (Fri) | **Pause after 25 Dec**; decide again on 18 Jan |
 
 All at 09:00 GMT (3 pm in Bangladesh). This replaces the daily-upload rule for 30 days. The saved time goes into thumbnails and fact-checking.

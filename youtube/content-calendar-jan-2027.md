@@ -1,6 +1,6 @@
 # Amin's Hub: content calendar, January 2027 (প্রবাসী and immigration focus)
 
-**Status:** draft from 10 Dec, waiting for the user's OK. Research is in `immigration-focus-research-2026-12-10.md`.
+**Status:** superseded 19 Dec by the Google Sheet calendar and `revival-plan-30-days-2026-12-19.md`. The weekly update moved from Monday to Friday as "ভিসা আপডেট"; its template below still applies. Old draft from 10 Dec. Research is in `immigration-focus-research-2026-12-10.md`.
 
 **Cadence:** 8 long videos and 4 cartoons, all at 09:00 GMT (3:00 pm in BD).
 - **Mon:** প্রবাসী আপডেট (weekly round-up).
