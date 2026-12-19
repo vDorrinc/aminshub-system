@@ -9,7 +9,7 @@ On 19 Dec 2026 the owner asked me to keep the revival plan in memory, check it e
 
 **Core:** 2 long guides a week (Mon, Thu) for people in Bangladesh who want to work abroad; 2 Shorts a week (Tue, Sat) that lead to them; cartoons pause after 25 Dec and are reconsidered on 18 Jan; all 09:00 GMT. The owner confirmed this on 19 Dec; it replaces [[daily-publishing-rule]] and [[weekly-cartoon-story-slot]] for these 30 days, and the calendar sheet matches it.
 
-**Weekly visa update (owner's request, 19 Dec):** the owner wants a regular "ভিসা আপডেট" video. I set it for every Friday 09:00 GMT from 8 Jan, 4–5 min, 3–5 officially sourced items, title = the biggest news. News picked Tue, voice Wed.
+**Weekly visa update (owner's request, 19 Dec):** the owner wants a regular "ভিসা আপডেট" video. Owner confirmed every Friday (19 Dec): 09:00 GMT from 8 Jan, 4–5 min, 3–5 officially sourced items, title = the biggest news. News picked Tue, voice Wed.
 
 **Goals by 18 Jan (28-day figures):** net subs 13 → 40; watch hours 132 → 200; new-guide CTR 2.0–2.7% → 5%; 60% still watching at 0:30; 8 guides published.
 
