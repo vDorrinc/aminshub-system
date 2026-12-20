@@ -11,3 +11,25 @@
 **On screen, first 3 s:** "পারমিট বানিয়ে দেবো" crossed out in red, then "আবেদন করে নিয়োগকর্তা".
 **Title:** দালাল চেনার ৫ লক্ষণ: টাকা দেওয়ার আগে মিলিয়ে নিন #shorts
 **Why this opening:** Shorts opening rules in `script-writing-system.md`.
+
+## Upload package (Amin's Hub, Tue 22 Dec 2026 09:00 GMT = 3 pm BD)
+**File:** `shorts/dalal-short/out/dalal-short.mp4` (1080×1920, 38.5 s, 5.3 MB)
+**Title:** দালাল চেনার ৫ লক্ষণ: টাকা দেওয়ার আগে মিলিয়ে নিন #shorts
+**Description:**
+```
+পারমিটের আবেদন করে বিদেশের নিয়োগকর্তা, দালাল না। দালাল চেনার ৫ লক্ষণ:
+১. কোম্পানির নাম আর ঠিকানা দিতে চায় না
+২. বলে, "পারমিট আমি নিজে বানিয়ে দেবো"
+৩. কাজের চুক্তি দেখানোর আগেই পুরো টাকা চায়
+৪. ভিসার কাগজ শুধু হোয়াটসঅ্যাপে ছবি হিসেবে পাঠায়, আসল কপি দেয় না
+৫. বলে, "বিএমইটি ক্লিয়ারেন্স লাগবে না"
+এর একটাও মিললে, টাকা দেওয়ার আগে থামুন।
+
+পুরো গাইড (ইউরোপ ওয়ার্ক পারমিট): https://youtu.be/BV1Chruwpc8
+BMET / ওভারসিজ এমপ্লয়মেন্ট: https://employee.oep.gov.bd
+
+আমি কোনো এজেন্সি নই • কাউকে বিদেশে পাঠাই না • শুধু তথ্য।
+
+#দালাল #ওয়ার্কপারমিট #প্রবাসী
+```
+**Settings:** not made for kids, altered content No, category Education, Related video BV1Chruwpc8.
