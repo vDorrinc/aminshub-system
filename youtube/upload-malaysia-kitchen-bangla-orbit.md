@@ -1,10 +1,10 @@
 # Move: মালয়েশিয়ার রান্নাঘর → Bangla Orbit
 
-Owner asked on 20 Dec 2026 to move this cartoon from Amin's Hub. **Status:** file ready; waiting for the owner's yes on date and text.
+Owner asked on 20 Dec 2026 to move this cartoon from Amin's Hub. **Status:** DONE 20 Dec 2026, owner approved. https://youtu.be/yGqbjkkDr24 scheduled Fri 25 Dec 2026 14:00 GMT on Bangla Orbit; Amin's Hub copy jK9fn6xRFBM set Private. AI use: No. Copyright check: no issues. Saved title and description match this file.
 
 - **Video:** `shorts/malaysia-kitchen/ep1/out/Malaysia-Kitchen-BanglaOrbit.mp4` (3:58; corner label and end card changed to বাংলা অরবিট; same audio, −13.7 LUFS). Built from `ep1/web-bo`.
 - **Thumbnail:** `shorts/malaysia-kitchen/ep1/thumb-ep1.jpg` (no channel name on it).
-- **Proposed time:** Fri 25 Dec 2026, 14:00 GMT (8 pm Bangladesh). That evening is free on Bangla Orbit.
+- **Time:** Fri 25 Dec 2026, 14:00 GMT (8 pm Bangladesh). That evening is free on Bangla Orbit.
 - **Title:** বিদেশে প্রথম রাতে খেতে পারেনি নাঈম… তারপর ৮ জন অচেনা মানুষ যা করল | প্রবাসীর গল্প
 - **Settings:** Film & Animation, Bangla, not made for kids.
 - **Order:** set the Amin's Hub copy (jK9fn6xRFBM, scheduled 25 Dec 09:00 GMT) to Private first, then upload and schedule here. Never delete the old copy.

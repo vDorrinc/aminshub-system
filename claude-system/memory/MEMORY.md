@@ -18,7 +18,7 @@
 - [Ferar Ticket series](ferar-ticket-series.md) — 3-ep 2D cartoon drama; each character own ElevenLabs voice (voices.json); multi-voice pipeline; Ep1+Ep2 done
 - [Comment reply rules](comment-reply-rules.md) — facts only, no personal advice, never give phone number, invite to FB page; drafts need approval; post via Studio in Chrome
 - [Job search on Indeed](job-search-indeed.md) — eCommerce/Shopify remote part-time ≥£25/hr; CV in career/; approve each application
-- [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Friday 3 pm BD (09:00 GMT) one cartoon story, playlist প্রবাসীর গল্প; week = Mon+Thu long + Fri cartoon
+- [Weekly cartoon story slot](weekly-cartoon-story-slot.md) — every Friday 3 pm BD (09:00 GMT) one cartoon story, playlist প্রবাসীর গল্প; week = Mon+Thu long + Fri cartoon; 25 Dec story moved to Bangla Orbit (20 Dec)
 - [Mayer 37 voice project](mayer-voice-project.md) — 6-min cartoon in shorts/mayer-voice; render via PowerShell; rig bindi noDot fix
 - [AI Presenter style](ai-presenter-style.md) — 7th style: AI host Amina talks to camera; bible + lock prompt at shorts/ai-host/character/AMINA.md
 - [Facebook Page posting](facebook-page-posting.md) — FB Page = meftahulofficial; post via Chrome with per-post approval; vidIQ only sees SSEmbroidery (never post there)

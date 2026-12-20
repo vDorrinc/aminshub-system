@@ -8,6 +8,11 @@ metadata:
   modified: 2026-12-09T20:08:18.767Z
 ---
 
+**Update 20 Dec 2026:** the user moved the 25 Dec cartoon "মালয়েশিয়ার রান্নাঘর" to Bangla Orbit (yGqbjkkDr24, scheduled Fri 25 Dec 14:00 GMT = 8 pm BD) and wants a new immigration video in its Amin's Hub slot. The Amin's Hub copy jK9fn6xRFBM is Private.
+- A moved cartoon must be rebranded first: corner label and end card say the channel name (`ep1/web-bo` is the বাংলা অরবিট version).
+- Shorts cut from a moved story link to the old video ID, so check their descriptions too.
+- Not decided: whether future cartoon stories also go to Bangla Orbit. Ask.
+
 On 8 Dec 2026 the user moved the weekly cartoon slot to **every Friday at 3:00 PM Bangladesh time**. Studio has no Dhaka zone, so schedule it as **09:00 GMT**. It replaces the Thursday 6 PM slot set on 7 Dec.
 
 **Weekly cadence is now 3 videos:**

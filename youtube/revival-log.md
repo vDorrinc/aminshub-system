@@ -27,7 +27,9 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
   - Check end-screen and Short-to-guide views on 27 Dec.
 
 ## 20 Dec 2026
-- Owner is moving the 25 Dec cartoon (মালয়েশিয়ার রান্নাঘর) to Bangla Orbit. Rebranded file ready; package `youtube/upload-malaysia-kitchen-bangla-orbit.md`. Still scheduled on Amin's Hub (jK9fn6xRFBM) until the owner approves date and text.
+- Owner is moving the 25 Dec cartoon (মালয়েশিয়ার রান্নাঘর) to Bangla Orbit. Done: yGqbjkkDr24 scheduled on Bangla Orbit 25 Dec 14:00 GMT; jK9fn6xRFBM on Amin's Hub is Private. Package `youtube/upload-malaysia-kitchen-bangla-orbit.md`.
+- **Open:** Bangla Orbit Shorts UyHk1zF-aIE and wKU_iTloig8 still link to the Private jK9fn6xRFBM; new link should be yGqbjkkDr24 (asked the owner).
+- **Open:** Studio dates of 3 Bangla Orbit Shorts differ from the sheet, not changed by this session: UyHk1zF-aIE 21 Dec 15:00 GMT (sheet 27 Dec), wKU_iTloig8 22 Dec 09:00 (sheet 30 Dec), 5hZrkbb7cdE 21 Dec 09:00 (sheet 23 Dec). 4XFwaTfT9Xg shows 20 Dec (sheet 21 Dec), time not checked.
 - 25 Dec on Amin's Hub becomes an immigration video. Proposed: ভিসা আপডেট on the ministry-approval rule for 12 countries (Nov 2026) and the Laos suspension (to 31 Dec). Sources: Prothom Alo 5 Nov, Daily Star 6 Nov, TBS 5 Nov, bdnews24 5 Oct. **The three country lists differ** (Congo / Kosovo / Bosnia / Russia): get the ministry letter or BMET notice before scripting.
 
 ## Waiting for the owner

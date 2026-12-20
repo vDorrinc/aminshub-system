@@ -1,5 +1,7 @@
 # Upload package: মালয়েশিয়ার রান্নাঘর (weekly cartoon story #3)
 
+**Moved to Bangla Orbit on 20 Dec 2026.** See `upload-malaysia-kitchen-bangla-orbit.md`. The Amin's Hub copy jK9fn6xRFBM is Private.
+
 ## Files and schedule
 - **Video:** `shorts/malaysia-kitchen/ep1/out/Malaysia-Kitchen.mp4` (about 3:58, 1080p, 16:9). Audio was mixed with mix2.py (voice-first) and mastered to −13.8 LUFS, −1.3 dBTP.
 - **Thumbnail:** `shorts/malaysia-kitchen/ep1/thumb-ep1.jpg` (1280×720). Source: `ep1/web/shots.js` → `drawThumb`.
