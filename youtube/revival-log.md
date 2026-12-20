@@ -33,7 +33,7 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - 25 Dec on Amin's Hub becomes an immigration video. Proposed: ভিসা আপডেট on the ministry-approval rule for 12 countries (Nov 2026) and the Laos suspension (to 31 Dec). Sources: Prothom Alo 5 Nov, Daily Star 6 Nov, TBS 5 Nov, bdnews24 5 Oct. **The three country lists differ** (Congo / Kosovo / Bosnia / Russia): get the ministry letter or BMET notice before scripting.
 - **Caregiver checklist Short (qKH9GsvZPjw), about 9 h live:** 207 views (usual 40–130), 45 engaged, stayed to watch 20.74% (usual 47.72–52.49%), average view 17 s, 56.81% viewed. Owner wants YouTube's advice used in scripts: rules added to `script-writing-system.md`; openings of the 22 Dec, 26 Dec, 2 Jan and 9 Jan Shorts rewritten as drafts. Read its retention curve on 22 Dec.
 
-- 22 Dec Short দালাল চেনার ৫ লক্ষণ: owner approved the script and picked Paper Grid; rendered and sent as a preview.
+- 22 Dec Short দালাল চেনার ৫ লক্ষণ: owner approved the script and picked Paper Grid; rendered, owner approved; scheduled as oizW0wsr7IE for 22 Dec 09:00 GMT. To do 21 Dec: set its Related video to BV1Chruwpc8.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?

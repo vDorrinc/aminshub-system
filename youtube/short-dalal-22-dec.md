@@ -33,3 +33,7 @@ BMET / ওভারসিজ এমপ্লয়মেন্ট: https://emplo
 #দালাল #ওয়ার্কপারমিট #প্রবাসী
 ```
 **Settings:** not made for kids, altered content No, category Education, Related video BV1Chruwpc8.
+
+## Status
+- [x] 20 Dec 2026: owner said "Haan, schedule koro". Uploaded to Amin's Hub as https://youtube.com/shorts/oizW0wsr7IE, "Video scheduled" for **Tue 22 Dec 2026, 9:00 AM GMT**. Title and description set (hash-checked), not made for kids, AI/altered No, Education, ad suitability "None of the above".
+- [ ] Related video: BV1Chruwpc8 is still scheduled, so Studio's picker can't show it. Add it after it goes public on 21 Dec (the description link already works then).
