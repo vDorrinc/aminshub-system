@@ -26,5 +26,9 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
   - Australia/NZ Short (gyF7hUPNfDg): Related video changed from the Short "যে ৩ কারণে জব পাচ্ছেন না" to the New Zealand guide (BwHhnaEpwHo).
   - Check end-screen and Short-to-guide views on 27 Dec.
 
+## 20 Dec 2026
+- Owner is moving the 25 Dec cartoon (মালয়েশিয়ার রান্নাঘর) to Bangla Orbit. Rebranded file ready; package `youtube/upload-malaysia-kitchen-bangla-orbit.md`. Still scheduled on Amin's Hub (jK9fn6xRFBM) until the owner approves date and text.
+- 25 Dec on Amin's Hub becomes an immigration video. Proposed: ভিসা আপডেট on the ministry-approval rule for 12 countries (Nov 2026) and the Laos suspension (to 31 Dec). Sources: Prothom Alo 5 Nov, Daily Star 6 Nov, TBS 5 Nov, bdnews24 5 Oct. **The three country lists differ** (Congo / Kosovo / Bosnia / Russia): get the ministry letter or BMET notice before scripting.
+
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
