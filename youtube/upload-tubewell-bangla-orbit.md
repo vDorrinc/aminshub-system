@@ -34,3 +34,4 @@ https://www.facebook.com/banglaorbitofficial
 
 ## Status
 - [x] 20 Dec 2026: uploaded to Bangla Orbit through Studio in Chrome as https://youtube.com/shorts/iqP9P1VIOiQ. The Studio Shorts list shows "Scheduled" for Wed 23 Dec 2026, 11:00 AM Europe/London (5 pm BD). Date typed into the date box and read back; not for kids; AI No; Education; 9 tags; copyright check found no issues.
+- **Thumbnail, 20 Dec 2026:** owner's headline, set in Studio and saved ("Changes saved"). Built by `shorts/covers/make_bo_covers.mjs` from a clean 3D frame (`?clean=1&cam=...`) in the রসগোল্লা cover style; file in shorts/covers/out/.

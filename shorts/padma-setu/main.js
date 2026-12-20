@@ -2,6 +2,8 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { clamp, lerp, seg, ss, eo, ei, back, mulberry, hash } from '/core/lib.js';
+const QC=new URLSearchParams(location.search).get('cam');
+const CLEAN=new URLSearchParams(location.search).has('clean');
 const W=1080,H=1920,V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const T=await (await fetch('timing.json')).json(); window.DUR=T.dur;
 const L=T.lines, S=i=>L[i-1].s;
@@ -134,6 +136,7 @@ window.render=t=>{
  const sh=shots.find(s=>inS(t,s[0],s[1]))||shots[shots.length-1],k=ss(seg(t,sh[0],sh[1]));
  const bm=inS(t,S(2),S(3))||inS(t,t9b,t10b);sec.visible=!bm;br.visible=bm;
  const A=V(...sh[2]).lerp(V(...sh[4]),k),B=V(...sh[3]).lerp(V(...sh[5]),k);
+ if(QC){const c=QC.split(',').map(Number);A.set(c[0],c[1],c[2]);B.set(c[3],c[4],c[5]);}
  let shake=0;for(const h of dh)if(t>h)shake+=Math.exp(-(t-h)*9);
  A.y+=Math.sin(t*90)*shake*.5;cam.position.copy(A);cam.lookAt(B);cam.updateMatrixWorld();
  const sc=bm?420:130;sun.target.position.copy(bm?V(B.x,0,0):V(0,-30,0));sun.position.copy(sun.target.position).add(bm?V(-220,420,300):V(-70,140,170));Object.assign(sun.shadow.camera,{left:-sc,right:sc,top:sc,bottom:-sc,near:1,far:1400});sun.shadow.camera.updateProjectionMatrix();
@@ -173,6 +176,7 @@ window.render=t=>{
   spB.forEach((s,i)=>{const b=lerp(ta,tb-.6,i/(N-2)),q=drop?seg(t,b,b+.55):1;s.visible=q>0;s.position.y=28.2+(1-ei(q))*120;});
   cars.forEach(c=>{c.visible=!drop;const [o,dr,zz]=c.k;c.position.set(dr*(((o+t*34)%1500)-750),42.7,dr*zz);});train.visible=!drop;train.position.set((t<S(3)?-160:-120)+(t-(t<S(3)?S(2):S(10)))*42,33.2,0);}
  R.render(scene,cam);
+ if(CLEAN){g.clearRect(0,0,W,H);return;}
 
  // ---------- 2D layer
  g.clearRect(0,0,W,H);g.save();

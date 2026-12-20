@@ -31,3 +31,4 @@ On 20 Dec 2026 the owner said "eta bangla orbit channel e upload kore daw".
 - The channel's default description (Facebook group and page links) was already in the box. It now sits after the sources, before the hashtags.
 
 - **Date correction, 20 Dec 2026:** the confirmation box said 21 Dec, but Studio shows **Tue 22 Dec 2026, 11:00 AM** (checked in the list and the Visibility panel). The date box had been left on its default rather than typed in. Left on 22 Dec because 21 Dec already had 2 Bangla Orbit Shorts (the 2-a-day cap). Owner told. Lesson: always type the date in, then read it back.
+- **Thumbnail, 20 Dec 2026:** owner's headline, set in Studio and saved ("Changes saved"). Built by `shorts/covers/make_bo_covers.mjs` from a clean 3D frame (`?clean=1&cam=...`) in the রসগোল্লা cover style; file in shorts/covers/out/.

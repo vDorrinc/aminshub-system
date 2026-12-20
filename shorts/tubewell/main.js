@@ -2,6 +2,8 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { clamp, lerp, seg, ss, eo, ei, back, mulberry, hash } from '/core/lib.js';
+const QC=new URLSearchParams(location.search).get('cam');
+const CLEAN=new URLSearchParams(location.search).has('clean');
 const W=1080,H=1920,V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const T=await (await fetch('timing.json')).json(); window.DUR=T.dur;
 const L=T.lines, S=i=>L[i-1].s;
@@ -145,6 +147,7 @@ function inset(cx,cy,r,k,mode,t,wk=1){if(k<=0)return;k=back(k);g.save();g.transl
 window.render=t=>{
  const sh=shots.find(s=>inS(t,s[0],s[1]))||shots[shots.length-1],k=ss(seg(t,sh[0],sh[1]));
  const A=V(...sh[2]).lerp(V(...sh[4]),k),B=V(...sh[3]).lerp(V(...sh[5]),k);
+ if(QC){const c=QC.split(',').map(Number);A.set(c[0],c[1],c[2]);B.set(c[3],c[4],c[5]);}
  const drill=inS(t,S(2),S(5)),aerial=inS(t,S(7),a7n);
  // drilling oscillation
  const osc=inS(t,a2o,S(4))?.45*Math.sin(t*2*Math.PI/.9):0;
@@ -186,6 +189,7 @@ window.render=t=>{
  zSafe.material.opacity=t>=a8n?.4*ss(seg(t,a8n-.1,a8n+.5)):0;
  zSand.material.opacity=inS(t,at(3,'বালির')-.1,S(4))?.3*Math.sin(Math.PI*seg(t,at(3,'বালির')-.1,at(3,'এখানেই')+.6)):0;
  R.render(scene,cam);
+ if(CLEAN){g.clearRect(0,0,W,H);return;}
 
  // ---------- 2D layer
  g.clearRect(0,0,W,H);g.save();
