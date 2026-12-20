@@ -1,0 +1,28 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {"start": 17.5, "end": 18.0, "why": "hush before 'এমন কোনো তথ্যই নেই'"},
+  {"start": 320.1, "end": 320.64, "why": "hush before the 5 dalal rules"}
+ ],
+ "music": [
+  {"label": "A hook (tension)", "start": 0.0, "end": 37.9, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "B context + Japan + Korea (informational)", "start": 37.9, "end": 180.72, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C Saudi + mid CTA (tension)", "start": 180.72, "end": 237.72, "file": "nebula.mp3", "src_in": 70.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "D Malaysia + Italy (informational)", "start": 237.72, "end": 320.64, "file": "event_horizon.mp3", "src_in": 30.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "E dalal rules (tension)", "start": 320.64, "end": 369.34, "file": "nebula.mp3", "src_in": 130.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "F recap (resolve)", "start": 369.34, "end": 397.6, "file": "event_horizon.mp3", "src_in": 150.0, "fade_in": 2.0, "xfade": 0.5}
+ ],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 18.0, "rel_lu": -12, "why": "'এমন তথ্য নেই' stamp"},
+  {"name": "trans_small_sweep", "at": 63.96, "rel_lu": -17, "why": "chapter: Japan"},
+  {"name": "trans_small_sweep", "at": 129.86, "rel_lu": -17, "why": "chapter: Korea"},
+  {"name": "trans_small_sweep", "at": 180.72, "rel_lu": -17, "why": "chapter: Saudi"},
+  {"name": "acc_short_bass_hit", "at": 222.68, "rel_lu": -14, "why": "'বৈধ ভিসা নেই' stamp"},
+  {"name": "trans_small_sweep", "at": 237.72, "rel_lu": -17, "why": "chapter: Malaysia"},
+  {"name": "trans_small_sweep", "at": 286.9, "rel_lu": -17, "why": "chapter: Italy"},
+  {"name": "acc_deep_impact", "at": 320.64, "rel_lu": -13, "why": "5 dalal rules slam"}
+ ]
+}

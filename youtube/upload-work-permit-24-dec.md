@@ -2,11 +2,11 @@
 
 - **Project:** `shorts/work-permit-5` (script.md, research.md, record-script.md, clips/)
 - **Style:** Footage Explainer (owner pick, 12 Dec)
-- **Voice:** owner records it himself (ElevenLabs had 2,312 chars left on 12 Dec). File expected at `Audio/Long/WorkPermit5.mp3`.
+- **Voice:** ElevenLabs "Amin" clone (eleven_v4), made 20 Dec and approved by the owner: `Audio/Long/WorkPermit5.mp3` (6:38).
 - **Thumbnail:** `shorts/work-permit-5/thumbnail.jpg` (1280×720, builder `work/thumb.mjs`)
 - **Schedule:** Thu 24 Dec 2026, 9:00 AM GMT (3:00 pm BD)
 - **Settings:** Education, Bangla, not made for kids, altered content No, ad suitability "None of the above"
-- **Status (12 Dec):** script approved; 16 clips downloaded + QC'd; thumbnail done; waiting for the voice.
+- **Status (20 Dec):** voice approved; video built (`shorts/work-permit-5/work/build.py`, mix −14 LUFS); render `shorts/work-permit-5/out/work-permit-5.mp4` waiting for the owner's preview OK before upload.
 
 ## Title (recommended)
 ২০২৭ সালে বাংলাদেশ থেকে ওয়ার্ক পারমিটে যাওয়া যায় যে ৫টি দেশ (আর দালাল চেনার উপায়)
@@ -21,7 +21,15 @@ Why the recommended one: same "list of countries for Bangladeshis + year" struct
 ২০২৭ সালে বাংলাদেশ থেকে বৈধভাবে কাজে যাওয়া যায় কোন ৫টি দেশে? এই ভিডিওতে আমি বলছি জাপান, দক্ষিণ কোরিয়া, সৌদি আরব, মালয়েশিয়া আর ইতালির কথা: কোন দেশ এখন খোলা, সরকারি পথটা কী, কী কী লাগে, আর প্রতিটা দেশ নিয়ে দালালরা কোন মিথ্যাটা বলে। শেষে আছে দালাল চেনার ৫টা নিয়ম।
 
 অধ্যায়:
-(chapters added after the voice is timed)
+00:00 জাপানের "১ লাখ কর্মী" খবর: সত্যিটা কী
+00:38 ২০২৫ বনাম ২০২৬: কতজন বিদেশে গেলেন
+01:04 দেশ ১: জাপান (নতুন ESD, এপ্রিল ২০২৭)
+02:10 দেশ ২: দক্ষিণ কোরিয়া (শুধু BOESL)
+03:01 দেশ ৩: সৌদি আরব (তাকামুল, কিওয়া)
+03:58 দেশ ৪: মালয়েশিয়া (শূন্য খরচের পথ)
+04:47 দেশ ৫: ইতালি (নুল্লা ওস্তা)
+05:21 দালাল চেনার ৫ নিয়ম
+06:09 এক নজরে
 
 মনে রাখবেন: আমি কোনো এজেন্সি নই, কাউকে বিদেশে পাঠাই না। নিয়ম বদলাতে পারে, আবেদন করার আগে সংশ্লিষ্ট দূতাবাস, BMET বা BOESL-এর ওয়েবসাইটে মিলিয়ে নিন।
 
@@ -30,6 +38,7 @@ Why the recommended one: same "list of countries for Bangladeshis + year" struct
 - জাপান "১ লাখ কর্মী" খবর অস্বীকার: https://bdnews24.com/bangladesh/6b62lx3bus
 - জাপান ESD, ১ এপ্রিল ২০২৭ (জাপান বিচার মন্ত্রণালয়): https://www.moj.go.jp/isa/03_00163.html
 - বাংলাদেশ–জাপান চুক্তি: https://thefinancialexpress.com.bd/world/japan-opens-door-to-bangladeshi-workers-under-new-skills-pact-from-april-2027
+- জাপানে ২০২৫ সালে ১,৫৬৩ জন: https://www.thedailystar.net/news/overseas-manpower-recruitment-approval-252-agencies-raises-red-flags-4084581
 - জাপান SSW ভাষার শর্ত: https://www.ssw.go.jp/en/about/step/ · https://www.jpf.go.jp/jft-basic/e/notice/
 - কোরিয়া EPS (BOESL): https://www.boesl.gov.bd
 - কোরিয়া E-9 কোটা ২০২৬: https://www.koreatimes.co.kr/southkorea/20260902/number-of-foreign-workers-under-employment-permit-system-hits-record-high
