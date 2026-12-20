@@ -32,6 +32,8 @@
 | 4 | Tue 29 Dec | "সুইং মেশিন মেকানিক… আয় করা সম্ভব কি?" (D1) | অপরচুনিটি কার্ডে চাকরি খোঁজার সময় কাজ করা যাবে? | জার্মানিতে অপরচুনিটি কার্ড কি? (look up the ID in Studio) |
 | 5 | Sat 2 Jan | "যোগাযোগ নাম্বার দিন" (A3, plus 4 similar) | Amin's Hub-এর নামে কেউ টাকা চাইলে? | বিদেশ যেতে কি কি লাগে (4TebfyWpCiA) |
 
+**20 Dec 2026:** the openings of Shorts 3, 4 and 5 were rewritten to the new Shorts opening rules in `script-writing-system.md` (fact first, save line last, আমি not আমরা). Drafts until the owner approves them.
+
 ---
 
 ## Short 1: এজেন্সি আসল নাকি ভুয়া? ৩ ধাপে যাচাই (RENDERED 11 Dec)
@@ -73,17 +75,19 @@ Build: `shorts/agency-check` (tts.py → prep.py → build_html.py → hyperfram
 **Title:** কেয়ারগিভার হতে কী লাগে? জাপান আর UK-র আসল নিয়ম #shorts #কেয়ারগিভার
 **On screen at 0:00:** the comment "এসএসসি পাসে কি হবে"
 
-**Script (about 45 s):**
-> "এসএসসি পাসে কি কেয়ারগিভার হওয়া যাবে?" উত্তর দেশ অনুযায়ী আলাদা। দুইটা দেশের কথা বলি।
-> জাপান: স্পেসিফায়েড স্কিলড ওয়ার্কার ভিসায় কেয়ারগিভার হতে দুইটা জিনিস লাগে। কেয়ার কাজের দক্ষতার পরীক্ষা, আর জাপানি ভাষার পরীক্ষা, যেমন JLPT N4 বা JFT-Basic।
-> যুক্তরাজ্য: ২২ জুলাই ২০২৫ থেকে বিদেশ থেকে নতুন কেয়ার ওয়ার্কার নেওয়া বন্ধ। কেউ এখন UK-র কেয়ার ভিসা বিক্রি করলে সাবধান।
-> কোর্স করার আগে দেখুন, ওই দেশ সেটা মানে কিনা।
-> পুরো তুলনা নিচের ভিডিওতে।
+**Script, revised 20 Dec with the new opening rules (about 35 s; needs the owner's OK):**
+> কেয়ারগিভারদের জন্য জাপানের দরজা খোলা, কিন্তু UK-তে বিদেশ থেকে নতুন আবেদন বন্ধ।
+> জাপানে যেতে কী লাগে? স্পেসিফায়েড স্কিলড ওয়ার্কার ভিসায় কেয়ার কাজের দক্ষতার পরীক্ষা, আর জাপানি ভাষার পরীক্ষা, যেমন JLPT N4 বা JFT-Basic।
+> আর UK? ২২ জুলাই ২০২৫ থেকে বিদেশ থেকে নতুন কেয়ার ওয়ার্কার নেওয়া বন্ধ। তাই কেউ এখন UK-র কেয়ার ভিসা বিক্রি করতে চাইলে, টাকা দেবেন না।
+> কোর্সে ভর্তি হওয়ার আগে দেখুন, ওই দেশ সেটা মানে কিনা।
+> পুরো তুলনা নিচের ভিডিওতে। কাজে লাগলে সেভ করে রাখুন।
+
+**On screen, first 3 s:** "জাপান: খোলা ✓ / UK: বন্ধ ✗". The viewer comment appears after that, small.
 
 **Sources:**
 - Japan MOFA, SSW: https://www.mofa.go.jp/mofaj/ca/fna/ssw/us/introduction/
 - Prometric, care tests: https://prometric-jp.com/en/ssw/test_list/archives/2
-- UK care worker closure: confirm on GOV.UK before recording. Law-firm sources agree on 22 July 2025, for example https://www.staffordshire.gov.uk/asc-support-information/international-recruitment-support/west-midlands-social-care-international
+- UK care worker closure: checked 20 Dec 2026 on https://www.gov.uk/health-care-worker-visa/your-job. Codes 6135 and 6136 are listed only for extending, updating or switching, not for new applications. The page gives no closure date for them; the date comes from other sources. Law-firm sources agree on 22 July 2025, for example https://www.staffordshire.gov.uk/asc-support-information/international-recruitment-support/west-midlands-social-care-international
 
 **Left out on purpose:**
 - Whether N4 replaces the separate care-Japanese test. The official sources differ.
@@ -94,11 +98,11 @@ Build: `shorts/agency-check` (tts.py → prep.py → build_html.py → hyperfram
 **On screen at 0:00:** the comment "…মেকানিক্যাল সেবা দিয়ে আয় করা সম্ভব কি?"
 
 **Script (about 35 s):**
-> জার্মানির অপরচুনিটি কার্ডে থাকার সময় কি কাজ করা যায়? হ্যাঁ, তবে সীমা আছে।
-> এক: পাশাপাশি কাজ, সপ্তাহে গড়ে সর্বোচ্চ বিশ ঘণ্টা।
+> জার্মানির অপরচুনিটি কার্ডে কাজ করা যায়, কিন্তু সপ্তাহে গড়ে বিশ ঘণ্টার বেশি না।
+> এক: এই বিশ ঘণ্টা পাশাপাশি কাজের জন্য।
 > দুই: কোনো কোম্পানিতে ট্রায়াল কাজ, একবারে সর্বোচ্চ দুই সপ্তাহ। এটা হতে হবে দক্ষ কাজের জন্য।
 > মানে এই সময়টা ফুল-টাইম আয়ের জন্য না, চাকরি খোঁজার জন্য।
-> অপরচুনিটি কার্ড নিয়ে পুরো ভিডিও নিচে।
+> অপরচুনিটি কার্ড নিয়ে পুরো ভিডিও নিচে। কাজে লাগলে সেভ করে রাখুন।
 
 **Source:**
 - Make it in Germany (official): https://www.make-it-in-germany.com/en/visa-residence/opportunity-card/job-search-opportunity-card
@@ -110,10 +114,11 @@ Build: `shorts/agency-check` (tts.py → prep.py → build_html.py → hyperfram
 **On screen at 0:00:** the comment "যোগাযোগ নাম্বার দিন"
 
 **Script (about 30 s):**
-> অনেকে নাম্বার চান। পরিষ্কার করে বলি।
-> Amin's Hub কোনো ভিসা এজেন্সি না। আমরা কাউকে বিদেশে পাঠাই না, কারো কাছ থেকে টাকা নিই না।
-> চ্যানেলের নামে কেউ ফোন দিয়ে ভিসা বা চাকরির কথা বলে টাকা চাইলে, সেটা প্রতারণা।
-> আমাদের সাথে যোগাযোগের একটাই জায়গা: আমাদের অফিসিয়াল ফেসবুক পেজ, লিংক নিচে।
+> Amin's Hub-এর নামে কেউ ভিসার জন্য টাকা চাইলে, সেটা প্রতারণা।
+> আমি কোনো ভিসা এজেন্সি না। আমি কাউকে বিদেশে পাঠাই না, কারো কাছ থেকে টাকা নিই না।
+> আমি ফোন নম্বরও দিই না। তাই চ্যানেলের নামে ফোন এলে, কেটে দিন।
+> যোগাযোগের একটাই জায়গা: আমার অফিসিয়াল ফেসবুক পেজ, লিংক নিচে।
+> পরিচিত কেউ বিদেশ যাওয়ার চেষ্টা করলে, তাকে পাঠিয়ে দিন।
 
 **Description:** the FB page link and the standard "এজেন্সি নই" line.
 

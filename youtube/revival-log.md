@@ -28,9 +28,10 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 
 ## 20 Dec 2026
 - Owner is moving the 25 Dec cartoon (মালয়েশিয়ার রান্নাঘর) to Bangla Orbit. Done: yGqbjkkDr24 scheduled on Bangla Orbit 25 Dec 14:00 GMT; jK9fn6xRFBM on Amin's Hub is Private. Package `youtube/upload-malaysia-kitchen-bangla-orbit.md`.
-- **Open:** Bangla Orbit Shorts UyHk1zF-aIE and wKU_iTloig8 still link to the Private jK9fn6xRFBM; new link should be yGqbjkkDr24 (asked the owner).
+- Links fixed (owner's yes: link only): UyHk1zF-aIE and wKU_iTloig8 now point to yGqbjkkDr24, read back in Studio. They publish on 21 and 22 Dec, before the full story on 25 Dec; the owner left the dates.
 - **Open:** Studio dates of 3 Bangla Orbit Shorts differ from the sheet, not changed by this session: UyHk1zF-aIE 21 Dec 15:00 GMT (sheet 27 Dec), wKU_iTloig8 22 Dec 09:00 (sheet 30 Dec), 5hZrkbb7cdE 21 Dec 09:00 (sheet 23 Dec). 4XFwaTfT9Xg shows 20 Dec (sheet 21 Dec), time not checked.
 - 25 Dec on Amin's Hub becomes an immigration video. Proposed: ভিসা আপডেট on the ministry-approval rule for 12 countries (Nov 2026) and the Laos suspension (to 31 Dec). Sources: Prothom Alo 5 Nov, Daily Star 6 Nov, TBS 5 Nov, bdnews24 5 Oct. **The three country lists differ** (Congo / Kosovo / Bosnia / Russia): get the ministry letter or BMET notice before scripting.
+- **Caregiver checklist Short (qKH9GsvZPjw), about 9 h live:** 207 views (usual 40–130), 45 engaged, stayed to watch 20.74% (usual 47.72–52.49%), average view 17 s, 56.81% viewed. Owner wants YouTube's advice used in scripts: rules added to `script-writing-system.md`; openings of the 22 Dec, 26 Dec, 2 Jan and 9 Jan Shorts rewritten as drafts. Read its retention curve on 22 Dec.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?

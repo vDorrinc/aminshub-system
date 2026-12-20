@@ -12,5 +12,7 @@ On 5 Dec 2026 the user asked Claude to study https://www.youtube.com/watch?v=Lyi
 - Dataset idea: format our own ~21 scripts (+ Bangla reference creators) into Hook / Build-up / Content / Re-hook / CTA in `youtube/script-dataset/` (not built yet).
 - The aminshub-growth-manager skill section 6 now points to the guide.
 
+- **Shorts openings (user, 20 Dec 2026):** use YouTube's recommendations when writing scripts. First 3 seconds = a concrete fact or true contrast; never open with "সেভ করে রাখুন"; the save line goes last. Reason: caregiver checklist Short qKH9GsvZPjw opened with a save request and only 20.74% stayed (usual 48–52%). Rules in the guide, section C.
+
 **Why:** the user wants stronger, higher-retention scripts.
 **How to apply:** for every script, never jump straight to a full script; show the outline first. Related: [[aminshub-master-brief]], [[youtube-growth-manager-role]].

@@ -70,7 +70,18 @@ When unsure, first ask "what do you know about X?" and judge whether more contex
 | Mid CTA | ~40–60 % mark | Tied to a content point, with a reason or a stat; never at the start |
 | Recap | last 60 s | Numbered recap of every point |
 | End | last 20 s | Answer the opening question + one specific next video |
-Shorts keep the existing skill structure (hook 0–3 s, curiosity, body, mid surprise, conclusion, CTA).
+Shorts keep the existing skill structure (hook 0–3 s, curiosity, body, mid surprise, conclusion, CTA), with the rules below.
+
+### Shorts opening rules (owner's request, 20 Dec 2026)
+From YouTube's own notes on the caregiver checklist Short (qKH9GsvZPjw, about 9 hours live): 207 views against a usual 40–130, but only 20.74% stayed to watch against a usual 47.72–52.49%. Those who stayed watched 56.81% (usual 44.17–49.84%). It opened with "এই চেকলিস্টটা সেভ করে রাখুন". One Short is a hint, not proof; compare the next ones.
+
+1. **First 3 seconds = one concrete fact the viewer can use.** A country, a number, open or closed, a warning. Spoken and on screen together.
+2. **Never open with a request.** No save, subscribe, share or "শুনুন" before the viewer has received something.
+3. **Use a contrast when it is true:** "জাপানে সুযোগ আছে, কিন্তু UK-তে বন্ধ।" Check the fact on an official page first.
+4. **Then the promise in one short line:** "লাগবে এই ৪টা জিনিস।" Start point 1 by second 5 or 6.
+5. **The save line comes last,** after every point: "কাজে লাগলে সেভ করে রাখুন।" One request only.
+6. **Long videos too:** the first sentence gives a fact or a case; requests wait until the middle or the end.
+7. **Measure:** 48 hours after publishing, read "Stayed to watch" and the retention curve, and log them in `revival-log.md`.
 
 ## D. Checklist before handing over a script
 - [ ] Angle written in one line, and the research gap it fills
@@ -78,6 +89,7 @@ Shorts keep the existing skill structure (hook 0–3 s, curiosity, body, mid sur
 - [ ] Viewer's end result stated in the promise
 - [ ] Every fact has a source (and a note for the user to verify)
 - [ ] Hook has no greeting and no "আজকের এই ভিডিওতে"
+- [ ] First 3 seconds give a concrete fact; no save/subscribe request before the last line (Shorts)
 - [ ] A re-hook every 60–90 s; an open loop before each section change
 - [ ] CTA placed inside the content, not at the start
 - [ ] Read aloud: no line feels awkward to say
