@@ -35,5 +35,7 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 
 - 22 Dec Short দালাল চেনার ৫ লক্ষণ: owner approved the script and picked Paper Grid; rendered, owner approved; scheduled as oizW0wsr7IE for 22 Dec 09:00 GMT. To do 21 Dec: set its Related video to BV1Chruwpc8.
 
+- 24 Dec voice made with ElevenLabs on the owner's yes (Audio/Long/WorkPermit5.mp3, 6:38, 5,081 characters; −21.6 LUFS raw, no long gaps). Waiting for the owner to listen before the edit.
+
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
