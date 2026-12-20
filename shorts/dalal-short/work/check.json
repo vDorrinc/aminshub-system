@@ -1,0 +1,651 @@
+[hyperframes] check: the report is saved to C:\Meftahul Amin\shorts\dalal-short\hf\.hyperframes\artifacts\checks\b7cf8ee1-01cd-452d-874b-f092aac0af9f.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/10
+[hyperframes] check: samples 6/10
+[hyperframes] check: samples 9/10
+[hyperframes] check: samples 10/10
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 77/308
+[hyperframes] check: craft 154/308
+[hyperframes] check: craft 231/308
+[hyperframes] check: craft 308/308
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bgL\"> is a timeline element that contains nested <div id=\"paper\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bgL",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bgL\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s1\"> is a timeline element that contains nested <div id=\"chat\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s2\"> is a timeline element that contains nested <div id=\"n1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s3\"> is a timeline element that contains nested <div id=\"clip\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s4\"> is a timeline element that contains nested <div id=\"stT\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s5\"> is a timeline element that contains nested <div id=\"guide\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"brand\"> is a timeline element that contains nested <div id=\"logo\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#brand",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"brand\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#c0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96.53,
+          "y": 1072,
+          "width": 806.92,
+          "height": 106
+        },
+        "time": 2.137,
+        "rect": {
+          "left": 96.53,
+          "top": 1072,
+          "right": 903.45,
+          "bottom": 1178,
+          "width": 806.92,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "পারমিট আমি বানিয়ে দেবো?",
+        "message": "<div> \"পারমিট আমি বানিয়ে দেবো?\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.137,
+        "lastSeen": 2.137,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.137
+        ]
+      },
+      {
+        "selector": "#c1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 115.69,
+          "y": 1084.48,
+          "width": 57.2,
+          "height": 117
+        },
+        "time": 2.137,
+        "rect": {
+          "left": 115.69,
+          "top": 1084.48,
+          "right": 172.89,
+          "bottom": 1201.48,
+          "width": 57.2,
+          "height": 117
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "এ",
+        "message": "<div> \"এ\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.137,
+        "lastSeen": 2.137,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.137
+        ]
+      },
+      {
+        "selector": "#r3 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 314.98,
+          "y": 840.05,
+          "width": 503.15,
+          "height": 61
+        },
+        "time": 19.23,
+        "rect": {
+          "left": 314.98,
+          "top": 840.05,
+          "right": 818.13,
+          "bottom": 901.05,
+          "width": 503.15,
+          "height": 61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "কাগজ শুধু হোয়াটসঅ্যাপে ছবি",
+        "message": "<div> \"কাগজ শুধু হোয়াটসঅ্যাপে ছবি\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.23,
+        "lastSeen": 19.23,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.23
+        ]
+      },
+      {
+        "selector": "#x3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 811.67,
+          "y": 833.5,
+          "width": 50.66,
+          "height": 82
+        },
+        "time": 23.503,
+        "rect": {
+          "left": 811.67,
+          "top": 833.5,
+          "right": 862.33,
+          "bottom": 915.5,
+          "width": 50.66,
+          "height": 82
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✕",
+        "message": "<div> \"✕\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 23.503,
+        "lastSeen": 27.777,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          23.503,
+          27.777
+        ]
+      },
+      {
+        "selector": "#x4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 798.8,
+          "y": 935.8,
+          "width": 48.63,
+          "height": 78.72
+        },
+        "time": 27.777,
+        "rect": {
+          "left": 798.8,
+          "top": 935.8,
+          "right": 847.43,
+          "bottom": 1014.52,
+          "width": 48.63,
+          "height": 78.72
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✕",
+        "message": "<div> \"✕\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 27.777,
+        "lastSeen": 27.777,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          27.777
+        ]
+      },
+      {
+        "selector": "#c18",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 84.61,
+          "y": 1071,
+          "width": 830.78,
+          "height": 117
+        },
+        "time": 32.05,
+        "rect": {
+          "left": 84.61,
+          "top": 1071,
+          "right": 915.39,
+          "bottom": 1188,
+          "width": 830.78,
+          "height": 117
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "টাকা দেওয়ার আগে থামুন।",
+        "message": "<div> \"টাকা দেওয়ার আগে থামুন।\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.05,
+        "lastSeen": 32.05,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.05
+        ]
+      },
+      {
+        "selector": "#disc",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 152.7,
+          "y": 801,
+          "width": 774.6,
+          "height": 45
+        },
+        "time": 36.323,
+        "rect": {
+          "left": 152.7,
+          "top": 801,
+          "right": 927.3,
+          "bottom": 846,
+          "width": 774.6,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "সূত্র: বিএমইটি, সংশ্লিষ্ট দেশের দূতাবাস • আমি কো",
+        "message": "<div> \"সূত্র: বিএমইটি, সংশ্লিষ্ট দেশের দূতাবাস • আমি কো\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 36.323,
+        "lastSeen": 38.427,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          36.323,
+          38.427
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.082,
+        "selector": "div.a",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 230.7,
+          "top": 289.92,
+          "right": 739.96,
+          "bottom": 404.82,
+          "width": 509.26,
+          "height": 114.9
+        },
+        "containerSelector": "#n1 > div:nth-of-type(3)",
+        "text": "পারমিটের আবেদন করে",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 230.7,
+          "y": 289.92,
+          "width": 509.26,
+          "height": 114.9
+        },
+        "firstSeen": 4.082,
+        "lastSeen": 4.082,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.082
+        ]
+      }
+    ],
+    "duration": 38.46,
+    "samples": [
+      2.137,
+      6.41,
+      10.683,
+      14.957,
+      19.23,
+      23.503,
+      27.777,
+      32.05,
+      36.323,
+      38.427
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.137,
+      10.683,
+      19.23,
+      27.777,
+      36.323
+    ],
+    "checked": 49,
+    "passed": 49
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 38 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"কাজে লাগলে সেভ করে\" (4 words) is on screen 1.17 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "কাজে লাগলে সেভ করে",
+        "selector": "#c20",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132.05,
+          "y": 1074.51,
+          "width": 186.65000000000003,
+          "height": 117
+        },
+        "time": 34.534,
+        "words": 4,
+        "seconds": 1.171,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 34.214,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.339,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.464,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.589,
+            "opacity": 0.87,
+            "heightPx": 117
+          },
+          {
+            "time": 34.714,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 34.839,
+            "opacity": 1,
+            "heightPx": 122
+          },
+          {
+            "time": 34.964,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 35.213,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 35.338,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 35.463,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 35.588,
+            "opacity": 1,
+            "heightPx": 121
+          },
+          {
+            "time": 35.713,
+            "opacity": 0.25,
+            "heightPx": 117
+          },
+          {
+            "time": 35.838,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.963,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 308
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "b7cf8ee1-01cd-452d-874b-f092aac0af9f",
+    "revision": "42caf6de-89dd-49d2-95d3-4144a6e7ec85",
+    "report": "C:\\Meftahul Amin\\shorts\\dalal-short\\hf\\.hyperframes\\artifacts\\checks\\b7cf8ee1-01cd-452d-874b-f092aac0af9f.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.10.34",
+    "latestVersion": "0.10.57",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-20T20:50:06.052Z"
+  }
+}
+[hyperframes] check: report saved to C:\Meftahul Amin\shorts\dalal-short\hf\.hyperframes\artifacts\checks\b7cf8ee1-01cd-452d-874b-f092aac0af9f.json

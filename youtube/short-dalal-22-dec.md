@@ -1,6 +1,6 @@
 # Short, Tue 22 Dec 2026: দালাল চেনার ৫ লক্ষণ
 
-**Status:** script draft, needs the owner's OK. Slot 09:00 GMT (3 pm BD), Amin's Hub. Related video: BV1Chruwpc8.
+**Status (20 Dec):** script approved; built in Paper Grid 9:16 (`shorts/dalal-short/build.py`), 38.5 s, −14.1 LUFS, no black frames. Preview `shorts/dalal-short/out/dalal-short.mp4` sent to the owner; upload after OK. Slot 09:00 GMT (3 pm BD), Amin's Hub. Related video: BV1Chruwpc8.
 **Voice:** lines 2 and 3 already exist (Europe guide, section 5). Lines 1 and 4 are new, about 150 characters, after the ElevenLabs reset.
 
 > 1 (new): পারমিট আমি বানিয়ে দেবো? এ কথা শুনলেই সাবধান। কারণ পারমিটের আবেদন করে নিয়োগকর্তা, দালাল না।
