@@ -25,11 +25,11 @@ const css = `
 body{width:1080px;height:1920px;overflow:hidden;font-family:Ador,sans-serif;color:#fff;background:#000;position:relative}
 .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.15) saturate(1.2) brightness(.92)}
 .glow{position:absolute;inset:0;background:radial-gradient(ellipse 620px 520px at 50% 68%,rgba(255,170,40,.38),rgba(255,120,0,.12) 45%,transparent 70%);mix-blend-mode:screen}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.78) 24%,rgba(0,0,0,.15) 44%,rgba(0,0,0,0) 60%,rgba(0,0,0,.55) 100%),radial-gradient(ellipse at 50% 60%,transparent 45%,rgba(0,0,0,.55) 100%)}
-.head{position:absolute;left:30px;right:30px;top:110px;text-align:center;font-weight:700;font-size:132px;line-height:1.18;
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.85) 16%,rgba(0,0,0,.78) 36%,rgba(0,0,0,.15) 55%,rgba(0,0,0,0) 68%,rgba(0,0,0,.55) 100%),radial-gradient(ellipse at 50% 60%,transparent 45%,rgba(0,0,0,.55) 100%)}
+.head{position:absolute;left:30px;right:30px;top:340px;text-align:center;font-weight:700;font-size:132px;line-height:1.18;
  text-shadow:0 0 2px #000,0 6px 0 #000,0 10px 30px rgba(0,0,0,.9);-webkit-text-stroke:3px #000;paint-order:stroke fill}
 y{color:#FFD21F}
-.band{position:absolute;left:50%;top:475px;transform:translateX(-50%) rotate(-2deg);white-space:nowrap;font-weight:700;font-size:78px;padding:22px 70px 10px;
+.band{position:absolute;left:50%;top:705px;transform:translateX(-50%) rotate(-2deg);white-space:nowrap;font-weight:700;font-size:78px;padding:22px 70px 10px;
  background:linear-gradient(180deg,#e0262f,#a3121a);clip-path:polygon(2% 8%,98% 0,100% 48%,97% 100%,3% 94%,0 50%);text-shadow:0 4px 0 rgba(0,0,0,.45);box-shadow:0 0 0 rgba(0,0,0,0)}
 .ray{position:absolute;left:50%;top:560px;width:6px;height:520px;transform:translateX(-50%);background:linear-gradient(180deg,transparent,#ffd76a 40%,#fff6d0 70%,transparent);filter:blur(2px);opacity:.75}
 `;
