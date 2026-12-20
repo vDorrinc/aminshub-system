@@ -38,3 +38,4 @@
 - [Cozy Anime ASMR style](cozy-anime-asmr-style.md) — style 14: AI painted-anime Short, cold→warm task, no voice/music/text, natural sound only (Epidemic Sound)
 - [lemo-opuscar library](lemo-opuscar-library.md) — 99 code-made styles at ~/lemo-opuscar, for 30–60 s pieces; 3D Map tested in shorts/jackpot-map-test
 - [30-day revival plan](revival-plan-30-days.md) — working plan to 17 Jan 2027: 2 guides + Fri ভিসা আপডেট + 2 Shorts a week, cartoons paused after 25 Dec (overrides daily/cartoon rules); Sunday check task; log youtube/revival-log.md
+- [Coded 3D how-it-works Shorts](coded-3d-how-it-works-shorts.md) — Bangla Orbit Daily-Cracks-style 3D Shorts (Padma Setu 22 Dec, Tubewell 23 Dec); template shorts/padma-setu

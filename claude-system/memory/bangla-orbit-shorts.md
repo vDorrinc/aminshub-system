@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ebe49c26-8457-4537-b885-53c85a69d8e5
-  modified: 2026-12-10T18:19:40.881Z
+  modified: 2026-12-20T23:25:22.268Z
 ---
 
 On 10 Dec 2026 the user decided that Shorts cut from the cartoon episodes go to their other channel **Bangla Orbit** (@Banglaorbit, about 1.7K subs), not to Amin's Hub. The user chose a Bangla Orbit label plus a "full story" link to the Amin's Hub video.
@@ -21,7 +21,9 @@ On 10 Dec 2026 the user decided that Shorts cut from the cartoon episodes go to 
 - **Upload package:** `youtube/upload-bangla-orbit-shorts-dec.md` holds the titles, dates (Sat/Tue 09:00 GMT) and the description.
 - **Chrome:** on 10 Dec, Chrome was signed in to a different Google account (Maxed Out What If / Laura channels), which has neither Amin's Hub nor Bangla Orbit. The user signs in themselves.
 - **Studio upload:** Bangla Orbit is not monetised, so the flow is Details, Video elements, Checks, Visibility.
-  - Type the date into the date textbox.
+  - Always type the date into the date textbox (open the date picker, triple-click, type "Dec 23, 2026", Enter), even when the default already shows the right day. On 20 Dec the default was left, and the Padma Short saved as the next day even though the confirmation box said 21 Dec. Read the date back in the Shorts list afterwards.
+  - The channel's upload defaults put Facebook group and page text in the description. Clear the box, then retype: own text first, the channel text after the sources.
+  - Over 10 MB: split the file into 9 MB parts and send them through an injected `#__chunk` file input (see [[luggage-32kg-project]]).
   - Pick the time from the list: typing it does not stick.
   - The first Schedule click often only closes the list, so click Schedule again.
   - Never press Escape: it closes the dialog and saves a draft.

@@ -29,3 +29,5 @@ On 20 Dec 2026 the owner said "eta bangla orbit channel e upload kore daw".
 ## Status
 - [x] 20 Dec 2026: uploaded to Bangla Orbit through Studio in Chrome as https://youtube.com/shorts/_Pz3mMkxe70. Studio shows "Scheduled" for Mon 21 Dec 2026, 11:00 AM Europe/London (5 pm BD). Not for kids; AI question set to No, the same as earlier uploads (the voice is credited in the description); category Education; tags set; copyright check found no issues.
 - The channel's default description (Facebook group and page links) was already in the box. It now sits after the sources, before the hashtags.
+
+- **Date correction, 20 Dec 2026:** the confirmation box said 21 Dec, but Studio shows **Tue 22 Dec 2026, 11:00 AM** (checked in the list and the Visibility panel). The date box had been left on its default rather than typed in. Left on 22 Dec because 21 Dec already had 2 Bangla Orbit Shorts (the 2-a-day cap). Owner told. Lesson: always type the date in, then read it back.
