@@ -9,7 +9,7 @@
 ## Title (recommended)
 ভিসা থাকলেও এই ১২ দেশে যেতে মন্ত্রণালয়ের অনুমতি লাগবে | আসল তালিকা | ভিসা আপডেট
 
-Why: the main search phrase ("১২ দেশ", "মন্ত্রণালয়ের অনুমতি") comes first. The thumbnail asks the question ("ভিসা থাকলেও আটকাবে?"), and the title answers it. That way the two don't repeat each other.
+Why: the main search phrase ("১২ দেশ", "মন্ত্রণালয়ের অনুমতি") comes first. Thumbnail text (owner wording, 21 Dec): "ভিসা থাকলেও যে দেশে যেতে সরকারের অনুমতি লাগবে"; the title names the 12 countries and the real list. Old thumbnail kept at thumb/thumbnail_v1.jpg.
 
 Alternatives:
 - ১২ দেশে যাওয়ার নতুন নিয়ম: পত্রিকার তালিকায় ভুল আছে | ভিসা আপডেট
