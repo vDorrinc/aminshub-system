@@ -25,5 +25,7 @@ Each video ends by offering the next two topics: কাপ্তাই বাঁ
 - `tools/mix.py` synthesises the music and SFX and adds a few sfx-kit hits; the music lands about 22 dB under the voice.
 - `tools/finish.sh` does a two-pass loudnorm to −14 LUFS and muxes.
 
+**Style name:** style #15 "Coded 3D" in youtube/STYLES.md (added 21 Dec 2026); the owner saying "Coded 3D" is the style pick. Also used for the 99 phones / Google Maps Short (W05).
+
 **How to apply:** fact-check with sources first, and use safe wording for disputed numbers. Check a contact sheet before the full render. Keep only the final MP4.
 Related: [[bangla-orbit-shorts]], [[lemo-opuscar-library]].

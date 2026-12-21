@@ -15,8 +15,7 @@ const HOST = img(path.join(root, 'shorts/agency-check/hf/assets/host_talk.png'))
 // Bangla Orbit coded-3D Shorts (20 Dec 2026): backgrounds are clean frames rendered from each project (?clean=1&cam=...)
 const BG = p => img(path.join(root, p));
 const COVERS = [
-  { id: 'padma-setu', src: 'shorts/padma-setu/out/cover_bg.jpg', pos: '50% 50%', head: 'পদ্মা সেতু কীভাবে<br><y>দাঁড়িয়ে আছে?</y>', band: 'নদীর নিচে ১২০ মিটার' },
-  { id: 'tubewell', src: 'shorts/tubewell/out/cover_bg.jpg', pos: '50% 50%', head: 'মাটির নিচের পানি<br><y>আমরা কীভাবে খাই?</y>', band: '৭ মিটারের রহস্য' },
+  { id: 'maps99', src: 'shorts/maps99/out/cover_bg.jpg', pos: '50% 50%', head: 'গুগল ম্যাপকে<br><y>যেভাবে বোকা</y><br><y>বানালো</y>', bandTop: 880, band: '৯৯টা ফোন, ফাঁকা রাস্তায় জ্যাম' },
 ];
 
 const css = `
@@ -35,7 +34,7 @@ y{color:#FFD21F}
 `;
 const page = c => `<html><head><style>${css}</style></head><body>
 <img class="bg" src="${c.src ? BG(c.src) : PH(c.photo)}" style="object-position:${c.pos}"><div class="glow"></div><div class="shade"></div>
-<div class="head">${c.head}</div><div class="band">${c.band}</div></body></html>`;
+<div class="head">${c.head}</div><div class="band" style="${c.bandTop ? `top:${c.bandTop}px` : ''}">${c.band}</div></body></html>`;
 
 const out = path.join(here, 'out'); fs.mkdirSync(out, { recursive: true });
 const br = await chromium.launch({ channel: 'msedge' });

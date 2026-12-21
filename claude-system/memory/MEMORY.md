@@ -10,7 +10,7 @@
 - [Footage Explainer style](footage-explainer-style.md) — user-named earlier style (Pexels video B-roll, cartoon host green screen, playbook effects, one-line captions); template shorts/bidesh/work/build.py
 - [Story Film style](story-film-style.md) — user-named storytelling style from Reference/story telling.mp4 (period photo scenes, grain, speech bubbles, newspaper props, small centred captions, talking-head CTA)
 - [Cinematic Editorial system](cinematic-editorial-system.md) — museum/gallery mixed-media engine in cine/cinekit + skill cinematic-editorial; template cine/projects/moslin-sample
-- [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (13 named styles, index youtube/STYLES.md; saying a name = the pick); start production as soon as user picks
+- [Ask editing style first](ask-editing-style-first.md) — before every video, ask which editing style (15 named styles, index youtube/STYLES.md; saying a name = the pick); start production as soon as user picks
 - [Bangla headline font](bangla-headline-font.md) — Li Ador Noirrit Bold for all on-screen text + thumbnails; never redistribute files; cinekit font-load fix
 - [GitHub sync](github-sync.md) — private repo vDorrinc/aminshub-system holds whole system; sync.ps1 -Pull at start, sync.ps1 at end
 - [Neon Explainer style](neon-explainer-style.md) — learned from Barmon Tips ref: dark canvas, lime blur-in keyword captions, node graphs, chapter cards; guide youtube/neon-explainer-style.md
@@ -38,4 +38,4 @@
 - [Cozy Anime ASMR style](cozy-anime-asmr-style.md) — style 14: AI painted-anime Short, cold→warm task, no voice/music/text, natural sound only (Epidemic Sound)
 - [lemo-opuscar library](lemo-opuscar-library.md) — 99 code-made styles at ~/lemo-opuscar, for 30–60 s pieces; 3D Map tested in shorts/jackpot-map-test
 - [30-day revival plan](revival-plan-30-days.md) — working plan to 17 Jan 2027: 2 guides + Fri ভিসা আপডেট + 2 Shorts a week, cartoons paused after 25 Dec (overrides daily/cartoon rules); Sunday check task; log youtube/revival-log.md
-- [Coded 3D how-it-works Shorts](coded-3d-how-it-works-shorts.md) — Bangla Orbit Daily-Cracks-style 3D Shorts (Padma Setu 22 Dec, Tubewell 23 Dec); template shorts/padma-setu
+- [Coded 3D how-it-works Shorts](coded-3d-how-it-works-shorts.md) — style #15 "Coded 3D": Bangla Orbit Daily-Cracks-style 3D Shorts (Padma Setu 22 Dec, Tubewell 23 Dec); template shorts/padma-setu
