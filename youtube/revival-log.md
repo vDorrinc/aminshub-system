@@ -37,6 +37,9 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 
 - 24 Dec voice made with ElevenLabs on the owner's yes (Audio/Long/WorkPermit5.mp3, 6:38, 5,081 characters; −21.6 LUFS raw, no long gaps). Waiting for the owner to listen before the edit.
 - 21 Dec: owner approved the voice; 24 Dec video built (Footage Explainer) and rendered: shorts/work-permit-5/out/work-permit-5.mp4, 6:38, 1080p, −14.0 LUFS / −1.0 dBTP, no black or frozen frames. departure_board clip was HLG HDR and stalled the render; converted to SDR. Preview sent; waiting for the owner's OK to upload and schedule Thu 24 Dec 09:00 GMT.
+- 21 Dec: owner uploaded the 24 Dec video Private and will do the thumbnail; I schedule it Thu 24 Dec 09:00 GMT when asked.
+- 21 Dec: the 'AI review' email the owner got was a phishing private-video share ('YouTube Copyright'); owner reported it.
+- 25 Dec ভিসা আপডেট #1: official 12-country list found (ministry letter 49.00.0000.000.047.06.0003.26.50, 4 Nov 2026, via BAIRA notice 483). TBS and Daily Star listed Kosovo and Bosnia by mistake. Owner approved the script and picked Neon Explainer in brand colours. Voice Audio/Long/VisaUpdate25Dec.mp3 (4:12, −21.1 LUFS raw) waiting for the owner to listen. Recheck Laos on 23 Dec.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
