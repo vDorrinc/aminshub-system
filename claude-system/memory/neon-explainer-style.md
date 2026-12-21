@@ -14,3 +14,10 @@ On 4 Dec 2026 the user asked Claude to learn the editing style of https://www.yo
 
 **Why:** the user wants this as a selectable editing style.
 **How to apply:** offer it in the style question ([[ask-editing-style-first]]), best for advice/how-to/list videos; read the guide before building.
+
+**Brand colours (owner, 21 Dec 2026):** every Neon Explainer video for Amin's Hub uses the [[amins-hub-brand-kit]] in place of the reference palette:
+- canvas: deep green `#072016` with darker edges;
+- hero keyword, underline and chapter cards: gold `#E7C037`;
+- text: white.
+
+Red stays for "wrong" only. Use the round logo.

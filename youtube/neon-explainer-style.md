@@ -10,6 +10,17 @@ We copy the **grammar** (layout, motion, pacing, sound balance), never their scr
 A dark, near-black motion-graphics canvas where **one neon-lime keyword** carries every sentence. The visuals are mostly UI-style diagrams: chips and nodes joined by lines, fake YouTube cards, charts, timelines, waveforms. Short stock-footage cutaways (about 5–10 % of runtime) carry the emotion.
 
 ## 2. Palette (sampled)
+
+**Amin's Hub override (owner, 21 Dec 2026):** use the brand colours, not the reference palette.
+- Canvas: deep green `#072016` (radial to about `#04140D` at the edges).
+- Hero colour: gold `#E7C037` (lighter `#F1C839`) for keywords, underline, pills and chapter cards.
+- Text: white.
+- Red `#FA5442` means "wrong" only.
+- Blue `#3CA8DE` only for data or the other side.
+- Round logo top-left.
+
+The table below is the reference, kept for record.
+
 | Role | Hex | Where |
 |---|---|---|
 | Background | `#090A0F` → `#151D2B` | Soft radial gradient (navy/teal centre, black edges), faint dot or grid texture, slow drifting colour blobs (teal, maroon, olive) |
