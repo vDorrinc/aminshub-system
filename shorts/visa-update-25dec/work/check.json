@@ -1,0 +1,359 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP to on \"#b1\" runs from 126s to 252s, past the composition's 251.9s data-duration, so the animation is cut off before finishing.",
+        "selector": "#b1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten or start the tween earlier so it ends at or before 251.9s, or extend the composition's data-duration to at least 252s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP to on \"#b2\" runs from 126s to 252s, past the composition's 251.9s data-duration, so the animation is cut off before finishing.",
+        "selector": "#b2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten or start the tween earlier so it ends at or before 251.9s, or extend the composition's data-duration to at least 252s."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bg\"> is a timeline element that contains nested <div id=\"dots\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bg",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bg\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "video_slot_outlasts_source",
+        "severity": "warning",
+        "message": "Video \"assets/clips/phone_typing.mp4\" runs out after 10s of its 12.7s slot (source 10s, starting 0s in). It holds its final frame for the last 2.7s.",
+        "selector": "#v37",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten data-duration to 10s, add loop, or use a longer source if this final-frame hold is unintended."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#k19_3\" runs from 33.41s to 33.66s, past its enclosing clip's window (31.71s to 33.56s), so it is still animating when the beat ends.",
+        "selector": "#k19_3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 33.56s, or extend the enclosing clip's data-duration to cover 33.66s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#k66_3\" runs from 114.15s to 114.4s, past its enclosing clip's window (112.81s to 114.3s), so it is still animating when the beat ends.",
+        "selector": "#k66_3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 114.3s, or extend the enclosing clip's data-duration to cover 114.4s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#k125_3\" runs from 208.29s to 208.54s, past its enclosing clip's window (207.07s to 208.4s), so it is still animating when the beat ends.",
+        "selector": "#k125_3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 208.4s, or extend the enclosing clip's data-duration to cover 208.54s."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 907 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 151 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 43 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\compositions\\overlay.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 251.9,
+    "samples": [
+      13.994,
+      41.983,
+      69.972,
+      97.961,
+      125.95,
+      153.939,
+      181.928,
+      209.917,
+      237.906,
+      251.867
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      13.994,
+      69.972,
+      125.95,
+      181.928,
+      237.906
+    ],
+    "checked": 31,
+    "passed": 31
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"২. যত টাকা, তত রসিদ\" (5 words) is on screen 1.29 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "২. যত টাকা, তত রসিদ",
+        "selector": "#c49_1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 1070.39,
+          "y": 325.21,
+          "width": 414.03,
+          "height": 69
+        },
+        "time": 209.479,
+        "words": 5,
+        "seconds": 1.288,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 208.585,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 209.006,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 209.426,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 209.847,
+            "opacity": 1,
+            "heightPx": 69
+          },
+          {
+            "time": 210.267,
+            "opacity": 1,
+            "heightPx": 69
+          },
+          {
+            "time": 210.688,
+            "opacity": 0.92,
+            "heightPx": 69
+          },
+          {
+            "time": 211.108,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 211.529,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 211.949,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.42099999999999227,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "8211d91e-345b-4dd4-af95-a0e1481283da",
+    "revision": "b72daa88-f3c8-4389-8f5b-05e488a59df3",
+    "report": "C:\\Meftahul Amin\\shorts\\visa-update-25dec\\hf\\.hyperframes\\artifacts\\checks\\8211d91e-345b-4dd4-af95-a0e1481283da.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.10.34",
+    "latestVersion": "0.10.58",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-21T15:09:15.631Z"
+  }
+}

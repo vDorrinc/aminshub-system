@@ -1,0 +1,29 @@
+{
+ "duration_s": 251.92,
+ "voice_lufs": -20.3,
+ "music_vs_voice_while_speaking_db": -21.1,
+ "premaster": {
+  "I": -20.3,
+  "LRA": 2.6,
+  "TP": -7.0
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.6,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "longest_silence_s": 0.06,
+ "sfx_events": 6,
+ "ambience_beds": 0,
+ "music_sections": 5,
+ "missing_assets": [],
+ "loudness_by_section": {
+  "A hook (tension)": -14.2,
+  "B promise + 12 countries (informational)": -13.9,
+  "C Laos + mid CTA (tension)": -13.9,
+  "D Saudi (informational)": -14.5,
+  "E recap + end (resolve)": -13.7
+ }
+}

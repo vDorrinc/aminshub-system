@@ -1,0 +1,25 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {"start": 21.8, "end": 22.28, "why": "hush before the 'ভুল আছে' stamp"},
+  {"start": 165.1, "end": 165.58, "why": "hush before the Saudi chapter"}
+ ],
+ "music": [
+  {"label": "A hook (tension)", "start": 0.0, "end": 28.78, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "B promise + 12 countries (informational)", "start": 28.78, "end": 115.62, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C Laos + mid CTA (tension)", "start": 115.62, "end": 165.58, "file": "nebula.mp3", "src_in": 70.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "D Saudi (informational)", "start": 165.58, "end": 210.92, "file": "event_horizon.mp3", "src_in": 30.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "E recap + end (resolve)", "start": 210.92, "end": 251.9, "file": "event_horizon.mp3", "src_in": 150.0, "fade_in": 2.0, "xfade": 0.5}
+ ],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 22.28, "rel_lu": -12, "why": "'ভুল আছে' stamp"},
+  {"name": "trans_small_sweep", "at": 47.64, "rel_lu": -17, "why": "chapter 01"},
+  {"name": "acc_short_bass_hit", "at": 72.44, "rel_lu": -14, "why": "'চিঠিতে নেই' stamp"},
+  {"name": "trans_small_sweep", "at": 115.62, "rel_lu": -17, "why": "chapter 02 Laos"},
+  {"name": "acc_short_bass_hit", "at": 148.1, "rel_lu": -14, "why": "'ঘোষণা ছাড়া ১ টাকাও না' stamp"},
+  {"name": "trans_small_sweep", "at": 165.58, "rel_lu": -17, "why": "chapter 03 Saudi"}
+ ]
+}

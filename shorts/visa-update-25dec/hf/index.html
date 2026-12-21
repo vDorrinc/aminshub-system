@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #04140d; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: radial-gradient(ellipse at 50% 42%, #0d3a28 0%, #072016 48%, #04140d 100%); }
+      .blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .45; z-index: 0; }
+      #b1 { width: 700px; height: 700px; left: -150px; top: -200px; background: #1d6b4a; }
+      #b2 { width: 600px; height: 600px; right: -120px; bottom: -180px; background: #6b5a12; opacity: .35; }
+      #b3 { width: 500px; height: 500px; left: 800px; top: 600px; background: #0f4f5a; opacity: .3; }
+      #dots { position: absolute; inset: 0; z-index: 0; background-image: radial-gradient(rgba(231,192,55,.10) 1.5px, transparent 1.6px); background-size: 46px 46px; }
+      #logo { position: absolute; left: 44px; top: 36px; width: 104px; height: 104px; z-index: 40; border-radius: 50%; box-shadow: 0 0 0 5px #ffffff, 0 6px 18px rgba(0,0,0,.35); }
+      .foot { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; z-index: 1; }
+      .footshade { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 2; background: radial-gradient(ellipse at 50% 45%, rgba(7,32,22,.35), rgba(4,20,13,.85)); }
+      #overlay { z-index: 5; } #captions { z-index: 30; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="251.900" data-width="1920" data-height="1080">
+      <div id="bg" class="clip" data-layout-allow-overflow data-start="0" data-duration="251.900" style="position:absolute;inset:0"><div id="dots"></div><div id="b1" class="blob"></div><div id="b2" class="blob"></div><div id="b3" class="blob"></div></div>
+      <video id="v3" class="clip foot" src="assets/clips/airport_busy.mp4" data-start="4.500" data-duration="5.100" data-media-start="0.00" muted playsinline></video>
+      <div id="v3s" class="clip footshade" data-start="4.500" data-duration="5.100"></div>
+      <video id="v37" class="clip foot" src="assets/clips/phone_typing.mp4" data-start="143.200" data-duration="12.700" data-media-start="0.00" muted playsinline></video>
+      <div id="v37s" class="clip footshade" data-start="143.200" data-duration="12.700"></div>
+      <img id="logo" class="clip" src="assets/logo_round.png" data-start="0" data-duration="251.900" alt="logo" />
+      <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="251.900" data-track-index="3" data-volume="1"></audio>
+      <div id="overlay" data-composition-id="overlay" data-composition-src="compositions/overlay.html" data-start="0" data-duration="251.900" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="251.900" data-track-index="5" data-track-kind="captions" data-width="1920" data-height="1080"></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#b1", {x: 0, y: 0}, {x: 420, y: 260, duration: 126.0, ease: "sine.inOut"}, 0);
+      tl.to("#b1", {x: 60, y: 120, duration: 126.0, ease: "sine.inOut"}, 126.0);
+      tl.fromTo("#b2", {x: 0, y: 0}, {x: -500, y: -220, duration: 126.0, ease: "sine.inOut"}, 0);
+      tl.to("#b2", {x: -100, y: -40, duration: 126.0, ease: "sine.inOut"}, 126.0);
+      tl.fromTo("#b3", {x: 0, y: 0}, {x: -600, y: -300, duration: 251.9, ease: "sine.inOut"}, 0);
+      tl.fromTo("#dots", {backgroundPosition: "0px 0px"}, {backgroundPosition: "0px -460px", duration: 251.9, ease: "none"}, 0);
+      tl.fromTo("#v3", {scale: 1.0}, {scale: 1.05, duration: 5.100, ease: "none"}, 4.500);
+      tl.fromTo("#v37", {scale: 1.0}, {scale: 1.05, duration: 12.700, ease: "none"}, 143.200);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
