@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf8"><style>body{margin:0}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+// JetBlue 292 cover: seat-back TV showing the plane with its nose wheel turned sideways
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const W=1080,H=1920,R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.appendChild(R.domElement);
+const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.65,...o});
+const add=(p,g,m,x=0,y=0,z=0,rx=0,ry=0,rz=0)=>{const q=new THREE.Mesh(g,m);q.position.set(x,y,z);q.rotation.set(rx,ry,rz);q.castShadow=q.receiveShadow=true;p.add(q);return q};
+const B=(x,y,z)=>new THREE.BoxGeometry(x,y,z),C=(a,b,h,s=40)=>new THREE.CylinderGeometry(a,b,h,s);
+function lights(s,k=1){s.add(new THREE.HemisphereLight(0xffffff,0x8899aa,1.7*k));const d=new THREE.DirectionalLight(0xffffff,2.4*k);d.position.set(5,10,12);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-14,right:14,top:14,bottom:-14});s.add(d)}
+// --- TV picture
+const tv=new THREE.Scene();tv.background=new THREE.Color(0x45aee8);lights(tv);
+const P=new THREE.Group();tv.add(P);const white=M(0xf6f7f9),navy=M(0x1f3f7a),dark=M(0x16233d),black=M(0x17181b),steel=M(0xb9c0c8);
+add(P,C(1,1,9),white,0,0,0,0,0,Math.PI/2);
+const n=add(P,new THREE.SphereGeometry(1,40,30),white,4.5,0,0);n.scale.set(1.7,1,1);
+add(P,C(.3,1,3.6),white,-6.2,.27,0).rotation.z=Math.PI/2-.16;
+{const s=new THREE.Shape();s.moveTo(0,0);s.lineTo(1.9,0);s.lineTo(.35,2.9);s.lineTo(-.7,2.9);s.closePath();add(P,new THREE.ExtrudeGeometry(s,{depth:.16,bevelEnabled:false}),navy,-7.4,.55,-.08)}
+const wing=(z,sg,x,L,ch,m)=>{const s=new THREE.Shape();s.moveTo(0,0);s.lineTo(ch,0);s.lineTo(ch-L*.55,L);s.lineTo(ch-L*.55-ch*.38,L);s.closePath();const q=add(P,new THREE.ExtrudeGeometry(s,{depth:.14,bevelEnabled:false}),m,x,-.45,z);q.rotation.x=sg*Math.PI/2;return q};
+wing(.7,1,-1.4,6,2.6,steel);wing(-.7,-1,-1.4,6,2.6,steel);
+{const a=wing(.2,1,-7.4,2.2,1.2,steel);a.position.y=.4;const b=wing(-.2,-1,-7.4,2.2,1.2,steel);b.position.y=.4}
+for(const z of[2.6,-2.6]){add(P,C(.55,.45,1.8),navy,.5,-1.05,z,0,0,Math.PI/2);add(P,C(.42,.42,.05),black,-.42+1.84,-1.05,z,0,0,Math.PI/2)}
+for(let i=0;i<15;i++)add(P,B(.2,.3,.06),dark,-4+i*.52,.32,.96);
+add(P,B(.55,.36,.05),dark,5.05,.42,.8,-.35,.45,0);add(P,B(.42,.34,.05),dark,5.62,.4,.55,-.35,.95,0);
+// main gear, rolling direction
+for(const z of[1.1,-1.1]){add(P,C(.1,.1,1.5),steel,-.9,-1.4,z);for(const k of[-.22,.22])add(P,C(.42,.42,.26),black,-.9,-2.1,z+k,Math.PI/2)}
+// nose gear: axle along the fuselage = turned 90 degrees
+add(P,C(.11,.11,1.4),steel,4.3,-1.4,0);for(const k of[-.27,.27]){add(P,C(.5,.5,.32),black,4.3+k,-2.15,0,0,0,Math.PI/2);add(P,C(.22,.22,.36),steel,4.3+k,-2.15,0,0,0,Math.PI/2)}
+for(const[x,y,z,s]of[[-7,-5,-9,1.6],[8,4,-12,1.9],[-9,5,-14,1.7]])for(const[a,b,r]of[[0,0,1],[1.1,-.2,.75],[-1.1,-.2,.8],[.4,.5,.7]]){const q=add(tv,new THREE.SphereGeometry(r*s,24,18),M(0xffffff),x+a*s,y+b*s,z);q.castShadow=q.receiveShadow=false}
+P.rotation.z=.06;
+const tc=new THREE.PerspectiveCamera(30,16/10,.1,200);tc.position.set(12.5,-2.4,15);tc.lookAt(.55,-.35,0);
+const rt=new THREE.WebGLRenderTarget(1600,1000,{samples:4});rt.texture.colorSpace=THREE.SRGBColorSpace;
+R.setRenderTarget(rt);R.render(tv,tc);R.setRenderTarget(null);
+const nose=P.localToWorld(new THREE.Vector3(4.3,-1.95,0)).project(tc); // 0..1 on the TV
+// --- cabin
+const s=new THREE.Scene();s.background=new THREE.Color(0xd9d5c8);lights(s,.8);
+const seat=M(0x3d6aa3),seat2=M(0x2b4f80),wall=M(0xe6e1d3);
+add(s,B(40,30,.4),wall,0,0,-6);
+for(const x of[-5.2,0,5.2]){add(s,new THREE.TorusGeometry(1.25,.22,20,50),M(0xcfc8b6),x,5.2,-5.7);add(s,new THREE.CircleGeometry(1.25,50),new THREE.MeshBasicMaterial({color:0x6cc4f2}),x,5.2,-5.72)}
+for(const x of[-9.3,0,9.3]){add(s,new RoundedBoxGeometry(8.6,15,1.6,6,.5),seat,x,-4.2,0);add(s,new RoundedBoxGeometry(6,3,1.5,6,.6),seat2,x,4.2,-.1);add(s,new RoundedBoxGeometry(7.2,3.4,.5,5,.2),M(0xd3d8de),x,-8.6,.95)}
+add(s,new RoundedBoxGeometry(8.1,5.5,.6,6,.25),M(0x14171d),0,-2.55,1.05);
+const scr=new THREE.Mesh(new THREE.PlaneGeometry(7.5,4.69),new THREE.MeshBasicMaterial({map:rt.texture,toneMapped:false}));scr.position.set(0,-2.55,1.37);s.add(scr);
+{const c=document.createElement('canvas');c.width=400;c.height=150;const x=c.getContext('2d');const f=new FontFace('Ador','url(/font.ttf)');await f.load();document.fonts.add(f);x.fillStyle='#e0262f';x.beginPath();x.roundRect(0,0,400,150,24);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(70,75,24,0,7);x.fill();x.font='92px Ador';x.textBaseline='middle';x.fillText('সরাসরি',122,86);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const q=new THREE.Mesh(new THREE.PlaneGeometry(1.77,.663),new THREE.MeshBasicMaterial({map:t,transparent:true}));q.position.set(-2.62,-.72,1.4);s.add(q)}
+{const x=nose.x*3.75,y=-2.55+nose.y*2.345;const q=new THREE.Mesh(new THREE.TorusGeometry(.82,.09,16,70),new THREE.MeshBasicMaterial({color:0xff2a2a}));q.position.set(x,y,1.42);s.add(q)}
+const cam=new THREE.PerspectiveCamera(35,W/H,.1,100);cam.position.set(0,1.1,25.5);cam.lookAt(0,1.1,0);
+R.render(s,cam);window.done=true;
+</script>
