@@ -1,6 +1,6 @@
 # Upload package: ৯৯টা ফোনে গুগল ম্যাপকে বোকা বানানো (W05) for Bangla Orbit
 
-**Status:** test render done on 21 Dec 2026 (`shorts/maps99/out/maps99_test.mp4`, 1:37, −14 LUFS). Awaiting owner preview. Not uploaded.
+**Status:** uploaded to Bangla Orbit as agdJa0iZw8w (https://youtube.com/shorts/agdJa0iZw8w). Studio shows Wed 30 Dec 2026, 05:00 London = 11 am BD (first set to 5 Jan 2027 on 21 Dec; moved later, not by this session). Thumbnail `shorts/covers/out/cover-maps99.jpg` confirmed in Studio on 22 Dec 2026.
 **Sheet slot:** Shorts টপিক খসড়া W05, 2027-01-05 · সকাল ১১টা.
 **Style:** Coded 3D (same as Padma Setu / Tubewell).
 
