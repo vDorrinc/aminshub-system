@@ -43,6 +43,7 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - 21 Dec: owner OK'd the voice; ভিসা আপডেট #1 built in Neon Explainer (brand colours) and rendered: shorts/visa-update-25dec/out/visa-update-25dec.mp4, 4:12, 1080p, −14.0 LUFS / −1.0 dBTP, no black or frozen frames. Preview sent; waiting for the owner's OK to upload for Fri 25 Dec 09:00 GMT. Recheck Laos news on 23 Dec before publishing.
 - 21 Dec: owner approved the 25 Dec video ("Video ok"). Thumbnail (shorts/visa-update-25dec/thumbnail.jpg: 'ভিসা থাকলেও আটকাবে?' + '১২ দেশে আগে অনুমতি', source on the image) and upload package (upload.md: title, description with chapters and sources, tags, pinned comment) ready. Not uploaded yet.
 - 21 Dec: top 10 viewer questions pulled from channel comments (youtube/viewer-questions-2026-12-21.md). Owner picked Q1. Short script drafted: shorts/pesha-check/script.md (Australia CSOL + NZ Green List 8 Mar 2027 change, checked on official pages). Waiting for script OK and style pick.
+- 22 Dec: cover made for the live Short oizW0wsr7IE (দালাল চেনার ৫ লক্ষণ), owner wording 'জেনে নিন সে দালাল নাকি?': shorts/covers/out/cover-dalal.jpg (builder make_dalal_cover.mjs). Owner sets it in YouTube.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
