@@ -43,6 +43,7 @@ Sources: [NPR 2009](https://www.npr.org/2009/07/10/106486141/united-passenger-se
 ---
 
 ## W03: যাত্রীরা টিভিতে দেখছিলেন নিজেদের বিমান (JetBlue Flight 292)
+**Status:** uploaded as 0gKoF9QXLmc, scheduled on Bangla Orbit for Thu 24 Dec 2026, 05:00 London = 11 am BD.
 Their Short: "JetBlue Pilot-এর অসাধারণ দক্ষতা" (10.3M views)
 
 Facts:
