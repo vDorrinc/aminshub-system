@@ -1,3 +1,5 @@
+**Uploaded 23 Dec: https://youtu.be/LVCtwsuMxIs, scheduled Fri 25 Dec 09:00 GMT.**
+
 # Upload package: ভিসা আপডেট #1 (Fri 25 Dec 2026, 09:00 GMT / 3 pm BD)
 
 - **File:** `out/visa-update-25dec.mp4` (4:12, 1080p)
