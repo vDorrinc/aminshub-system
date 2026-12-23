@@ -1,0 +1,1232 @@
+[hyperframes] check: the report is saved to C:\Meftahul Amin\shorts\ssc-legal-jobs\hf\.hyperframes\artifacts\checks\10894823-092b-426d-9067-b19c601b9600.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/10
+[hyperframes] check: samples 6/10
+[hyperframes] check: samples 9/10
+[hyperframes] check: samples 10/10
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 129/514
+[hyperframes] check: still running the overlap pass (0 s in this step)
+[hyperframes] check: craft 258/514
+[hyperframes] check: craft 387/514
+[hyperframes] check: craft 514/514
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"bgL\"> is a timeline element that contains nested <div id=\"paper\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#bgL",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"bgL\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s1\"> is a timeline element that contains nested <div id=\"dip\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s2\"> is a timeline element that contains nested <div id=\"ph1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s3\"> is a timeline element that contains nested <div id=\"ph2\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s4\"> is a timeline element that contains nested <div id=\"ph3\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s5\"> is a timeline element that contains nested <svg id=\"key\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s6\"> is a timeline element that contains nested <div id=\"ttc\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"s7\"> is a timeline element that contains nested <div id=\"cmt\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s7",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"s7\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"brand\"> is a timeline element that contains nested <div id=\"logo\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#brand",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"brand\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 15,
+    "infoCount": 2,
+    "findings": [
+      {
+        "selector": "#c1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 96.31,
+          "y": 1247,
+          "width": 887.38,
+          "height": 101
+        },
+        "time": 3.569,
+        "rect": {
+          "left": 96.31,
+          "top": 1247,
+          "right": 983.69,
+          "bottom": 1348,
+          "width": 887.38,
+          "height": 101
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "এই বছরই বাংলাদেশিরা সরকারি",
+        "message": "<div> \"এই বছরই বাংলাদেশিরা সরকারি\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.569,
+        "lastSeen": 3.569,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.569
+        ]
+      },
+      {
+        "selector": "#src1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 463.73,
+          "y": 96,
+          "width": 554.27,
+          "height": 40
+        },
+        "time": 10.707,
+        "rect": {
+          "left": 463.73,
+          "top": 96,
+          "right": 1018,
+          "bottom": 136,
+          "width": 554.27,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ⓘ সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, ২০ সেপ্টেম্",
+        "message": "<div> \"ⓘ সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, ২০ সেপ্টেম্\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.707,
+        "lastSeen": 17.844,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10.707,
+          17.844
+        ]
+      },
+      {
+        "selector": "#c6",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 94.36,
+          "y": 1247,
+          "width": 667.31,
+          "height": 111
+        },
+        "time": 10.707,
+        "rect": {
+          "left": 94.36,
+          "top": 1247,
+          "right": 761.67,
+          "bottom": 1358,
+          "width": 667.31,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "জাপানের টেকনিক্যাল",
+        "message": "<div> \"জাপানের টেকনিক্যাল\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.707,
+        "lastSeen": 10.707,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.707
+        ]
+      },
+      {
+        "selector": "#k1r2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 208,
+          "y": 982.34,
+          "width": 605.47,
+          "height": 67
+        },
+        "time": 17.844,
+        "rect": {
+          "left": 208,
+          "top": 982.34,
+          "right": 813.47,
+          "bottom": 1049.34,
+          "width": 605.47,
+          "height": 67
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "এজেন্সি নেবে সর্বোচ্চ ৳১,৪৮,২৫০",
+        "message": "<div> \"এজেন্সি নেবে সর্বোচ্চ ৳১,৪৮,২৫০\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.844,
+        "lastSeen": 17.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.844
+        ]
+      },
+      {
+        "selector": "#c10",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.58,
+          "y": 1246,
+          "width": 488.5,
+          "height": 117
+        },
+        "time": 17.844,
+        "rect": {
+          "left": 147.58,
+          "top": 1246,
+          "right": 636.08,
+          "bottom": 1363,
+          "width": 488.5,
+          "height": 117
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "এজেন্সি সর্বোচ্চ",
+        "message": "<div> \"এজেন্সি সর্বোচ্চ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.844,
+        "lastSeen": 17.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.844
+        ]
+      },
+      {
+        "selector": "#src2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 629.14,
+          "y": 96,
+          "width": 388.86,
+          "height": 40
+        },
+        "time": 24.982,
+        "rect": {
+          "left": 629.14,
+          "top": 96,
+          "right": 1018,
+          "bottom": 136,
+          "width": 388.86,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ⓘ সূত্র: মন্ত্রণালয়ের SSW গাইডলাইন",
+        "message": "<div> \"ⓘ সূত্র: মন্ত্রণালয়ের SSW গাইডলাইন\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.982,
+        "lastSeen": 32.12,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          24.982,
+          32.12
+        ]
+      },
+      {
+        "selector": "#c15",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 94.09,
+          "y": 1247,
+          "width": 513.35,
+          "height": 83.32
+        },
+        "time": 24.982,
+        "rect": {
+          "left": 94.09,
+          "top": 1247,
+          "right": 607.44,
+          "bottom": 1330.32,
+          "width": 513.35,
+          "height": 83.32
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "জাপানের স্পেসিফায়েড",
+        "message": "<div> \"জাপানের স্পেসিফায়েড\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.982,
+        "lastSeen": 24.982,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.982
+        ]
+      },
+      {
+        "selector": "#c18",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 97.08,
+          "y": 1247,
+          "width": 488.4,
+          "height": 111
+        },
+        "time": 32.12,
+        "rect": {
+          "left": 97.08,
+          "top": 1247,
+          "right": 585.48,
+          "bottom": 1358,
+          "width": 488.4,
+          "height": 111
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "পঁয়তাল্লিশ, সাথে",
+        "message": "<div> \"পঁয়তাল্লিশ, সাথে\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.12,
+        "lastSeen": 32.12,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.12
+        ]
+      },
+      {
+        "selector": "#src3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 653.06,
+          "y": 96,
+          "width": 364.94,
+          "height": 40
+        },
+        "time": 39.258,
+        "rect": {
+          "left": 653.06,
+          "top": 96,
+          "right": 1018,
+          "bottom": 136,
+          "width": 364.94,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "ⓘ সূত্র: বোয়েসেল (boesl.gov.bd)",
+        "message": "<div> \"ⓘ সূত্র: বোয়েসেল (boesl.gov.bd)\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.258,
+        "lastSeen": 39.258,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.258
+        ]
+      },
+      {
+        "selector": "#c23",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 98.31,
+          "y": 1247,
+          "width": 140.86,
+          "height": 107
+        },
+        "time": 39.258,
+        "rect": {
+          "left": 98.31,
+          "top": 1247,
+          "right": 239.17,
+          "bottom": 1354,
+          "width": 140.86,
+          "height": 107
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "বয়স",
+        "message": "<div> \"বয়স\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.258,
+        "lastSeen": 39.258,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.258
+        ]
+      },
+      {
+        "selector": "#redt",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 290.22,
+          "y": 809,
+          "width": 499.56,
+          "height": 297
+        },
+        "time": 46.396,
+        "rect": {
+          "left": 290.22,
+          "top": 809,
+          "right": 789.78,
+          "bottom": 1106,
+          "width": 499.56,
+          "height": 297
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "আসল চাবি ভাষা",
+        "message": "<div> \"আসল চাবি ভাষা\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.396,
+        "lastSeen": 46.396,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.396
+        ]
+      },
+      {
+        "selector": "#c28",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 298.52,
+          "y": 1246,
+          "width": 482.96,
+          "height": 132.51
+        },
+        "time": 46.396,
+        "rect": {
+          "left": 298.52,
+          "top": 1246,
+          "right": 781.48,
+          "bottom": 1378.51,
+          "width": 482.96,
+          "height": 132.51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "সার্টিফিকেট না,",
+        "message": "<div> \"সার্টিফিকেট না,\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.396,
+        "lastSeen": 46.396,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.396
+        ]
+      },
+      {
+        "selector": "#c33",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 244.97,
+          "y": 1246,
+          "width": 426.72,
+          "height": 117
+        },
+        "time": 53.533,
+        "rect": {
+          "left": 244.97,
+          "top": 1246,
+          "right": 671.69,
+          "bottom": 1363,
+          "width": 426.72,
+          "height": 117
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "কোর্সের খোঁজ",
+        "message": "<div> \"কোর্সের খোঁজ\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 53.533,
+        "lastSeen": 53.533,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.533
+        ]
+      },
+      {
+        "selector": "#c39",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 301.38,
+          "y": 1246,
+          "width": 477.25,
+          "height": 117
+        },
+        "time": 60.671,
+        "rect": {
+          "left": 301.38,
+          "top": 1246,
+          "right": 778.63,
+          "bottom": 1363,
+          "width": 477.25,
+          "height": 117
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "কমেন্টে লিখুন।",
+        "message": "<div> \"কমেন্টে লিখুন।\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 60.671,
+        "lastSeen": 60.671,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          60.671
+        ]
+      },
+      {
+        "selector": "#disc",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 74.48,
+          "y": 991,
+          "width": 931.04,
+          "height": 92.59
+        },
+        "time": 64.207,
+        "rect": {
+          "left": 74.48,
+          "top": 991,
+          "right": 1005.52,
+          "bottom": 1083.59,
+          "width": 931.04,
+          "height": 92.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, বিএমইটি, বোয়",
+        "message": "<div> \"সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, বিএমইটি, বোয়\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 64.207,
+        "lastSeen": 64.207,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          64.207
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 58.857,
+        "selector": "#c37w0",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 144.11,
+          "top": 1246,
+          "right": 365.61,
+          "bottom": 1363,
+          "width": 221.5,
+          "height": 117
+        },
+        "containerSelector": "#c38w0",
+        "text": "আপনি",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 144.11,
+          "y": 1246,
+          "width": 221.5,
+          "height": 117
+        },
+        "firstSeen": 58.857,
+        "lastSeen": 58.857,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          58.857
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 58.857,
+        "selector": "#c37w1",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 381.45,
+          "top": 1246,
+          "right": 547.25,
+          "bottom": 1363,
+          "width": 165.8,
+          "height": 117
+        },
+        "containerSelector": "#c38w0",
+        "text": "কোন",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 381.45,
+          "y": 1246,
+          "width": 165.8,
+          "height": 117
+        },
+        "firstSeen": 58.857,
+        "lastSeen": 58.857,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          58.857
+        ]
+      }
+    ],
+    "duration": 64.24,
+    "samples": [
+      3.569,
+      10.707,
+      17.844,
+      24.982,
+      32.12,
+      39.258,
+      46.396,
+      53.533,
+      60.671,
+      64.207
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 17,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.569,
+      17.844,
+      32.12,
+      46.396,
+      60.671
+    ],
+    "checked": 36,
+    "passed": 36
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 64 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"টাকা নিতে পারবে,\" (3 words) is on screen 1.00 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "টাকা নিতে পারবে,",
+        "selector": "#c12",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 259.34,
+          "y": 1248.86,
+          "width": 157.8,
+          "height": 117
+        },
+        "time": 20.2,
+        "words": 3,
+        "seconds": 1,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 19.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.122,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.247,
+            "opacity": 0.89,
+            "heightPx": 117
+          },
+          {
+            "time": 20.372,
+            "opacity": 1,
+            "heightPx": 133
+          },
+          {
+            "time": 20.497,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 20.622,
+            "opacity": 1,
+            "heightPx": 135
+          },
+          {
+            "time": 20.747,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 20.872,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 20.997,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 21.122,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 21.247,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.372,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.497,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"আর যে দালাল বলে\" (4 words) is on screen 1.00 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "আর যে দালাল বলে",
+        "selector": "#c34",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 229.38,
+          "y": 1246.63,
+          "width": 146.26,
+          "height": 117
+        },
+        "time": 54.172,
+        "words": 4,
+        "seconds": 0.999,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 53.867,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.992,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.242,
+            "opacity": 0.98,
+            "heightPx": 117
+          },
+          {
+            "time": 54.367,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 54.492,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 54.616,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 54.741,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 54.866,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 54.991,
+            "opacity": 1,
+            "heightPx": 119
+          },
+          {
+            "time": 55.116,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 55.241,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.366,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.491,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"আপনি কোন দেশের জন্য\" (4 words) is on screen 1.03 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "আপনি কোন দেশের জন্য",
+        "selector": "#c37",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 144.11,
+          "y": 1248.86,
+          "width": 221.5,
+          "height": 117
+        },
+        "time": 57.804,
+        "words": 4,
+        "seconds": 1.031,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 57.491,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.616,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.741,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 57.866,
+            "opacity": 0.89,
+            "heightPx": 117
+          },
+          {
+            "time": 57.991,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 58.116,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 58.241,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 58.366,
+            "opacity": 1,
+            "heightPx": 130
+          },
+          {
+            "time": 58.491,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 58.616,
+            "opacity": 1,
+            "heightPx": 117
+          },
+          {
+            "time": 58.741,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 58.866,
+            "opacity": 0.2,
+            "heightPx": 117
+          },
+          {
+            "time": 58.991,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 59.116,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, বিএমইটি, বোয়েসেল • আম...\" (15 words) is on screen 2.37 s (±0.01 s), under the 3.75 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "সূত্র: প্রবাসী কল্যাণ মন্ত্রণালয়, বিএমইটি, বোয়েসেল • আমি কোনো এজেন্সি নই • আবেদনের আগে অফিসিয়াল নোটিশ দেখুন",
+        "selector": "#disc",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 74.48,
+          "y": 991,
+          "width": 931.04,
+          "height": 92.58999999999992
+        },
+        "time": 61.873,
+        "words": 15,
+        "seconds": 2.371,
+        "floorSeconds": 3.75,
+        "measured": [
+          {
+            "time": 61.615,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.74,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 61.865,
+            "opacity": 0.41,
+            "heightPx": 93
+          },
+          {
+            "time": 61.99,
+            "opacity": 0.81,
+            "heightPx": 93
+          },
+          {
+            "time": 62.115,
+            "opacity": 0.99,
+            "heightPx": 93
+          },
+          {
+            "time": 62.24,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 62.365,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 63.74,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 63.865,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 63.99,
+            "opacity": 1,
+            "heightPx": 93
+          },
+          {
+            "time": 64.115,
+            "opacity": 1,
+            "heightPx": 93
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 514
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "10894823-092b-426d-9067-b19c601b9600",
+    "revision": null,
+    "report": "C:\\Meftahul Amin\\shorts\\ssc-legal-jobs\\hf\\.hyperframes\\artifacts\\checks\\10894823-092b-426d-9067-b19c601b9600.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.34",
+    "latestVersion": "0.10.63",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-23T00:40:35.457Z",
+    "updateNotice": "For the user: HyperFrames CLI 0.10.63 is available (this run is 0.10.34). To update, run: powershell.exe -NoProfile -Command \"Set-Location ~ -ErrorAction Stop; npx.cmd hyperframes@latest update\""
+  }
+}
+[hyperframes] check: report saved to C:\Meftahul Amin\shorts\ssc-legal-jobs\hf\.hyperframes\artifacts\checks\10894823-092b-426d-9067-b19c601b9600.json

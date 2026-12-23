@@ -46,6 +46,7 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - 22 Dec: cover made for the live Short oizW0wsr7IE (দালাল চেনার ৫ লক্ষণ), owner wording 'জেনে নিন সে দালাল নাকি?': shorts/covers/out/cover-dalal.jpg (builder make_dalal_cover.mjs). Set on the Short in Studio 22 Dec (owner asked), checked after reload.
 - 23 Dec: Related video on Short oizW0wsr7IE set to BV1Chruwpc8 (ইউরোপে ওয়ার্ক পারমিট কিভাবে পাবেন?) in Studio, owner asked; checked after reload. Closes the 21 Dec to-do.
 - 23 Dec: 24 Dec work-permit video (jXrC3hL2xfI) title changed from "work permit 5" to the package title and scheduled Thu 24 Dec 09:00 GMT (3 pm BD) in Studio, owner asked. Description is still the owner's own text, not the package one.
+- 23 Dec: Short "এসএসসি পাসে বৈধভাবে যাওয়া যায় যে কাজে" (viewer Q6) built in Paper Grid: shorts/ssc-legal-jobs (script, tts.py, build.py, upload.md). 65.6 s, -14.2 LUFS. Facts from ministry TITP letter 20 Sep 2026, SSW guideline (site down 23 Dec, recheck), BOESL. Preview sent; upload waits for owner OK. Cleared ~2 GB HyperFrames caches (disk was 0.6 GB free).
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
