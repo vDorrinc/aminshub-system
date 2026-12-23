@@ -1,3 +1,5 @@
+**Uploaded 23 Dec: https://youtube.com/shorts/CpWeKlbq4gE, scheduled 23 Dec 11:00 GMT. Cover: shorts/covers/out/cover-ssc.jpg**
+
 # Upload package: এসএসসি পাসে বৈধভাবে যাওয়া যায় যে কাজে (Short, 23 Dec 2026)
 
 - **File:** `shorts/ssc-legal-jobs/out/ssc-legal-jobs.mp4` (9:16, ~65 s, −14 LUFS)
