@@ -48,6 +48,7 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - 23 Dec: 24 Dec work-permit video (jXrC3hL2xfI) title changed from "work permit 5" to the package title and scheduled Thu 24 Dec 09:00 GMT (3 pm BD) in Studio, owner asked. Description is still the owner's own text, not the package one.
 - 23 Dec: Short "এসএসসি পাসে বৈধভাবে যাওয়া যায় যে কাজে" (viewer Q6) built in Paper Grid: shorts/ssc-legal-jobs (script, tts.py, build.py, upload.md). 65.6 s, -14.2 LUFS. Facts from ministry TITP letter 20 Sep 2026, SSW guideline (site down 23 Dec, recheck), BOESL. Preview sent; upload waits for owner OK. Cleared ~2 GB HyperFrames caches (disk was 0.6 GB free).
 - 23 Dec: SSC Short uploaded (CpWeKlbq4gE) with cover shorts/covers/out/cover-ssc.jpg (builder make_ssc_cover.mjs); scheduled Wed 23 Dec 11:00 GMT (UK) as owner asked. Not made for kids, ad rating None of the above. Related video not set.
+- 23 Dec: Related video on SSC Short CpWeKlbq4gE set to BV1Chruwpc8 (Europe work permit), checked after reload. The 24 Dec video jXrC3hL2xfI can't be picked until it is public; swap after 24 Dec 09:00 GMT if owner wants.
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
