@@ -2,7 +2,8 @@
 import numpy as np, soundfile as sf, sys, subprocess, json, pyloudnorm as pyln
 from scipy.signal import butter, sosfilt
 sys.path.insert(0, r"C:\Meftahul Amin\sfx-kit"); from sfxkit import load_sfx, place, SR
-T=25.0; N=int(T*SR); rng=np.random.default_rng(3); mus=np.zeros((N,2)); fx=np.zeros((N,2)); W=r"C:\Meftahul Amin\shorts\chakri-vs-business\work"
+import os; T=25.0; N=int(T*SR); rng=np.random.default_rng(3); mus=np.zeros((N,2)); fx=np.zeros((N,2)); W=r"C:\Meftahul Amin\shorts\chakri-vs-business\work"
+os.makedirs(W,exist_ok=True)
 def add(tr,x,t,g=1,pan=0):
     i=int(t*SR); x=x[:max(0,N-i)]; tr[i:i+len(x)]+=np.stack([x*(1-pan)**.5,x*(1+pan)**.5],1)*g
 tt=lambda d:np.arange(int(d*SR))/SR

@@ -19,6 +19,7 @@ Say the name and I build in that style. Before every video I still ask which sty
 | 13 | **Breaking Update** | 9:16 Shorts | "Breaking news" snap-in, white-on-red 1–3 word cards, STEP 1–4 list, waving flag + passport icons, presenter PiP over official site, cut every 1–2 s | youtube/3d-documentary-shorts-style.md (ref E) |
 | 14 | **Cozy Anime ASMR** | 9:16 Shorts | AI-made painted anime, one calm task cold → warm (storm outside, fire inside), 8–10 hard cuts in ~15 s, no voice/music/text, natural sound only | youtube/cozy-anime-asmr-style.md |
 | 15 | **Coded 3D** (Coded 3D how-it-works Shorts) | 9:16 Shorts | Code-made three.js 3D (no AI images or video), "how it works / how it was built" in the Daily Cracks (@Roy_1428) format: problem → solution → new problem, action in the first second (Padma Setu, Tubewell, 99 phones vs Google Maps) | shorts/padma-setu, memory coded-3d-how-it-works-shorts |
+| 16 | **Stickman Compare** | 9:16 Shorts | Code-drawn stick cartoon, no voice: two lives stacked (A on top, B below), green-gold time band ১ম → ৩য় → ৫ম বছর, sound effects + own tune, one closing message (চাকরি vs ব্যবসা) | youtube/stickman-compare-style.md, shorts/chakri-vs-business |
 
 ### lemo-opuscar library (99 more styles, installed 18 Dec 2026)
 Library: `~/lemo-opuscar` (sparse clone; code MIT, films we make are ours). Index: `styles/README.md`. Best for 30–60 s Shorts or segments, not whole long videos.
