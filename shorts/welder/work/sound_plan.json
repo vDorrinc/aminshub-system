@@ -1,0 +1,29 @@
+{
+ "music_under_voice_lu": 22,
+ "music_gap_lift_db": 6,
+ "music_end_fade": 3.0,
+ "music_dropouts": [
+  {"start": 9.6, "end": 10.16, "why": "hush before 'দশ গুণ'"},
+  {"start": 84.75, "end": 85.28, "why": "hush before 'স্পনসরে'"},
+  {"start": 165.05, "end": 165.6, "why": "hush before 'ওয়েল্ডার সেখানে নেই'"}
+ ],
+ "music": [
+  {"label": "A hook + numbers (tension pad)", "start": 0.0, "end": 60.4, "file": "nebula.mp3", "src_in": 20.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "B Australia, Canada, Ireland (informational pulse)", "start": 60.4, "end": 213.84, "file": "level.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 2.0},
+  {"label": "C Korea caution + Brunei + Saudi/Qatar/NZ (tension)", "start": 213.84, "end": 334.08, "file": "nebula.mp3", "src_in": 80.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "D what to do (informational)", "start": 334.08, "end": 378.16, "file": "level.mp3", "src_in": 60.0, "fade_in": 1.5, "xfade": 2.0},
+  {"label": "E recap + outro (resolve)", "start": 378.16, "end": 411.84, "file": "event_horizon.mp3", "src_in": 0.0, "fade_in": 2.0, "xfade": 0.5}
+ ],
+ "ambience": [],
+ "sfx": [
+  {"name": "acc_short_bass_hit", "at": 10.16, "rel_lu": -13, "why": "'১০ গুণ' slam"},
+  {"name": "trans_small_sweep", "at": 60.4, "rel_lu": -17, "why": "chapter: Australia"},
+  {"name": "acc_short_bass_hit", "at": 85.28, "rel_lu": -14, "why": "'স্পনসরে' slam"},
+  {"name": "trans_small_sweep", "at": 107.28, "rel_lu": -17, "why": "chapter: Canada"},
+  {"name": "trans_small_sweep", "at": 154.8, "rel_lu": -17, "why": "chapter: Ireland"},
+  {"name": "trans_small_sweep", "at": 213.84, "rel_lu": -17, "why": "chapter: Korea"},
+  {"name": "acc_short_bass_hit", "at": 238.6, "rel_lu": -14, "why": "'সাবধান' stamp"},
+  {"name": "trans_small_sweep", "at": 253.12, "rel_lu": -17, "why": "chapter: Brunei"},
+  {"name": "trans_small_sweep", "at": 334.08, "rel_lu": -17, "why": "chapter: what to do"}
+ ]
+}

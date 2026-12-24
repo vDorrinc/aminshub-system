@@ -1,0 +1,29 @@
+{
+ "duration_s": 411.84,
+ "voice_lufs": -20.3,
+ "music_vs_voice_while_speaking_db": -21.4,
+ "premaster": {
+  "I": -20.3,
+  "LRA": 2.8,
+  "TP": -6.1
+ },
+ "master": {
+  "I": -14.0,
+  "LRA": 2.8,
+  "TP": -1.0
+ },
+ "master_peak_dbfs": -1.0,
+ "clipped_samples": 0,
+ "longest_silence_s": 0.86,
+ "sfx_events": 9,
+ "ambience_beds": 0,
+ "music_sections": 5,
+ "missing_assets": [],
+ "loudness_by_section": {
+  "A hook + numbers (tension pad)": -14.1,
+  "B Australia, Canada, Ireland (informational pulse)": -14.0,
+  "C Korea caution + Brunei + Saudi/Qatar/NZ (tension)": -14.0,
+  "D what to do (informational)": -13.7,
+  "E recap + outro (resolve)": -14.7
+ }
+}

@@ -1,0 +1,900 @@
+[hyperframes] check: the report is saved to C:\Meftahul Amin\shorts\welder\hf\.hyperframes\artifacts\checks\a93a7f10-f7cb-4c5d-ae43-9b6fbd408e99.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/10
+[hyperframes] check: samples 6/10
+[hyperframes] check: samples 9/10
+[hyperframes] check: samples 10/10
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 150/599
+[hyperframes] check: still running the overlap pass — craft frames from 108.632s (1 s in this step)
+[hyperframes] check: craft 300/599
+[hyperframes] check: craft 450/599
+[hyperframes] check: craft 599/599
+[hyperframes] check: still running the overlap pass — overlap probes from 0s (0 s in this step)
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: still analyzing the samples — faces under text and graphics (0 s in this step)
+[hyperframes] check: analyze 2/3
+[hyperframes] check: still analyzing the samples — getCanvas (0 s in this step)
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 30,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v5\" for scale between 21.10s and 21.40s.",
+        "selector": "#v5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v10\" for scale between 39.30s and 39.60s.",
+        "selector": "#v10",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v15\" for scale between 60.10s and 60.40s.",
+        "selector": "#v15",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v26\" for scale between 106.98s and 107.28s.",
+        "selector": "#v26",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v37\" for scale between 154.50s and 154.80s.",
+        "selector": "#v37",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v49\" for scale between 213.54s and 213.84s.",
+        "selector": "#v49",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v59\" for scale between 252.82s and 253.12s.",
+        "selector": "#v59",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v69\" for scale between 300.18s and 300.48s.",
+        "selector": "#v69",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v74\" for scale between 322.20s and 322.50s.",
+        "selector": "#v74",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v77\" for scale between 333.78s and 334.08s.",
+        "selector": "#v77",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#v86\" for scale between 377.86s and 378.16s.",
+        "selector": "#v86",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#v3\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 9.1s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v6\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 21.4s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v11\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v11",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 39.6s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v16\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v16",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 60.4s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#v22\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v22",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 85.28s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v27\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v27",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 107.28s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v38\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v38",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 154.8s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#v40\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v40",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 165.5s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v50\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v50",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 213.84s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#v56\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v56",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 238.32s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v60\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v60",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 253.12s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v70\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v70",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 300.48s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v75\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v75",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 322.5s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v78\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v78",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 334.08s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#v87\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#v87",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 378.16s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 669 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 220 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 673 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\compositions\\overlay.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 84 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Meftahul Amin\\shorts\\welder\\hf\\compositions\\overlay.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_tween_tail",
+        "severity": "warning",
+        "message": "In timeline \"main\", a tween on scale of #v77 ends at 334.080 s, 0.000 s after a later tween on scale ends at 334.080 s. For that tail the earlier tween takes scale back and leaves its own end value on screen, so the later tween's end never shows. End the earlier tween by 333.780 s, or add overwrite: \"auto\" to the later tween.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "411.840",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 334.08
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 411.807,
+        "selector": "#ho79i",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1260,
+          "top": 910.16,
+          "right": 1880,
+          "bottom": 1690.16,
+          "width": 620,
+          "height": 780
+        },
+        "containerSelector": "#ho79",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 1260,
+          "y": 910.16,
+          "width": 620,
+          "height": 780
+        },
+        "firstSeen": 411.807,
+        "lastSeen": 411.807,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          411.807
+        ]
+      }
+    ],
+    "duration": 411.84,
+    "samples": [
+      22.88,
+      68.64,
+      114.4,
+      160.16,
+      205.92,
+      251.68,
+      297.44,
+      343.2,
+      388.96,
+      411.807
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 213,
+      "faces": 2
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "ⓘ নোট",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(224,160,32)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "#c28i > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 1363.875,
+          "y": 64,
+          "width": 77.84375,
+          "height": 37
+        },
+        "time": 114.4,
+        "times": [
+          114.4
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.28:1; WCAG AA requires 3:1.",
+        "text": "ⓘ নোট",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(224,160,32)",
+        "ratio": 2.28,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(90,90,90)",
+        "large": true,
+        "selector": "#c57i > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 1387.53125,
+          "y": 64,
+          "width": 77.84375,
+          "height": 37
+        },
+        "time": 297.44,
+        "times": [
+          297.44
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      22.88,
+      114.4,
+      205.92,
+      297.44,
+      388.96
+    ],
+    "checked": 36,
+    "passed": 34
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ⓘ নোট\" renders at 27 px for 0.69 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ⓘ নোট",
+        "selector": "#c38i > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 266.52,
+          "y": 240.65,
+          "width": 75.55,
+          "height": 35.92
+        },
+        "time": 171.199,
+        "times": [
+          171.199
+        ],
+        "fontPx": 27.18,
+        "floorPx": 28,
+        "seconds": 0.688,
+        "elements": [
+          {
+            "selector": "#c38i > div:nth-of-type(1)",
+            "text": "ⓘ নোট",
+            "fontPx": 27.18,
+            "time": 171.199,
+            "seconds": 0.688
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"আবেদন শেষ: ১৫ ডিসেম্বর\" (4 words) is on screen 0.99 s (±0.02 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "আবেদন শেষ: ১৫ ডিসেম্বর",
+        "selector": "#st60i",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 159.31,
+          "y": 288.74,
+          "width": 1603.46,
+          "height": 513.59
+        },
+        "time": 283.913,
+        "words": 4,
+        "seconds": 0.989,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 281.894,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 282.581,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 283.269,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 283.956,
+            "opacity": 0.94,
+            "heightPx": 514
+          },
+          {
+            "time": 284.644,
+            "opacity": 1,
+            "heightPx": 441
+          },
+          {
+            "time": 285.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 286.019,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 286.707,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's closing card (2 lines) is on screen 1.96 s (±0.02 s), under the 2.00 s its longest line \"👍 লাইক · 🔔 সাবস্ক্রাইব\" needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "👍 লাইক · 🔔 সাবস্ক্রাইব",
+        "selector": "#c84i > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/overlay.html",
+        "bbox": {
+          "x": 244,
+          "y": 216,
+          "width": 821.9200000000001,
+          "height": 114
+        },
+        "time": 409.906,
+        "words": 2,
+        "seconds": 1.956,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 408.402,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 409.09,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 409.777,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 410.465,
+            "opacity": 1,
+            "heightPx": 114
+          },
+          {
+            "time": 411.152,
+            "opacity": 1,
+            "heightPx": 114
+          }
+        ],
+        "elements": [
+          {
+            "selector": "#c84i > div:nth-of-type(1)",
+            "text": "👍 লাইক · 🔔 সাবস্ক্রাইব",
+            "words": 2,
+            "time": 409.906,
+            "seconds": 1.956
+          },
+          {
+            "selector": "#c84i > div:nth-of-type(2)",
+            "text": "@aminshub",
+            "words": 1,
+            "time": 409.906,
+            "seconds": 1.956
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.6879999999999882,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": {
+      "triggeringAsset": "assets/clips/weld_smoke.mp4",
+      "output": {
+        "colorSpace": "BT.2020",
+        "codec": "HEVC Main10"
+      }
+    },
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "a93a7f10-f7cb-4c5d-ae43-9b6fbd408e99",
+    "revision": null,
+    "report": "C:\\Meftahul Amin\\shorts\\welder\\hf\\.hyperframes\\artifacts\\checks\\a93a7f10-f7cb-4c5d-ae43-9b6fbd408e99.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.66",
+    "latestVersion": "0.10.66",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-23T20:42:27.124Z"
+  }
+}
+[hyperframes] check: report saved to C:\Meftahul Amin\shorts\welder\hf\.hyperframes\artifacts\checks\a93a7f10-f7cb-4c5d-ae43-9b6fbd408e99.json

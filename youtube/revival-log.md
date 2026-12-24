@@ -54,3 +54,5 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 
 ## Waiting for the owner
 - May the real presenter photo from the Ireland thumbnails be reused?
+
+- 24 Dec 2026: Welder long video (28 Dec slot) edited in Footage Explainer style. Final shorts/welder/out/welder.mp4 (6:52, 1080p, -14.0 LUFS, -1.0 dBTP, no black/frozen frames). weld_smoke clip was HLG HDR and stalled the render; converted to SDR bt709. Render needs ~5 GB free in Temp (extract cache); cleared temp caches. Preview sent; awaiting owner OK before upload package.
