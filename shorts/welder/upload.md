@@ -1,3 +1,5 @@
+**Uploaded 24 Dec: https://youtu.be/xH-6t3-gj70, scheduled Mon 28 Dec 09:00 GMT (Studio confirmed). Title, description (+ channel default block), 14 tags, thumbnail, playlist, not for kids, altered content No, monetization On, ad rating None, end screen visa-check + subscribe from 6:42. Pinned comment: post after it goes live.**
+
 # Upload package: ওয়েল্ডারের কাজে কোন দেশে বেতন বেশি? ২০২৭ (Mon 28 Dec 2026, 09:00 GMT / 3 pm BD)
 
 - **File:** `out/welder.mp4` (6:52, 1920×1080, −14.0 LUFS)

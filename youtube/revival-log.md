@@ -57,3 +57,4 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 
 - 24 Dec 2026: Welder long video (28 Dec slot) edited in Footage Explainer style. Final shorts/welder/out/welder.mp4 (6:52, 1080p, -14.0 LUFS, -1.0 dBTP, no black/frozen frames). weld_smoke clip was HLG HDR and stalled the render; converted to SDR bt709. Render needs ~5 GB free in Temp (extract cache); cleared temp caches. Preview sent; awaiting owner OK before upload package.
 - 24 Dec 2026: Welder upload package written (shorts/welder/upload.md): title, description with chapters + sources, 14 tags, pinned comment; thumbnail from 19 Dec reused. Awaiting owner OK to upload and schedule Mon 28 Dec 09:00 GMT.
+- 24 Dec 2026: Welder video uploaded by owner in Studio; details filled and scheduled as https://youtu.be/xH-6t3-gj70 for Mon 28 Dec 09:00 GMT. Pinned comment pending (after live). Korea E-7-3 2027 notice recheck before 28 Dec.
