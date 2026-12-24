@@ -21,7 +21,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 ## Production order (owner, 24 Dec 2026)
 | Order | ID | Video | Status |
 |---|---|---|---|
-| 1 | ST002 | Noob vs Pro vs Hacker | Pending |
+| 1 | ST002 | Noob vs Pro vs Hacker | Completed |
 | 2 | ST001 | Poor vs Rich | Pending |
 | 3 | ST024 | 1 vs 100 Stickmen | Pending |
 | 4 | ST006 | Saver vs Spender | Pending |
@@ -39,7 +39,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 | ID | # | Topic | Category | Status |
 |---|---|---|---|---|
 | ST001 | 1 | Poor vs Rich | TBC | Pending |
-| ST002 | 2 | Noob vs Pro vs Hacker | TBC | Pending |
+| ST002 | 2 | Noob vs Pro vs Hacker | TBC | Completed |
 | ST003 | 3 | _awaiting owner's list_ | TBC | — |
 | ST004 | 4 | _awaiting owner's list_ | TBC | — |
 | ST005 | 5 | _awaiting owner's list_ | TBC | — |
@@ -103,13 +103,13 @@ Fields are filled as each topic moves through production. Hooks marked *draft* a
 - **Video output location:** —
 
 ### ST002 — Noob vs Pro vs Hacker
-- **Status:** Pending
-- **Video title:** —
+- **Status:** Completed (24 Dec 2026; QC passed, awaiting owner's final look before posting)
+- **Video title:** Noob vs Pro vs Hacker: 1 locked door
 - **Category:** TBC
-- **Estimated duration:** 30 s
-- **Hook:** *draft:* 3 players, 1 simple task. Watch who breaks the game.
-- **Production notes:** —
-- **Video output location:** —
+- **Estimated duration:** 27.6 s (final)
+- **Hook:** "1 locked door. *3 players.*" Three stickmen pop in front of an EXIT door.
+- **Production notes:** Storyboard `stories/st002-noob-pro-hacker.STORYBOARD.md`. Noob (Max) slams and kicks the door; Pro (Mia) reads the PULL sign; Hacker (Zed, new: purple, beanie, glasses) deletes the door from a laptop; button: Noob pushes empty air and falls. Ends "Which one are *you?*". No new props or poses.
+- **Video output location:** `stickman-studio/out/st002-noob-pro-hacker.mp4` (story `stories/st002-noob-pro-hacker.json`, generator `tools/gen/st002.py`, FB caption `stories/st002-noob-pro-hacker.caption.txt`)
 
 ### ST003 — Topic awaiting owner list
 - **Status:** — (topic not received)

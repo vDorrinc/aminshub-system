@@ -16,7 +16,7 @@ export function num(track, key, t, def) {
     if (t >= kf.t) { cur = kf[key]; continue; }
     if (t <= start) return { v: cur, moving: false };
     const p = (t - start) / (kf.t - start);
-    return { v: cur + (kf[key] - cur) * (kf.ease === 'linear' ? p : ease(p)), moving: true, dir: Math.sign(kf[key] - cur) };
+    return { v: cur + (kf[key] - cur) * (kf.ease === 'linear' ? p : ease(p)), moving: kf[key] !== cur, dir: Math.sign(kf[key] - cur) };
   }
   return { v: cur, moving: false };
 }

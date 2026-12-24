@@ -1,0 +1,887 @@
+{
+ "slug": "st002-noob-pro-hacker",
+ "title": "Noob vs Pro vs Hacker: 1 locked door",
+ "cast": {
+  "max": {
+   "name": "Max",
+   "color": "blue",
+   "hair": "spike",
+   "hairColor": "#2b2320"
+  },
+  "mia": {
+   "name": "Mia",
+   "color": "green",
+   "hair": "bob",
+   "hairColor": "#5a3b26"
+  },
+  "zed": {
+   "name": "Zed",
+   "color": "purple",
+   "hair": "beanie",
+   "hairColor": "#2b2320",
+   "glasses": true
+  }
+ },
+ "music": {
+  "bpm": 118,
+  "sections": [
+   {
+    "at": 0,
+    "mood": "tense"
+   },
+   {
+    "at": 3.2,
+    "mood": "playful"
+   },
+   {
+    "at": 15.0,
+    "mood": "hush"
+   },
+   {
+    "at": 19.5,
+    "mood": "happy"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "dur": 3.2,
+   "bg": "gym",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    },
+    {
+     "t": 3.2,
+     "zoom": 1.08,
+     "y": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "EXIT",
+     "color": "red",
+     "x": 640,
+     "y": 852,
+     "scale": 0.75,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 230,
+     "pose": "idle",
+     "mood": "happy"
+    },
+    {
+     "id": "mia",
+     "x": 540,
+     "pose": "idle",
+     "mood": "neutral",
+     "in": 0.45
+    },
+    {
+     "id": "zed",
+     "x": 850,
+     "pose": "idle",
+     "mood": "smug",
+     "face": "left",
+     "in": 0.9
+    }
+   ],
+   "captions": [
+    {
+     "text": "1 locked door. *3 players.*",
+     "t": 0.15,
+     "d": 3.0
+    }
+   ]
+  },
+  {
+   "id": "noob",
+   "dur": 3.4,
+   "bg": "gym",
+   "transition": "whip",
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "EXIT",
+     "color": "red",
+     "x": 640,
+     "y": 852,
+     "scale": 0.75,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 110,
+     "face": "right",
+     "pose": "idle",
+     "mood": "smug",
+     "track": [
+      {
+       "t": 0,
+       "action": "breathe"
+      },
+      {
+       "t": 1.0,
+       "x": 110,
+       "action": "run",
+       "pose": "run",
+       "mood": "angry"
+      },
+      {
+       "t": 1.9,
+       "x": 380,
+       "ease": "linear",
+       "action": "breathe",
+       "pose": "shock",
+       "mood": "shock"
+      },
+      {
+       "t": 2.3,
+       "x": 250,
+       "pose": "tired",
+       "mood": "dizzy",
+       "autoFace": false
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 1.9,
+     "d": 0.4,
+     "amp": 22
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 440,
+     "y": 1150,
+     "t": 1.9,
+     "scale": 0.8
+    },
+    {
+     "type": "dizzy",
+     "on": "max",
+     "t": 2.0,
+     "d": 1.4
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "max",
+     "text": "Easy.",
+     "t": 0.2,
+     "d": 0.9,
+     "size": 72
+    }
+   ],
+   "captions": [
+    {
+     "text": "*NOOB*",
+     "t": 0.1,
+     "d": 1.6,
+     "style": "stamp",
+     "pos": "top",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "id": "noob2",
+   "dur": 3.2,
+   "bg": "gym",
+   "transition": "cut",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1
+    },
+    {
+     "t": 1.9,
+     "zoom": 1
+    },
+    {
+     "t": 2.5,
+     "zoom": 2.1,
+     "x": 150,
+     "y": 100
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "EXIT",
+     "color": "red",
+     "x": 640,
+     "y": 852,
+     "scale": 0.75,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 300,
+     "face": "right",
+     "pose": "angry",
+     "mood": "angry",
+     "track": [
+      {
+       "t": 0.4,
+       "x": 300,
+       "pose": "angry"
+      },
+      {
+       "t": 0.6,
+       "x": 360,
+       "pose": "run",
+       "mood": "angry"
+      },
+      {
+       "t": 0.9,
+       "x": 320,
+       "pose": "crouch",
+       "mood": "cry"
+      },
+      {
+       "t": 1.4,
+       "pose": "sit",
+       "mood": "cry"
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.6,
+     "d": 0.3,
+     "amp": 16
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 440,
+     "y": 1380,
+     "t": 0.6,
+     "scale": 0.5
+    },
+    {
+     "type": "tears",
+     "on": "max",
+     "t": 1.2,
+     "d": 2
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "max",
+     "text": "WHY?!",
+     "t": 1.0,
+     "d": 1.2,
+     "shout": true,
+     "size": 80
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "t": 0.95
+    }
+   ]
+  },
+  {
+   "id": "pro",
+   "dur": 5.2,
+   "bg": "gym",
+   "transition": "iris",
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0,
+     "track": [
+      {
+       "t": 2.9,
+       "open": 0
+      },
+      {
+       "t": 3.4,
+       "open": 1
+      }
+     ]
+    },
+    {
+     "type": "sign",
+     "text": "EXIT",
+     "color": "red",
+     "x": 640,
+     "y": 852,
+     "scale": 0.75,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5,
+     "out": 2.95
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 230,
+     "face": "right",
+     "pose": "sit",
+     "mood": "cry"
+    },
+    {
+     "id": "mia",
+     "x": 1150,
+     "face": "left",
+     "pose": "walk",
+     "mood": "neutral",
+     "track": [
+      {
+       "t": 0,
+       "action": "walk"
+      },
+      {
+       "t": 1.2,
+       "x": 900,
+       "action": "breathe",
+       "pose": "think",
+       "mood": "think",
+       "look": [
+        -0.6,
+        -0.5
+       ]
+      },
+      {
+       "t": 2.6,
+       "pose": "point",
+       "mood": "happy"
+      },
+      {
+       "t": 3.5,
+       "x": 900,
+       "action": "walk",
+       "pose": "walk"
+      },
+      {
+       "t": 4.3,
+       "x": 660,
+       "action": "breathe",
+       "pose": "cheer",
+       "mood": "joy"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "idea",
+     "on": "mia",
+     "t": 2.0,
+     "d": 1.0
+    },
+    {
+     "type": "check",
+     "on": "mia",
+     "t": 4.4,
+     "d": 0.8,
+     "dy": -130
+    }
+   ],
+   "captions": [
+    {
+     "text": "*PRO*",
+     "t": 0.1,
+     "d": 1.6,
+     "style": "stamp",
+     "pos": "top",
+     "size": 150
+    },
+    {
+     "text": "Reads the *sign.*",
+     "t": 2.2,
+     "d": 2.9
+    }
+   ]
+  },
+  {
+   "id": "hacker",
+   "dur": 3.6,
+   "bg": "gym",
+   "transition": "flash",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.15,
+     "x": -120,
+     "y": 120
+    },
+    {
+     "t": 3.6,
+     "zoom": 1.5,
+     "x": -200,
+     "y": 230
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5
+    },
+    {
+     "type": "chair",
+     "x": 160,
+     "z": 0.2
+    },
+    {
+     "type": "table",
+     "x": 370,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 330,
+     "y": 1324,
+     "z": 1.6
+    },
+    {
+     "type": "cup",
+     "x": 460,
+     "y": 1324,
+     "z": 1.6,
+     "scale": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "zed",
+     "x": 175,
+     "face": "right",
+     "pose": "typing",
+     "mood": "smug",
+     "z": 1,
+     "track": [
+      {
+       "t": 0,
+       "action": "type"
+      }
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "text": "*HACKER*",
+     "t": 0.1,
+     "d": 1.8,
+     "style": "stamp",
+     "pos": "top",
+     "size": 150
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "t": 0.3,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 0.52,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 0.74,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 0.96,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 1.18,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 1.4,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 1.62,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 1.84,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 2.06,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 2.28,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 2.5,
+     "gain": -8
+    },
+    {
+     "name": "tick",
+     "t": 2.72,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "delete",
+   "dur": 4.0,
+   "bg": "gym",
+   "transition": "cut",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "door",
+     "x": 640,
+     "scale": 1.6,
+     "z": 0,
+     "out": 1.0
+    },
+    {
+     "type": "sign",
+     "text": "EXIT",
+     "color": "red",
+     "x": 640,
+     "y": 852,
+     "scale": 0.75,
+     "z": 0,
+     "out": 1.0
+    },
+    {
+     "type": "sign",
+     "text": "PULL",
+     "color": "#ffffff",
+     "x": 700,
+     "y": 1130,
+     "scale": 0.35,
+     "z": 0.5,
+     "out": 1.0
+    },
+    {
+     "type": "chair",
+     "x": 160,
+     "z": 0.2
+    },
+    {
+     "type": "table",
+     "x": 370,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 290,
+     "y": 1324,
+     "z": 1.6
+    },
+    {
+     "type": "trophy",
+     "x": 440,
+     "y": 1324,
+     "in": 1.4,
+     "scale": 0.6,
+     "z": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "zed",
+     "x": 175,
+     "face": "right",
+     "pose": "typing",
+     "mood": "smug",
+     "z": 1,
+     "track": [
+      {
+       "t": 0,
+       "action": "type"
+      },
+      {
+       "t": 0.8,
+       "action": "breathe"
+      },
+      {
+       "t": 1.8,
+       "pose": "sit",
+       "hold": "cup",
+       "mood": "smug"
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.95,
+     "d": 0.45,
+     "amp": 26
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 640,
+     "y": 1150,
+     "t": 0.95,
+     "scale": 1.3
+    },
+    {
+     "type": "dust",
+     "x": 640,
+     "y": 1480,
+     "t": 1.0
+    },
+    {
+     "type": "sparkle",
+     "x": 440,
+     "y": 1150,
+     "t": 1.5,
+     "d": 1.4
+    }
+   ],
+   "captions": [
+    {
+     "text": "Deleted the *door.*",
+     "t": 1.2,
+     "d": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "t": 0.85,
+     "gain": -2
+    }
+   ]
+  },
+  {
+   "id": "button",
+   "dur": 5.0,
+   "bg": "gym",
+   "transition": "zoom",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.15,
+     "x": 60,
+     "y": 80
+    },
+    {
+     "t": 5,
+     "zoom": 1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "chair",
+     "x": 160,
+     "z": 0.2
+    },
+    {
+     "type": "table",
+     "x": 370,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 290,
+     "y": 1324,
+     "z": 1.6
+    },
+    {
+     "type": "trophy",
+     "x": 440,
+     "y": 1324,
+     "scale": 0.6,
+     "z": 1.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "zed",
+     "x": 175,
+     "face": "right",
+     "pose": "sit",
+     "hold": "cup",
+     "mood": "smug",
+     "z": 1
+    },
+    {
+     "id": "mia",
+     "x": 990,
+     "face": "left",
+     "pose": "idle",
+     "mood": "neutral",
+     "z": 0.8,
+     "track": [
+      {
+       "t": 2.9,
+       "pose": "facepalm",
+       "mood": "tired"
+      }
+     ]
+    },
+    {
+     "id": "max",
+     "x": 600,
+     "face": "right",
+     "pose": "sit",
+     "mood": "cry",
+     "z": 1.2,
+     "track": [
+      {
+       "t": 0.7,
+       "pose": "idle",
+       "mood": "angry"
+      },
+      {
+       "t": 1.3,
+       "x": 600,
+       "pose": "hands",
+       "mood": "angry",
+       "action": "walk"
+      },
+      {
+       "t": 2.2,
+       "x": 680,
+       "action": "breathe",
+       "pose": "hands",
+       "mood": "shock"
+      },
+      {
+       "t": 2.5,
+       "x": 470,
+       "pose": "lieSide",
+       "mood": "dizzy"
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 2.5,
+     "d": 0.35,
+     "amp": 18
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "x": 700,
+     "y": 1480,
+     "t": 2.5
+    },
+    {
+     "type": "question",
+     "on": "max",
+     "t": 2.1,
+     "d": 0.6
+    }
+   ],
+   "captions": [
+    {
+     "text": "Which one are *you?*",
+     "t": 3.0,
+     "d": 2.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,37 @@
 {
-  "max": { "name": "Max", "color": "blue", "hair": "spike", "hairColor": "#2b2320" },
-  "boss": { "name": "Boss", "color": "red", "hair": "side", "hairColor": "#6b6259", "tie": "yellow", "glasses": true, "height": 1.05 },
-  "mia": { "name": "Mia", "color": "green", "hair": "bob", "hairColor": "#5a3b26" },
-  "lily": { "name": "Lily", "color": "pink", "hair": "long", "hairColor": "#2a211b", "height": 0.65 }
+ "max": {
+  "name": "Max",
+  "color": "blue",
+  "hair": "spike",
+  "hairColor": "#2b2320"
+ },
+ "boss": {
+  "name": "Boss",
+  "color": "red",
+  "hair": "side",
+  "hairColor": "#6b6259",
+  "tie": "yellow",
+  "glasses": true,
+  "height": 1.05
+ },
+ "mia": {
+  "name": "Mia",
+  "color": "green",
+  "hair": "bob",
+  "hairColor": "#5a3b26"
+ },
+ "lily": {
+  "name": "Lily",
+  "color": "pink",
+  "hair": "long",
+  "hairColor": "#2a211b",
+  "height": 0.65
+ },
+ "zed": {
+  "name": "Zed",
+  "color": "purple",
+  "hair": "beanie",
+  "hairColor": "#2b2320",
+  "glasses": true
+ }
 }

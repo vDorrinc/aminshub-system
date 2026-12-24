@@ -58,7 +58,7 @@ Run `npm run make -- <slug>` to validate, score, render and QC it. The validator
 
 ## Props
 `{ "type": "desk", "x": 540, "y": 1500, "scale": 1, "in": 0.5, "out": 3, "z": 0, "flip": false, "track": [...] }`
-- `in` > 0 pops the prop in (with a pop sound). `track` moves it like an actor (`x`, `y`, `rot`).
+- `in` > 0 pops the prop in (with a pop sound). `track` moves it like an actor (`x`, `y`, `rot`, and `open` for a door).
 - Types: desk table chair laptop bed alarm wallclock bigclock phonebig door bus car coin money piggy cup plant box sign board chart trophy tv window bag pizza dumbbell lightbulb
 - Text props: `sign`, `board`, `box`, `tv` (`text`), `bigclock` (`text` "8:47"), `wallclock` (`text` label, `speed`), `phonebig` (`text`, `sub`), `chart` (`down: true` for a falling line; draws in over `grow` s), `door` (`open` 0..1), `alarm` (`on`).
 

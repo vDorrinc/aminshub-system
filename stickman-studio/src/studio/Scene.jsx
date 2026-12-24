@@ -53,7 +53,7 @@ export function Scene({ scene, cast }) {
     const x = num(tr, 'x', t, p.x ?? 540).v, y = num(tr, 'y', t, p.y ?? FLOOR).v, rot = num(tr, 'rot', t, p.rot || 0).v;
     const k = appear > 0 ? popIn(t, appear, .35) : 1, o = p.out != null ? 1 - Math.min(1, Math.max(0, (t - p.out) / .2)) : 1;
     const Comp = PROPS[p.type]; if (!Comp) return;
-    items.push({ z: p.z ?? 0, el: <g key={'p' + i} transform={`translate(${x},${y}) rotate(${rot}) scale(${(p.scale || 1) * PROP * k * o * (p.flip ? -1 : 1)},${(p.scale || 1) * PROP * k * o})`}><Comp {...p} t={t} p={Math.min(1, (t - appear) / (p.grow || 1))} /></g> });
+    items.push({ z: p.z ?? 0, el: <g key={'p' + i} transform={`translate(${x},${y}) rotate(${rot}) scale(${(p.scale || 1) * PROP * k * o * (p.flip ? -1 : 1)},${(p.scale || 1) * PROP * k * o})`}><Comp {...p} open={num(tr, 'open', t, p.open ?? 0).v} t={t} p={Math.min(1, (t - appear) / (p.grow || 1))} /></g> });
   });
   actors.forEach(({ a, s }, i) => {
     if (a.in != null && t < a.in) return; if (a.out != null && t > a.out) return;
