@@ -1,0 +1,37 @@
+{
+  "slug": "TEMPLATE",
+  "title": "Working title",
+  "cast": {
+    "max": { "name": "Max", "color": "blue", "hair": "spike", "hairColor": "#2b2320" },
+    "mia": { "name": "Mia", "color": "green", "hair": "bob", "hairColor": "#5a3b26" }
+  },
+  "music": { "bpm": 110, "sections": [ { "at": 0, "mood": "playful" }, { "at": 15.5, "mood": "hush" }, { "at": 17.5, "mood": "happy" } ] },
+  "scenes": [
+    { "id": "hook", "dur": 3.0, "bg": "room",
+      "actors": [ { "id": "max", "x": 420, "track": [ { "t": 0, "pose": "shock", "mood": "shock", "action": "tremble" } ] } ],
+      "fx": [ { "type": "exclaim", "on": "max", "dx": 80, "t": 0.1 } ],
+      "captions": [ { "text": "Hook question that opens a *loop*", "t": 0.2 } ] },
+    { "id": "setup", "dur": 3.5, "bg": "office", "transition": "whip",
+      "props": [ { "type": "desk", "x": 560 }, { "type": "laptop", "x": 560, "y": 1300 } ],
+      "actors": [ { "id": "max", "x": -150, "track": [ { "t": 0, "action": "walk" }, { "t": 1.6, "x": 380, "action": "breathe", "pose": "wave", "mood": "happy" } ] } ],
+      "captions": [ { "text": "Setup in a few words", "t": 0.3 } ] },
+    { "id": "problem", "dur": 4.0, "bg": "office", "transition": "zoom",
+      "camera": [ { "t": 0, "zoom": 1.0 }, { "t": 4, "zoom": 1.12, "y": 120 } ],
+      "actors": [
+        { "id": "max", "x": 290, "track": [ { "t": 0, "pose": "idle", "mood": "neutral" }, { "t": 1.2, "pose": "shock", "mood": "shock" } ] },
+        { "id": "mia", "x": 800, "face": "left", "track": [ { "t": 0, "pose": "point", "mood": "angry", "action": "talk" } ] } ],
+      "bubbles": [ { "on": "mia", "text": "Short line!", "t": 0.3, "d": 1.6 } ],
+      "shake": [ { "t": 1.2, "d": 0.35 } ] },
+    { "id": "escalate", "dur": 4.5, "bg": "street", "transition": "whipLeft",
+      "actors": [ { "id": "max", "x": -150, "mood": "scared", "action": "run", "track": [ { "t": 0 }, { "t": 2.0, "x": 1250, "ease": "linear" } ] } ],
+      "captions": [ { "text": "It gets *worse*", "t": 0.2, "style": "stamp", "pos": "upper" } ] },
+    { "id": "reveal", "dur": 3.0, "bg": "park", "transition": "flash",
+      "actors": [ { "id": "max", "x": 420, "track": [ { "t": 0, "pose": "think", "mood": "think" }, { "t": 1.2, "pose": "pointUp", "mood": "joy" } ] } ],
+      "fx": [ { "type": "idea", "on": "max", "dy": -40, "t": 1.2, "d": 1.8 } ],
+      "captions": [ { "text": "The twist", "t": 0.1 } ] },
+    { "id": "button", "dur": 3.5, "bg": "park", "transition": "iris",
+      "actors": [ { "id": "max", "x": 330, "track": [ { "t": 0, "pose": "cheer", "mood": "joy", "action": "jump" } ] }, { "id": "mia", "x": 780, "face": "left", "track": [ { "t": 0, "pose": "wave", "mood": "joy", "action": "wave" } ] } ],
+      "fx": [ { "type": "confetti", "x": 540, "y": 700, "t": 0.2, "d": 3.2 } ],
+      "captions": [ { "text": "3-word *lesson* here", "t": 0.3 } ] }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "stickman-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stickman Shorts Studio: data-driven, voice-free 9:16 stickman Shorts with Remotion + React + FFmpeg.",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "make": "node tools/make.mjs",
+    "new": "node tools/new.mjs",
+    "qc": "node tools/qc.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  }
+}

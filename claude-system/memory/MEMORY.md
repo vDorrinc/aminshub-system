@@ -40,3 +40,4 @@
 - [30-day revival plan](revival-plan-30-days.md) — working plan to 17 Jan 2027: 2 guides + Fri ভিসা আপডেট + 2 Shorts a week, cartoons paused after 25 Dec (overrides daily/cartoon rules); Sunday check task; log youtube/revival-log.md
 - [Coded 3D how-it-works Shorts](coded-3d-how-it-works-shorts.md) — style #15 "Coded 3D": Bangla Orbit Daily-Cracks-style 3D Shorts (Padma Setu 22 Dec, Tubewell 23 Dec); template shorts/padma-setu
 - [Stickman Compare style](stickman-compare-style.md) — style 16: voice-free code-drawn Short, two lives stacked + year band (চাকরি vs ব্যবসা); template shorts/chakri-vs-business; owner posts these to own FB profile
+- [Stickman Shorts Studio](stickman-shorts-studio.md) — stickman-studio/: Remotion engine for voice-free English stickman Shorts for the owner's FB profile; npm run make -- <slug>; 5 stickman skills

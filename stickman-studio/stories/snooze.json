@@ -1,0 +1,638 @@
+{
+ "slug": "snooze",
+ "title": "Never say these 3 words in the morning",
+ "cast": {
+  "max": {
+   "name": "Max",
+   "color": "blue",
+   "hair": "spike",
+   "hairColor": "#2b2320"
+  },
+  "boss": {
+   "name": "Boss",
+   "color": "red",
+   "hair": "side",
+   "hairColor": "#6b6259",
+   "tie": "yellow",
+   "glasses": true,
+   "height": 1.05
+  }
+ },
+ "music": {
+  "bpm": 112,
+  "sections": [
+   {
+    "at": 0,
+    "mood": "tense"
+   },
+   {
+    "at": 3.2,
+    "mood": "hush"
+   },
+   {
+    "at": 5.8,
+    "mood": "playful"
+   },
+   {
+    "at": 15.2,
+    "mood": "tense"
+   },
+   {
+    "at": 23.2,
+    "mood": "happy"
+   }
+  ]
+ },
+ "ambience": [
+  {
+   "name": "amb_city_light_traffic",
+   "at": 11.6,
+   "len": 3.6,
+   "level": -26
+  },
+  {
+   "name": "amb_office",
+   "at": 15.2,
+   "len": 11.6,
+   "level": -30
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "dur": 3.2,
+   "bg": {
+    "type": "room",
+    "night": true
+   },
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    },
+    {
+     "t": 3.2,
+     "zoom": 1.1,
+     "y": 120
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "x": 540,
+     "scale": 1.0
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": true,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "sleep"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 965,
+     "y": 1420,
+     "t": 0,
+     "scale": 0.7
+    }
+   ],
+   "captions": [
+    {
+     "text": "The most *dangerous* words in the morning:",
+     "t": 0.15
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "t": 0,
+     "len": 3.1
+    }
+   ]
+  },
+  {
+   "id": "snooze",
+   "dur": 2.6,
+   "bg": {
+    "type": "room",
+    "night": true
+   },
+   "transition": "zoom",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.5,
+     "x": -200,
+     "y": 330
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "x": 540,
+     "scale": 1.0
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": false,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "tired"
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "max",
+     "text": "5 more minutes...",
+     "t": 0.35,
+     "d": 1.9,
+     "dx": 120,
+     "dy": -30,
+     "size": 50
+    }
+   ],
+   "fx": [
+    {
+     "type": "zzz",
+     "on": "max",
+     "dx": 40,
+     "t": 1.4,
+     "d": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "t": 0.15
+    },
+    {
+     "name": "snore",
+     "t": 1.4
+    }
+   ]
+  },
+  {
+   "id": "late",
+   "dur": 2.4,
+   "bg": "room",
+   "transition": "flash",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420,
+     "scale": 1.0
+    },
+    {
+     "type": "bigclock",
+     "x": 540,
+     "y": 760,
+     "in": 0.05,
+     "text": "8:47"
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 700,
+     "track": [
+      {
+       "t": 0,
+       "pose": "sit",
+       "mood": "sleep"
+      },
+      {
+       "t": 0.45,
+       "pose": "shock",
+       "mood": "shock",
+       "action": "tremble"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "exclaim",
+     "on": "max",
+     "dy": 10,
+     "t": 0.5,
+     "dx": 90
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.45,
+     "d": 0.5,
+     "amp": 22
+    }
+   ],
+   "captions": [
+    {
+     "text": "*2 hours* later",
+     "t": 0.1,
+     "pos": "top"
+    }
+   ]
+  },
+  {
+   "id": "rush",
+   "dur": 3.4,
+   "bg": "kitchen",
+   "transition": "whip",
+   "actors": [
+    {
+     "id": "max",
+     "x": -160,
+     "mood": "scared",
+     "action": "run",
+     "track": [
+      {
+       "t": 0,
+       "hold": "toast"
+      },
+      {
+       "t": 1.4,
+       "x": 1260,
+       "ease": "linear"
+      },
+      {
+       "t": 1.7,
+       "hold": "toothbrush"
+      },
+      {
+       "t": 3.3,
+       "x": -160,
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "on": "max",
+     "dy": 200,
+     "t": 0,
+     "d": 3.4
+    }
+   ],
+   "captions": [
+    {
+     "text": "No time!",
+     "t": 0.2,
+     "style": "stamp",
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "dur": 3.6,
+   "bg": "street",
+   "transition": "whipLeft",
+   "props": [
+    {
+     "type": "bus",
+     "x": 640,
+     "track": [
+      {
+       "t": 0.5
+      },
+      {
+       "t": 2.2,
+       "x": 1600
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": -160,
+     "mood": "scared",
+     "action": "run",
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 1.3,
+       "x": 330,
+       "ease": "linear"
+      },
+      {
+       "t": 1.35,
+       "action": "breathe",
+       "pose": "tired",
+       "mood": "sad"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "max",
+     "dy": 420,
+     "t": 1.3
+    },
+    {
+     "type": "sweat",
+     "on": "max",
+     "dx": 50,
+     "t": 1.5,
+     "d": 2
+    }
+   ],
+   "captions": [
+    {
+     "text": "*Missed* it.",
+     "t": 1.6,
+     "style": "stamp",
+     "pos": "upper"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "dur": 4.4,
+   "bg": "office",
+   "transition": "iris",
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 560,
+     "y": 760,
+     "text": "9:42",
+     "scale": 0.9
+    },
+    {
+     "type": "plant",
+     "x": 1010,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 290,
+     "track": [
+      {
+       "t": 0,
+       "pose": "tired",
+       "mood": "sad"
+      },
+      {
+       "t": 2.5,
+       "pose": "facepalm",
+       "mood": "tired"
+      }
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 800,
+     "face": "left",
+     "track": [
+      {
+       "t": 0,
+       "pose": "angry",
+       "mood": "angry"
+      },
+      {
+       "t": 0.45,
+       "pose": "point",
+       "action": "talk"
+      },
+      {
+       "t": 2.4,
+       "pose": "angry",
+       "action": "breathe"
+      }
+     ]
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "boss",
+     "text": "LATE AGAIN?!",
+     "t": 0.5,
+     "d": 1.9,
+     "shout": true,
+     "dx": -60,
+     "size": 60
+    }
+   ],
+   "fx": [
+    {
+     "type": "steam",
+     "on": "boss",
+     "t": 0.5,
+     "d": 2.2
+    },
+    {
+     "type": "sweat",
+     "on": "max",
+     "dx": 50,
+     "t": 0.2,
+     "d": 4
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.5,
+     "d": 0.35,
+     "amp": 14
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "dur": 3.6,
+   "bg": "office",
+   "transition": "zoom",
+   "camera": [
+    {
+     "t": 1.2,
+     "zoom": 1.0
+    },
+    {
+     "t": 1.8,
+     "zoom": 1.12,
+     "y": 120
+    }
+   ],
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 560,
+     "y": 760,
+     "text": "9:42",
+     "scale": 0.9
+    },
+    {
+     "type": "plant",
+     "x": 1010,
+     "scale": 0.9
+    },
+    {
+     "type": "phonebig",
+     "x": 540,
+     "y": 1460,
+     "text": "SATURDAY",
+     "sub": "No work today",
+     "in": 1.4,
+     "z": 5,
+     "scale": 0.85
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 290,
+     "track": [
+      {
+       "t": 0,
+       "pose": "phone",
+       "hold": "phone",
+       "mood": "think"
+      },
+      {
+       "t": 1.4,
+       "mood": "shock"
+      }
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 800,
+     "face": "left",
+     "track": [
+      {
+       "t": 0,
+       "pose": "angry",
+       "mood": "angry"
+      },
+      {
+       "t": 1.6,
+       "pose": "think",
+       "mood": "think"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "question",
+     "on": "max",
+     "dx": 40,
+     "t": 0.35,
+     "d": 1
+    }
+   ],
+   "captions": [
+    {
+     "text": "Wait...",
+     "t": 0.2,
+     "d": 1.1,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "id": "saturday",
+   "dur": 3.6,
+   "bg": "office",
+   "transition": "flash",
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 560,
+     "y": 760,
+     "text": "9:42",
+     "scale": 0.9
+    },
+    {
+     "type": "plant",
+     "x": 1010,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 290,
+     "track": [
+      {
+       "t": 0,
+       "pose": "shock",
+       "mood": "shock"
+      },
+      {
+       "t": 0.9,
+       "pose": "cheer",
+       "mood": "joy",
+       "action": "jump"
+      }
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 800,
+     "face": "left",
+     "track": [
+      {
+       "t": 0,
+       "pose": "shock",
+       "mood": "shock"
+      },
+      {
+       "t": 1.1,
+       "pose": "facepalm",
+       "mood": "tired"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 700,
+     "t": 0.9,
+     "d": 2.7
+    }
+   ],
+   "captions": [
+    {
+     "text": "...it was *Saturday.*",
+     "t": 0.1
+    }
+   ]
+  }
+ ]
+}
