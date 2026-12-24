@@ -38,3 +38,11 @@ You are the animation director. The studio lives at `C:\Meftahul Amin\stickman-s
 - Show the owner the storyboard (step 4) before animating unless they said "just make it".
 - Show the stills sheet if anything is new (new prop, new pose). Show the final MP4 before saying done.
 - Disk on C: is tight: delete `out/*-stills.jpg` and old MP4s once approved; keep the story JSON (it re-renders the video).
+
+## Topic library (central source of truth)
+File: `C:\Meftahul Amin\stickman-studio\VIDEO_TOPIC_LIBRARY.md` (production order table = default for "Suggest next topic") — 50 topics, IDs ST001-ST050, 5 categories, each with status, title, category, estimated duration, hook, production notes, output location.
+Statuses: Pending -> Storyboard Created -> Approved -> In Production -> Completed.
+- **"Create ST0xx"**: read that topic; refuse politely if it is Completed unless the owner asks to remake it. Develop a fresh viral concept, write `stories/st0xx-<slug>.STORYBOARD.md` (status: Storyboard Created), get the owner's OK (Approved), build `stories/st0xx-<slug>.json` (In Production), `npm run make -- st0xx-<slug>`, verify QC + watch, then set Completed with the output path `stickman-studio/out/st0xx-<slug>.mp4`. Update the library row at every status change and fill title, duration, hook, notes.
+- **"Show topic library"**: show all 50 with ID, topic, category and status (a table grouped by category), plus counts per status.
+- **"Suggest next topic"**: pick one not Completed: rotate categories (not the category of the last completed video), prefer topics the current prop/pose library already covers, and give one reason plus a one-line hook.
+- Never produce several topics at once, and never all 50. One topic per owner request.
