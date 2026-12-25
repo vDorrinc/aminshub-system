@@ -1,6 +1,6 @@
 # SEO pass: ভিসা আপডেট #1 (LVCtwsuMxIs, live 25 Dec 2026 09:00 GMT)
 
-Not applied yet. Waiting for the owner's OK.
+APPLIED 25 Dec 2026 (owner OK): description lines, hashtags, 15 tags saved; title A/B test Running; pinned comment posted and pinned.
 
 ## What people actually search (YouTube autocomplete, checked 25 Dec 2026)
 - No suggestions at all for "১২ দেশে", "মন্ত্রণালয়ের অনুমতি", "ভিসা থাকলেও", "বিএমইটি ছাড়পত্র". The current title leads with words nobody types.
