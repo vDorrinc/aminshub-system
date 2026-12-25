@@ -13,7 +13,7 @@ On 20 Dec 2026 the owner asked for test Shorts in the format of @Roy_1428 (Daily
 **Done:**
 - Padma Setu piles: `shorts/padma-setu`, 1:43, _Pz3mMkxe70. Scheduled for 22 Dec 11:00 GMT.
 - Tubewell: `shorts/tubewell`, 1:40, iqP9P1VIOiQ. Scheduled for 23 Dec 11:00 GMT.
-- 100-storey building (T01, "তাহলে কি" series): `shorts/dalan-100`, 1:56, made 25 Dec 2026; the richest template (12 scenes: tower that bends, wind, lift, fire).
+- 100-storey building (T01, "তাহলে কি" series): `shorts/dalan-100`, 1:56, I8ExpEIWwRQ, scheduled for 1 Jan 2027 11:00 GMT; the richest template (12 scenes: tower that bends, wind, lift, fire).
 
 The first two videos end by offering the next two topics: কাপ্তাই বাঁধ or ষাট গম্বুজ.
 

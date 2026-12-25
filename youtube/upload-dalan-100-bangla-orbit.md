@@ -35,4 +35,5 @@ https://www.facebook.com/banglaorbitofficial
 ১০০ তলা দালান, উঁচু দালান, taipei 101, তাইপে ১০১, skyscraper, tuned mass damper, দালান কিভাবে বানায়, বাংলা অরবিট, bangla orbit
 
 ## Status
-- [ ] Waiting for the owner's yes to upload and schedule.
+- [x] 25 Dec 2026: owner said "হ্যাঁ, শিডিউল করো". Uploaded to Bangla Orbit as https://youtube.com/shorts/I8ExpEIWwRQ, scheduled for Fri 1 Jan 2027, 11:00 AM GMT. Read back in Studio: title, description, cover, 9 tags, Education, not for kids, AI No; checks found no issues.
+- Studio showed "Sorry, we were not able to save your video" after Schedule, but the video WAS scheduled. Check the content list in a new tab before trying again.
