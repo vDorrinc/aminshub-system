@@ -37,16 +37,16 @@ Ideas the owner gives that are not in the 50-topic list. They use the same workf
 
 | ID | Topic | Status |
 |---|---|---|
-| EX01 | Every office worker's day (busy morning → office overload → tired way home) | In Production |
+| EX01 | Every office worker's day (busy morning → office overload → tired way home) | Completed |
 
 ### EX01 — Every office worker's day
-- **Status:** In Production (storyboard approved 25 Dec 2026)
+- **Status:** Completed (25 Dec 2026; QC passed, awaiting owner's final look before posting)
 - **Video title:** Every office worker's day
 - **Category:** Owner topic
-- **Estimated duration:** 31 s
+- **Estimated duration:** 31.0 s (final)
 - **Hook:** "Every *office* worker's day:" Alarm at 7:00, Max jumps out of bed.
 - **Production notes:** Owner's idea (25 Dec 2026). Storyboard `stories/ex01-busy-day.STORYBOARD.md`. Morning rush → catches the bus → Boss drops URGENT boxes → overload with a spinning clock → 6 PM slumped → slow walk home → face-first into bed → the alarm rings at 7:00 again (loop). Ends "Repeat. Tag a *coworker.*". Cast: Max and Boss. No new assets.
-- **Video output location:** — (planned `stickman-studio/out/ex01-busy-day.mp4`)
+- **Video output location:** `stickman-studio/out/ex01-busy-day.mp4` (story `stories/ex01-busy-day.json`, generator `tools/gen/ex01.py`, FB caption `stories/ex01-busy-day.caption.txt`)
 
 ## Categories
 > ⚠ The full 50-topic list with its 5 categories has not been received yet. Only the 10 topics above are known. When the owner sends the list, fill the missing topic names and the category column here, keeping the original numbering.

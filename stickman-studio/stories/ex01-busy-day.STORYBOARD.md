@@ -1,6 +1,6 @@
 # EX01 — "Every office worker's day" (≈31 s)
 
-**Status:** Approved by owner 25 Dec 2026 → In Production
+**Status:** Completed 25 Dec 2026 → `out/ex01-busy-day.mp4` (31.0 s, QC PASS)
 **Source:** the owner's own idea (25 Dec 2026): a busy morning, lots of work at the office, and a tired trip home at the end of the day.
 **Angle:** a full working day squeezed into 30 seconds. Fast and funny in the morning, crushing at the office, slow and tired on the way home. Twist: he finally falls into bed, and the alarm rings again. The loop makes the video feel relatable and makes people want to tag a coworker.
 **Format:** time-lapse day + loop twist. **Feeling:** "that's me" → laugh → tag a friend.
