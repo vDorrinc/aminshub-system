@@ -22,7 +22,8 @@ Run `npm run make -- <slug>` to validate, score, render and QC it. The validator
 ```
 - `music.sections[].mood`: `playful`, `happy`, `tense`, `sad`, `hush` (hush = soft pad, for a pause before a reveal). Times are seconds from the start of the video.
 - `ambience`: optional sfx-kit files (`amb_office`, `amb_city_light_traffic`, `amb_airport_terminal`, `amb_wind_hum`). Level in LUFS, keep -26 to -32.
-- `brand.logo`: optional, a file in `public/`. Off by default.
+- `brand`: the Amin's Hub round logo (`public/brand/logo.png`) is shown top-left on every Short by default (150 px, white ring, pops in). `"brand": { "logo": "other.png" }` swaps the file; `"brand": false` hides it.
+- Brand colours (theme.js `BRAND`): deep green `#072016`, gold `#E7C037`, white. Captions are white with a green outline, `*highlights*` and stamp labels are gold. Use `gold` / `brandGreen` as prop or cast colours where it fits.
 
 ## Cast (see the stickman-character skill)
 `{ "color", "hair", "hairColor", "tie", "glasses", "beard", "height" }`

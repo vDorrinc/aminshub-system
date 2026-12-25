@@ -1,7 +1,7 @@
 // Effects, speech bubbles and captions.
 import React from 'react';
 import { spring } from 'remotion';
-import { INK, FONT, HIGHLIGHT, SAFE, W, color } from './theme.js';
+import { INK, FONT, HIGHLIGHT, BRAND, SAFE, W, color } from './theme.js';
 
 export const popIn = (t, a, d = .35) => { if (t < a) return 0; const x = Math.min(1, (t - a) / d) - 1; return 1 + 2.4 * x * x * x + 1.4 * x * x; };
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -57,7 +57,7 @@ export function Caption({ text, k, d = 2, style = 'pop', pos = 'top', fps = 30, 
         const a = style === 'stamp' ? 0 : i * .12;
         const sp = spring({ frame: Math.max(0, (k - a) * fps), fps, config: { damping: 11, stiffness: 180 } });
         const sc = style === 'stamp' ? 1.8 - .8 * sp : sp;
-        return <span key={i} style={{ fontFamily: FONT, fontSize: z, lineHeight: 1.08, color: hl ? HIGHLIGHT : '#fff', WebkitTextStroke: `${Math.round(z / 7)}px ${INK}`, paintOrder: 'stroke fill', transform: `scale(${k < a ? 0 : sc}) rotate(${style === 'stamp' ? -4 : 0}deg)`, display: 'inline-block', textShadow: '0 8px 0 rgba(0,0,0,.18)' }}>{w}</span>;
+        return <span key={i} style={{ fontFamily: FONT, fontSize: z, lineHeight: 1.08, color: hl || style === 'stamp' ? HIGHLIGHT : BRAND.white, WebkitTextStroke: `${Math.round(z / 7)}px ${BRAND.green}`, paintOrder: 'stroke fill', transform: `scale(${k < a ? 0 : sc}) rotate(${style === 'stamp' ? -4 : 0}deg)`, display: 'inline-block', textShadow: '0 8px 0 rgba(0,0,0,.18)' }}>{w}</span>;
       })}
     </div>);
 }

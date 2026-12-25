@@ -39,5 +39,5 @@ export const BACKGROUNDS = {
   stage: ({ t = 0 }) => <g><rect x={X0} y={Y0} width={WW} height={H + 1600} fill="#1c1626" />
     <path d={`M540,0 L${140 + Math.sin(t) * 20},${FLOOR} L${940 + Math.sin(t) * 20},${FLOOR}Z`} fill="#fff3b0" opacity={.22} />
     <path d="M0,0 L180,0 C140,600 200,1100 120,1500 L0,1500Z M1080,0 L900,0 C940,600 880,1100 960,1500 L1080,1500Z" fill="#a8242e" stroke={INK} strokeWidth={6} />{floor('#5a3a2a')}</g>,
-  gym: () => <g>{wall('#dfe4ea')}<rect x={0} y={700} width={W} height={60} fill="#ef4a4a" />{floor('#a8825a')}</g>,
+  gym: () => <g>{wall('#dfe4ea')}<rect x={X0} y={700} width={WW} height={60} fill="#072016" />{floor('#a8825a')}</g>,
 };

@@ -69,7 +69,7 @@
     {
      "type": "sign",
      "text": "EXIT",
-     "color": "red",
+     "color": "gold",
      "x": 640,
      "y": 852,
      "scale": 0.75,
@@ -131,7 +131,7 @@
     {
      "type": "sign",
      "text": "EXIT",
-     "color": "red",
+     "color": "gold",
      "x": 640,
      "y": 852,
      "scale": 0.75,
@@ -257,7 +257,7 @@
     {
      "type": "sign",
      "text": "EXIT",
-     "color": "red",
+     "color": "gold",
      "x": 640,
      "y": 852,
      "scale": 0.75,
@@ -370,7 +370,7 @@
     {
      "type": "sign",
      "text": "EXIT",
-     "color": "red",
+     "color": "gold",
      "x": 640,
      "y": 852,
      "scale": 0.75,
@@ -639,7 +639,7 @@
     {
      "type": "sign",
      "text": "EXIT",
-     "color": "red",
+     "color": "gold",
      "x": 640,
      "y": 852,
      "scale": 0.75,

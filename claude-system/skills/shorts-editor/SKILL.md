@@ -34,3 +34,8 @@ By eye (open `out/<slug>-qc.jpg`, then watch the MP4 once):
 - scene timing (nothing static > 0.8 s, punchline held), text spelling (QC prints every word), text inside the safe area,
 - sound sync (cues on the action), nothing cut off by the frame.
 Fix in the story JSON and re-run. Then send the MP4 and a post caption (2-3 lines, English, 3 hashtags) to the owner. The owner posts it.
+
+## Brand (every Short)
+- The Amin's Hub round logo sits top-left on every Short by default (Short.jsx, `public/brand/logo.png`). Logo only: no bar, no name text.
+- Brand colours have priority: deep green `#072016`, gold `#E7C037`, white. Captions are white with a green outline and gold highlights; stamp labels are gold. Pick `gold` / `brandGreen` for signs, props and accents before other colours.
+- QC: check the logo is visible and nothing important (caption, face) sits under it (top-left 54-220 px).

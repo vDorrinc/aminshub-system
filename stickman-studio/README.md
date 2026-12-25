@@ -29,7 +29,7 @@ stickman-studio/
     rig/Stickman.jsx         the character: body + 14 face moods + hair + accessories + held item
     track.js                 keyframe tracks: numbers glide, words switch, poses blend
     Scene.jsx                generic scene: background, props, actors, fx, bubbles, camera, shake, captions, transition
-    Short.jsx                scenes in a row (0.4 s overlap for transitions) + audio + optional brand logo
+    Short.jsx                scenes in a row (0.4 s overlap for transitions) + audio + brand logo top-left (default on)
     props.jsx                28 props + 11 held items
     backgrounds.jsx          10 sets (edge-proof for camera moves)
     fx.jsx                   17 effects, speech bubble, kinetic caption
@@ -39,7 +39,7 @@ stickman-studio/
     stills.mjs               contact sheet of chosen moments
     qc.mjs                   size, fps, codec, length, audio, full decode, loudness, peak, black frames, no-voice, text list
     new.mjs, lib.mjs         new story; shared helpers + validator (reads names straight from the source)
-  public/audio, public/brand generated audio, optional logo
+  public/audio, public/brand generated audio, brand logo (logo.png)
   out/                       renders and reports (not in git)
 ```
 

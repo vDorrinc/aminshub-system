@@ -2,7 +2,7 @@
 import json
 D=640
 def door(**k): return dict(type="door",x=D,scale=1.6,z=0,**k)
-def exitS(**k): return dict(type="sign",text="EXIT",color="red",x=D,y=852,scale=.75,z=0,**k)
+def exitS(**k): return dict(type="sign",text="EXIT",color="gold",x=D,y=852,scale=.75,z=0,**k)
 def pull(**k): return dict(type="sign",text="PULL",color="#ffffff",x=700,y=1130,scale=.35,z=.5,**k)
 set3=lambda **k:[door(**k.get('d',{})),exitS(**k.get('e',{})),pull(**k.get('p',{}))]
 LBL=lambda txt,t=.1,d=1.6: dict(text=txt,t=t,d=d,style="stamp",pos="top",size=150)
