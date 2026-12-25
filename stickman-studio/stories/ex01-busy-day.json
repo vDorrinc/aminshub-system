@@ -1,0 +1,943 @@
+{
+ "slug": "ex01-busy-day",
+ "title": "Every office worker's day",
+ "cast": {
+  "max": {
+   "name": "Max",
+   "color": "blue",
+   "hair": "spike",
+   "hairColor": "#2b2320"
+  },
+  "boss": {
+   "name": "Boss",
+   "color": "red",
+   "hair": "side",
+   "hairColor": "#6b6259",
+   "tie": "gold",
+   "glasses": true,
+   "height": 1.05
+  }
+ },
+ "music": {
+  "bpm": 116,
+  "sections": [
+   {
+    "at": 0,
+    "mood": "playful"
+   },
+   {
+    "at": 12.4,
+    "mood": "tense"
+   },
+   {
+    "at": 16.4,
+    "mood": "hush"
+   },
+   {
+    "at": 19.6,
+    "mood": "sad"
+   },
+   {
+    "at": 27.6,
+    "mood": "playful"
+   }
+  ]
+ },
+ "ambience": [
+  {
+   "name": "amb_city_light_traffic",
+   "at": 5.8,
+   "len": 3.2,
+   "level": -27
+  },
+  {
+   "name": "amb_office",
+   "at": 9.0,
+   "len": 7.4,
+   "level": -30
+  },
+  {
+   "name": "amb_city_light_traffic",
+   "at": 19.6,
+   "len": 4.2,
+   "level": -33
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "dur": 3.0,
+   "bg": "room",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": true,
+     "scale": 0.9
+    },
+    {
+     "type": "bigclock",
+     "x": 380,
+     "y": 1000,
+     "scale": 0.8,
+     "text": "7:00",
+     "in": 0.05
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "sleep",
+     "track": [
+      {
+       "t": 0.5,
+       "x": 880,
+       "y": 1328
+      },
+      {
+       "t": 0.8,
+       "x": 720,
+       "y": 1500,
+       "pose": "jump",
+       "mood": "shock",
+       "action": "jump"
+      },
+      {
+       "t": 1.4,
+       "pose": "shock",
+       "action": "breathe"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 965,
+     "y": 1420,
+     "t": 0,
+     "scale": 0.7
+    },
+    {
+     "type": "exclaim",
+     "on": "max",
+     "t": 0.9,
+     "dx": 70
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.5,
+     "d": 0.3,
+     "amp": 14
+    }
+   ],
+   "captions": [
+    {
+     "text": "Every *office* worker's day:",
+     "t": 0.15,
+     "d": 2.85
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "t": 0,
+     "len": 1.4
+    }
+   ]
+  },
+  {
+   "id": "rush",
+   "dur": 2.8,
+   "bg": "kitchen",
+   "transition": "whip",
+   "actors": [
+    {
+     "id": "max",
+     "x": -160,
+     "mood": "scared",
+     "action": "run",
+     "track": [
+      {
+       "t": 0,
+       "hold": "toast"
+      },
+      {
+       "t": 1.2,
+       "x": 1260,
+       "ease": "linear"
+      },
+      {
+       "t": 1.4,
+       "hold": "toothbrush"
+      },
+      {
+       "t": 2.7,
+       "x": -160,
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "speed",
+     "on": "max",
+     "dy": 200,
+     "t": 0,
+     "d": 2.8
+    }
+   ],
+   "captions": [
+    {
+     "text": "No time!",
+     "t": 0.2,
+     "d": 2.5,
+     "style": "stamp",
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "dur": 3.2,
+   "bg": "street",
+   "transition": "whipLeft",
+   "props": [
+    {
+     "type": "bus",
+     "x": 640,
+     "track": [
+      {
+       "t": 1.7,
+       "x": 640
+      },
+      {
+       "t": 3.1,
+       "x": 1700
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": -160,
+     "mood": "scared",
+     "action": "run",
+     "out": 1.55,
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 1.2,
+       "x": 330,
+       "ease": "linear",
+       "pose": "jump",
+       "action": "jump",
+       "mood": "joy"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "x": 360,
+     "y": 1480,
+     "t": 1.2
+    },
+    {
+     "type": "check",
+     "x": 640,
+     "y": 1000,
+     "t": 1.7,
+     "d": 0.9
+    }
+   ],
+   "captions": [
+    {
+     "text": "*Made* it!",
+     "t": 1.6,
+     "d": 1.6,
+     "style": "stamp",
+     "pos": "upper"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "t": 1.7
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "dur": 3.4,
+   "bg": "office",
+   "transition": "iris",
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 250,
+     "y": 800,
+     "text": "9:00",
+     "scale": 0.9
+    },
+    {
+     "type": "chair",
+     "x": 300,
+     "z": 0.2
+    },
+    {
+     "type": "desk",
+     "x": 620,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 530,
+     "y": 1297,
+     "z": 1.6
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 900,
+     "scale": 0.48,
+     "color": "#E7C037",
+     "text": "URGENT",
+     "z": 1.7,
+     "in": 1.0,
+     "track": [
+      {
+       "t": 1.0,
+       "y": 900
+      },
+      {
+       "t": 1.35,
+       "y": 1297
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 320,
+     "face": "right",
+     "pose": "typing",
+     "z": 1,
+     "mood": "happy",
+     "track": [
+      {
+       "t": 1.4,
+       "mood": "shock",
+       "action": "breathe"
+      }
+     ]
+    },
+    {
+     "id": "boss",
+     "x": 900,
+     "face": "left",
+     "pose": "hold",
+     "mood": "smug",
+     "track": [
+      {
+       "t": 1.0,
+       "pose": "point",
+       "action": "talk"
+      },
+      {
+       "t": 2.6,
+       "action": "breathe",
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 1.35,
+     "d": 0.3,
+     "amp": 12
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "boss",
+     "text": "Need this today!",
+     "t": 1.0,
+     "d": 2.2,
+     "shout": true,
+     "dx": 80,
+     "size": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "t": 1.35
+    }
+   ]
+  },
+  {
+   "id": "overload",
+   "dur": 4.0,
+   "bg": "office",
+   "transition": "cut",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    },
+    {
+     "t": 4,
+     "zoom": 1.06,
+     "y": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 250,
+     "y": 800,
+     "text": "",
+     "speed": 12,
+     "scale": 0.9
+    },
+    {
+     "type": "chair",
+     "x": 300,
+     "z": 0.2
+    },
+    {
+     "type": "desk",
+     "x": 620,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 530,
+     "y": 1297,
+     "z": 1.6
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 1297,
+     "scale": 0.48,
+     "color": "#E7C037",
+     "z": 1.7,
+     "text": "URGENT"
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 1199,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.71,
+     "in": 0.4
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 1101,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.72,
+     "in": 0.95
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 1003,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.73,
+     "in": 1.5
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 905,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.74,
+     "in": 2.05
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 807,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.75,
+     "in": 2.6
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 320,
+     "face": "right",
+     "pose": "typing",
+     "z": 1,
+     "mood": "scared",
+     "action": "type"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sweat",
+     "on": "max",
+     "dx": 40,
+     "t": 0.3,
+     "d": 3.6
+    },
+    {
+     "type": "steam",
+     "on": "max",
+     "t": 2.0,
+     "d": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "text": "Meetings. Emails. *Deadlines.*",
+     "t": 0.3,
+     "d": 3.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "t": 0.2,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 0.38,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 0.56,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 0.74,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 0.92,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 1.1,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 1.28,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 1.46,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 1.64,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 1.82,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.0,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.18,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.36,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.54,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.72,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 2.9,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 3.08,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 3.26,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 3.44,
+     "gain": -9
+    },
+    {
+     "name": "tick",
+     "t": 3.62,
+     "gain": -9
+    },
+    {
+     "name": "buzz",
+     "t": 1.1
+    },
+    {
+     "name": "buzz",
+     "t": 2.4
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "dur": 3.2,
+   "bg": {
+    "type": "office",
+    "night": true
+   },
+   "transition": "dip",
+   "props": [
+    {
+     "type": "wallclock",
+     "x": 250,
+     "y": 800,
+     "text": "",
+     "scale": 0.9
+    },
+    {
+     "type": "chair",
+     "x": 300,
+     "z": 0.2
+    },
+    {
+     "type": "desk",
+     "x": 620,
+     "z": 1.5
+    },
+    {
+     "type": "laptop",
+     "x": 530,
+     "y": 1297,
+     "z": 1.6
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 1297,
+     "scale": 0.48,
+     "color": "#E7C037",
+     "z": 1.7,
+     "text": "URGENT"
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 1199,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.71
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 1101,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.72
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 1003,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.73
+    },
+    {
+     "type": "box",
+     "x": 700,
+     "y": 905,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.74
+    },
+    {
+     "type": "box",
+     "x": 714,
+     "y": 807,
+     "scale": 0.48,
+     "color": "#d9a066",
+     "z": 1.75
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 320,
+     "face": "right",
+     "pose": "sleepSit",
+     "z": 1,
+     "mood": "tired"
+    }
+   ],
+   "fx": [
+    {
+     "type": "zzz",
+     "on": "max",
+     "dx": 60,
+     "t": 0.6,
+     "d": 2.6
+    }
+   ],
+   "captions": [
+    {
+     "text": "*6:00 PM*",
+     "t": 0.2,
+     "d": 2.9,
+     "style": "stamp",
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "dur": 4.2,
+   "bg": {
+    "type": "street",
+    "night": true
+   },
+   "transition": "cut",
+   "actors": [
+    {
+     "id": "max",
+     "x": 1200,
+     "face": "left",
+     "pose": "tired",
+     "mood": "tired",
+     "action": "walk",
+     "hold": "briefcase",
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 4.2,
+       "x": 150,
+       "ease": "linear"
+      }
+     ]
+    }
+   ],
+   "captions": [
+    {
+     "text": "The way home...",
+     "t": 0.4,
+     "d": 3.6
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "dur": 3.8,
+   "bg": {
+    "type": "room",
+    "night": true
+   },
+   "transition": "dip",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": false,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": -120,
+     "face": "right",
+     "pose": "tired",
+     "mood": "tired",
+     "action": "walk",
+     "hold": "briefcase",
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 1.4,
+       "x": 600,
+       "action": "breathe"
+      },
+      {
+       "t": 1.7,
+       "x": 880,
+       "y": 1328,
+       "pose": "lie",
+       "mood": "sleep",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "shake": [
+    {
+     "t": 1.8,
+     "d": 0.3,
+     "amp": 12
+    }
+   ],
+   "fx": [
+    {
+     "type": "zzz",
+     "on": "max",
+     "dx": -200,
+     "dy": 60,
+     "t": 2.0,
+     "d": 1.8
+    }
+   ],
+   "captions": [
+    {
+     "text": "*Finally.*",
+     "t": 2.0,
+     "d": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "t": 1.8
+    },
+    {
+     "name": "snore",
+     "t": 2.2
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "dur": 3.4,
+   "bg": {
+    "type": "room",
+    "night": true
+   },
+   "transition": "flash",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": true,
+     "scale": 0.9
+    },
+    {
+     "type": "bigclock",
+     "x": 380,
+     "y": 1000,
+     "scale": 0.8,
+     "text": "7:00",
+     "in": 0.05
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "shock",
+     "action": "tremble"
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 965,
+     "y": 1420,
+     "t": 0,
+     "scale": 0.7
+    },
+    {
+     "type": "exclaim",
+     "on": "max",
+     "t": 0.3,
+     "dx": -200,
+     "dy": 40
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.1,
+     "d": 0.4,
+     "amp": 16
+    }
+   ],
+   "captions": [
+    {
+     "text": "Repeat. Tag a *coworker.*",
+     "t": 0.6,
+     "d": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "t": 0,
+     "len": 1.6
+    }
+   ]
+  }
+ ]
+}
