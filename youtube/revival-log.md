@@ -58,3 +58,15 @@ Plan: `revival-plan-30-days-2026-12-19.md`. One entry per Sunday check, newest f
 - 24 Dec 2026: Welder long video (28 Dec slot) edited in Footage Explainer style. Final shorts/welder/out/welder.mp4 (6:52, 1080p, -14.0 LUFS, -1.0 dBTP, no black/frozen frames). weld_smoke clip was HLG HDR and stalled the render; converted to SDR bt709. Render needs ~5 GB free in Temp (extract cache); cleared temp caches. Preview sent; awaiting owner OK before upload package.
 - 24 Dec 2026: Welder upload package written (shorts/welder/upload.md): title, description with chapters + sources, 14 tags, pinned comment; thumbnail from 19 Dec reused. Awaiting owner OK to upload and schedule Mon 28 Dec 09:00 GMT.
 - 24 Dec 2026: Welder video uploaded by owner in Studio; details filled and scheduled as https://youtu.be/xH-6t3-gj70 for Mon 28 Dec 09:00 GMT. Pinned comment pending (after live). Korea E-7-3 2027 notice recheck before 28 Dec.
+
+## 25 Dec 2026: retention check (owner asked, Studio read 25 Dec 10:30 GMT)
+28 days (27 Nov – 24 Dec): 8,279 views, 102.1 watch hours (baseline 132), +15 subs (baseline 13), CTR 4.3%, AVD 1:30 (35%), new viewers 91%, casual 8%. Traffic: search 50%, browse 28%, suggested 13%.
+| Video | Impressions | CTR | AVD | Note |
+|---|---|---|---|---|
+| Europe work permit (21 Dec) | 3,053 | 2.3% | 1:49 (36.8%) | 57.3% at 0:30; 90% browse in first 48 h, 5% search |
+| Work permit 5 countries (24 Dec) | 453 | 1.1% | 2:42 (40.7%) | AVD 1:12 above channel usual |
+| Visa check (17 Dec, repackaged 19 Dec) | 804 | 1.4% | 1:30 (29.9%) | |
+| Mayer cartoon | 8,634 | 1.2% | 1:29 (24.3%) | cartoons/stories ~1% CTR on 3.7–8.6k impressions |
+| Old winners (Ireland job offer, caregiver 2025, diploma, FB mention, Estonia, UK sponsorship) | 0.6–2.3k each | 9.9–15.3% | | search-led |
+Diagnosis: retention is not the leak (new guides at or above channel usual, 0:30 meets the 55% minimum). The leak is clicks: new guides get browse impressions at 1–2% CTR and almost no search traffic, while old search-titled guides hold 10–15%. Too early for views (plan: judge guides in March).
+Main change proposed: search-first titles (exact phrase people type first, like the old winners) + run the plan's thumbnail rule on Europe guide (28 Dec, 7-day mark) and 24 Dec guide (31 Dec) with Test & Compare. Waiting for owner OK.
