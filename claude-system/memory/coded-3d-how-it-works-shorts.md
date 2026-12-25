@@ -13,8 +13,9 @@ On 20 Dec 2026 the owner asked for test Shorts in the format of @Roy_1428 (Daily
 **Done:**
 - Padma Setu piles: `shorts/padma-setu`, 1:43, _Pz3mMkxe70. Scheduled for 22 Dec 11:00 GMT.
 - Tubewell: `shorts/tubewell`, 1:40, iqP9P1VIOiQ. Scheduled for 23 Dec 11:00 GMT.
+- 100-storey building (T01, "তাহলে কি" series): `shorts/dalan-100`, 1:56, made 25 Dec 2026; the richest template (12 scenes: tower that bends, wind, lift, fire).
 
-Each video ends by offering the next two topics: কাপ্তাই বাঁধ or ষাট গম্বুজ.
+The first two videos end by offering the next two topics: কাপ্তাই বাঁধ or ষাট গম্বুজ.
 
 **Pipeline (copy a project folder):**
 - `lines.json` holds the script.
@@ -24,6 +25,8 @@ Each video ends by offering the next two topics: কাপ্তাই বাঁ
 - Renders use lemo-opuscar: `still.mjs` for contact sheets, then `video.mjs --fps 30 --workers 2`. A render takes about 5 min.
 - `tools/mix.py` synthesises the music and SFX and adds a few sfx-kit hits; the music lands about 22 dB under the voice.
 - `tools/finish.sh` does a two-pass loudnorm to −14 LUFS and muxes.
+
+**Render alone:** on 25 Dec 2026, running the render with 5 workers beside faster_whisper and the mix used up RAM and disk (page file), and textures silently turned black. Use 4 workers at most, nothing heavy beside it, and look at frames of the finished video, not only the stills.
 
 **Style name:** style #15 "Coded 3D" in youtube/STYLES.md (added 21 Dec 2026); the owner saying "Coded 3D" is the style pick. Also used for the 99 phones / Google Maps Short (W05).
 
