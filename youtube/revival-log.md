@@ -75,3 +75,4 @@ Main change proposed: search-first titles (exact phrase people type first, like 
   - Europe BV1Chruwpc8: A current | B "ইউরোপ ওয়ার্ক পারমিট ভিসা ২০২৭: কোন দেশ কর্মী নিচ্ছে | Europe Work Permit Visa for Bangladeshi" | C "ইউরোপে কাজের ভিসা ২০২৭: আসল ওয়ার্ক পারমিট নাকি দালালের ফাঁদ? কিভাবে চিনবেন"
   - 5 countries jXrC3hL2xfI: A current | B "২০২৭ সালে কোন দেশে যাওয়া ভালো হবে? কাজের ভিসা খোলা যে ৫টি দেশ" | C "কাজের জন্য কোন দেশে যাওয়া ভালো? ওয়ার্ক পারমিট ভিসা ২০২৭: জাপান, কোরিয়া, সৌদি, মালয়েশিয়া, ইতালি"
   - Check "View test report" at the Sunday check (27 Dec) and when YouTube picks a winner; then use the winning pattern for the welder and later titles.
+- 25 Dec: SEO pass for LVCtwsuMxIs drafted (shorts/visa-update-25dec/seo-25dec.md): autocomplete shows country-by-country searches (রাশিয়া/সার্বিয়া/ভিয়েতনাম/লাওস ভিসা আপডেট, ম্যানপাওয়ার কার্ড), none for '১২ দেশ'. Title A/B (B, C), new first 2 description lines, 15 tags. Waiting for owner OK.
