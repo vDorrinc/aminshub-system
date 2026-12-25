@@ -22,7 +22,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 | Order | ID | Video | Status |
 |---|---|---|---|
 | 1 | ST002 | Noob vs Pro vs Hacker | Completed |
-| 2 | ST001 | Poor vs Rich | Pending |
+| 2 | ST001 | Poor vs Rich | Completed |
 | 3 | ST024 | 1 vs 100 Stickmen | Pending |
 | 4 | ST006 | Saver vs Spender | Pending |
 | 5 | ST042 | 100 Doors Challenge | Pending |
@@ -38,7 +38,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 ## Library (ST001–ST050)
 | ID | # | Topic | Category | Status |
 |---|---|---|---|---|
-| ST001 | 1 | Poor vs Rich | TBC | Pending |
+| ST001 | 1 | Poor vs Rich | TBC | Completed |
 | ST002 | 2 | Noob vs Pro vs Hacker | TBC | Completed |
 | ST003 | 3 | _awaiting owner's list_ | TBC | — |
 | ST004 | 4 | _awaiting owner's list_ | TBC | — |
@@ -94,13 +94,13 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 Fields are filled as each topic moves through production. Hooks marked *draft* are starting ideas; the final hook is set at storyboard time.
 
 ### ST001 — Poor vs Rich
-- **Status:** Pending
-- **Video title:** —
+- **Status:** Completed (25 Dec 2026; QC passed, awaiting owner's final look before posting)
+- **Video title:** Poor vs Rich: same day
 - **Category:** TBC
-- **Estimated duration:** 30 s
-- **Hook:** *draft:* Same morning, two wallets: one alarm, two very different days.
-- **Production notes:** —
-- **Video output location:** —
+- **Estimated duration:** 29.0 s (final)
+- **Hook:** "Poor vs Rich: *same* day." Max holds one coin; money rains on Rex.
+- **Production notes:** Storyboard `stories/st001-poor-vs-rich.STORYBOARD.md`. A/B ping-pong: Rich wins the morning (wakes at 11, car vs missed bus), then it flips: Rex alone and stressed at night, Max home to Mia + Lily with pizza. Ends "Who is really *rich?*". New cast: Rex (yellow, side hair, purple tie, glasses). No money facts, no advice.
+- **Video output location:** `stickman-studio/out/st001-poor-vs-rich.mp4` (story `stories/st001-poor-vs-rich.json`, generator `tools/gen/st001.py`, FB caption `stories/st001-poor-vs-rich.caption.txt`)
 
 ### ST002 — Noob vs Pro vs Hacker
 - **Status:** Completed (24 Dec 2026; QC passed, awaiting owner's final look before posting)

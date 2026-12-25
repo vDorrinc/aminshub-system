@@ -1,0 +1,719 @@
+{
+ "slug": "st001-poor-vs-rich",
+ "title": "Poor vs Rich: same day",
+ "cast": {
+  "max": {
+   "name": "Max",
+   "color": "blue",
+   "hair": "spike",
+   "hairColor": "#2b2320"
+  },
+  "rex": {
+   "name": "Rex",
+   "color": "yellow",
+   "hair": "side",
+   "hairColor": "#3a2a1e",
+   "tie": "purple",
+   "glasses": true
+  },
+  "mia": {
+   "name": "Mia",
+   "color": "green",
+   "hair": "bob",
+   "hairColor": "#5a3b26"
+  },
+  "lily": {
+   "name": "Lily",
+   "color": "pink",
+   "hair": "long",
+   "hairColor": "#2a211b",
+   "height": 0.65
+  }
+ },
+ "music": {
+  "bpm": 112,
+  "sections": [
+   {
+    "at": 0,
+    "mood": "playful"
+   },
+   {
+    "at": 14.2,
+    "mood": "hush"
+   },
+   {
+    "at": 16.2,
+    "mood": "tense"
+   },
+   {
+    "at": 20.4,
+    "mood": "happy"
+   }
+  ]
+ },
+ "ambience": [
+  {
+   "name": "amb_city_light_traffic",
+   "at": 8.2,
+   "len": 6.0,
+   "level": -28
+  },
+  {
+   "name": "amb_office",
+   "at": 16.2,
+   "len": 4.2,
+   "level": -30
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "dur": 3.0,
+   "bg": "plain",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    },
+    {
+     "t": 3,
+     "zoom": 1.08,
+     "y": 80
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 290,
+     "face": "right",
+     "pose": "hold",
+     "hold": "coin",
+     "mood": "sad"
+    },
+    {
+     "id": "rex",
+     "x": 790,
+     "face": "left",
+     "pose": "hold",
+     "hold": "money",
+     "mood": "smug"
+    }
+   ],
+   "fx": [
+    {
+     "type": "moneyrain",
+     "on": "rex",
+     "t": 0,
+     "d": 3.0
+    }
+   ],
+   "captions": [
+    {
+     "text": "Poor vs Rich: *same* day.",
+     "t": 0.15,
+     "d": 2.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "coin",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "poorWake",
+   "dur": 2.6,
+   "bg": {
+    "type": "room",
+    "night": true
+   },
+   "transition": "whip",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420
+    },
+    {
+     "type": "alarm",
+     "x": 965,
+     "on": true,
+     "scale": 0.9
+    },
+    {
+     "type": "bigclock",
+     "x": 380,
+     "y": 1000,
+     "scale": 0.8,
+     "text": "6:00",
+     "in": 0.05
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "sleep",
+     "track": [
+      {
+       "t": 0.6,
+       "x": 880,
+       "y": 1328
+      },
+      {
+       "t": 0.9,
+       "x": 700,
+       "y": 1500,
+       "pose": "tired",
+       "mood": "tired"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "burst",
+     "x": 965,
+     "y": 1420,
+     "t": 0,
+     "scale": 0.7
+    }
+   ],
+   "shake": [
+    {
+     "t": 0.6,
+     "d": 0.3,
+     "amp": 12
+    }
+   ],
+   "captions": [
+    {
+     "text": "*POOR*",
+     "t": 0.1,
+     "d": 1.5,
+     "style": "stamp",
+     "pos": "top",
+     "size": 150
+    }
+   ],
+   "sfx": [
+    {
+     "name": "alarm",
+     "t": 0,
+     "len": 1.2
+    }
+   ]
+  },
+  {
+   "id": "richWake",
+   "dur": 2.6,
+   "bg": "room",
+   "transition": "whipLeft",
+   "props": [
+    {
+     "type": "bed",
+     "x": 420,
+     "color": "#e7c037"
+    },
+    {
+     "type": "bigclock",
+     "x": 380,
+     "y": 1000,
+     "scale": 0.8,
+     "text": "11:00",
+     "color": "#2fb36b",
+     "in": 0.05
+    },
+    {
+     "type": "plant",
+     "x": 1000,
+     "scale": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "rex",
+     "x": 880,
+     "y": 1328,
+     "pose": "lie",
+     "mood": "sleep",
+     "track": [
+      {
+       "t": 0.7,
+       "x": 880,
+       "y": 1328
+      },
+      {
+       "t": 0.95,
+       "x": 720,
+       "y": 1500,
+       "pose": "cheer",
+       "mood": "happy"
+      },
+      {
+       "t": 2.0,
+       "pose": "idle",
+       "mood": "smug"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "on": "rex",
+     "t": 1.2,
+     "d": 1.2
+    }
+   ],
+   "captions": [
+    {
+     "text": "*RICH*",
+     "t": 0.1,
+     "d": 1.5,
+     "style": "stamp",
+     "pos": "top",
+     "size": 150
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "poorBus",
+   "dur": 3.2,
+   "bg": "street",
+   "transition": "whip",
+   "props": [
+    {
+     "type": "bus",
+     "x": 640,
+     "track": [
+      {
+       "t": 0.3
+      },
+      {
+       "t": 2.0,
+       "x": 1600
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "x": -160,
+     "mood": "scared",
+     "action": "run",
+     "hold": "toast",
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 1.3,
+       "x": 360,
+       "ease": "linear"
+      },
+      {
+       "t": 1.35,
+       "action": "breathe",
+       "pose": "tired",
+       "mood": "sad"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sweat",
+     "on": "max",
+     "dx": 50,
+     "t": 1.5,
+     "d": 1.7
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "max",
+     "text": "WAIT!",
+     "t": 0.4,
+     "d": 1.1,
+     "shout": true,
+     "size": 70
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "id": "richCar",
+   "dur": 2.8,
+   "bg": "street",
+   "transition": "cut",
+   "props": [
+    {
+     "type": "car",
+     "x": -300,
+     "track": [
+      {
+       "t": 0
+      },
+      {
+       "t": 1.1,
+       "x": 420
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "id": "rex",
+     "x": 760,
+     "in": 1.2,
+     "face": "left",
+     "pose": "hold",
+     "hold": "briefcase",
+     "mood": "smug"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "on": "rex",
+     "t": 1.3,
+     "d": 1.4
+    },
+    {
+     "type": "dust",
+     "x": 560,
+     "y": 1480,
+     "t": 1.1
+    }
+   ],
+   "captions": [
+    {
+     "text": "Round 1: *Rich.*",
+     "t": 1.4,
+     "d": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "engine",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "id": "flip",
+   "dur": 2.0,
+   "bg": "office",
+   "transition": "flash",
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 1.0
+    },
+    {
+     "t": 2,
+     "zoom": 1.1,
+     "y": 120
+    }
+   ],
+   "props": [
+    {
+     "type": "phonebig",
+     "x": 560,
+     "y": 1460,
+     "text": "MEETING x5",
+     "sub": "Tonight 9 PM",
+     "in": 0.3,
+     "z": 5,
+     "scale": 0.85
+    }
+   ],
+   "actors": [
+    {
+     "id": "rex",
+     "x": 270,
+     "pose": "phone",
+     "hold": "phone",
+     "mood": "smug",
+     "track": [
+      {
+       "t": 0.7,
+       "mood": "shock"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "exclaim",
+     "on": "rex",
+     "t": 0.75,
+     "dx": 60
+    }
+   ],
+   "captions": [
+    {
+     "text": "But then...",
+     "t": 0.1,
+     "d": 1.9,
+     "pos": "upper"
+    }
+   ]
+  },
+  {
+   "id": "richNight",
+   "dur": 4.2,
+   "bg": {
+    "type": "office",
+    "night": true
+   },
+   "transition": "dip",
+   "props": [
+    {
+     "type": "desk",
+     "x": 640
+    },
+    {
+     "type": "laptop",
+     "x": 640,
+     "y": 1298
+    },
+    {
+     "type": "chart",
+     "x": 640,
+     "y": 980,
+     "down": true,
+     "grow": 2.2,
+     "color": "#ef4a4a",
+     "in": 0.2
+    }
+   ],
+   "actors": [
+    {
+     "id": "rex",
+     "x": 330,
+     "face": "right",
+     "pose": "tired",
+     "mood": "tired",
+     "track": [
+      {
+       "t": 1.8,
+       "pose": "facepalm",
+       "mood": "sad"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "sweat",
+     "on": "rex",
+     "dx": 50,
+     "t": 0.4,
+     "d": 3.6
+    }
+   ],
+   "bubbles": [
+    {
+     "on": "rex",
+     "text": "No time for family.",
+     "t": 2.2,
+     "d": 1.9,
+     "size": 56
+    }
+   ],
+   "sfx": [
+    {
+     "name": "buzz",
+     "t": 0.6
+    },
+    {
+     "name": "buzz",
+     "t": 1.2
+    },
+    {
+     "name": "buzz",
+     "t": 3.0
+    }
+   ]
+  },
+  {
+   "id": "poorNight",
+   "dur": 4.6,
+   "bg": "kitchen",
+   "transition": "slideUp",
+   "actors": [
+    {
+     "id": "max",
+     "x": -120,
+     "face": "right",
+     "pose": "tired",
+     "mood": "tired",
+     "track": [
+      {
+       "t": 0,
+       "action": "walk"
+      },
+      {
+       "t": 1.3,
+       "x": 320,
+       "action": "breathe",
+       "pose": "crouch",
+       "mood": "joy"
+      },
+      {
+       "t": 3.0,
+       "pose": "cheer",
+       "action": "dance"
+      }
+     ]
+    },
+    {
+     "id": "lily",
+     "x": 1180,
+     "face": "left",
+     "mood": "joy",
+     "track": [
+      {
+       "t": 0.6,
+       "x": 1180,
+       "action": "run"
+      },
+      {
+       "t": 1.4,
+       "x": 500,
+       "action": "breathe",
+       "pose": "cheer",
+       "ease": "linear"
+      },
+      {
+       "t": 3.0,
+       "action": "dance"
+      }
+     ]
+    },
+    {
+     "id": "mia",
+     "x": 1260,
+     "face": "left",
+     "mood": "happy",
+     "hold": "pizza",
+     "track": [
+      {
+       "t": 1.8,
+       "x": 1260,
+       "action": "walk"
+      },
+      {
+       "t": 2.9,
+       "x": 800,
+       "action": "breathe",
+       "pose": "hold",
+       "mood": "joy"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "x": 420,
+     "y": 950,
+     "t": 1.5,
+     "d": 2.5
+    },
+    {
+     "type": "confetti",
+     "x": 540,
+     "y": 500,
+     "t": 3.1,
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "dur": 4.0,
+   "bg": "plain",
+   "transition": "zoom",
+   "props": [
+    {
+     "type": "money",
+     "x": 320,
+     "scale": 1.2,
+     "n": 6
+    }
+   ],
+   "actors": [
+    {
+     "id": "rex",
+     "x": 160,
+     "face": "right",
+     "pose": "sad",
+     "mood": "sad"
+    },
+    {
+     "id": "max",
+     "x": 660,
+     "face": "right",
+     "pose": "dance",
+     "action": "dance",
+     "mood": "joy"
+    },
+    {
+     "id": "mia",
+     "x": 840,
+     "face": "left",
+     "pose": "dance",
+     "action": "dance",
+     "mood": "joy"
+    },
+    {
+     "id": "lily",
+     "x": 985,
+     "face": "left",
+     "pose": "cheer",
+     "action": "jump",
+     "mood": "joy"
+    }
+   ],
+   "fx": [
+    {
+     "type": "hearts",
+     "x": 800,
+     "y": 880,
+     "t": 0.3,
+     "d": 3.5
+    },
+    {
+     "type": "tears",
+     "on": "rex",
+     "t": 0.5,
+     "d": 3.4
+    }
+   ],
+   "captions": [
+    {
+     "text": "Who is really *rich?*",
+     "t": 0.6,
+     "d": 3.9
+    }
+   ]
+  }
+ ]
+}

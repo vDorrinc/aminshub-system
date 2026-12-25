@@ -33,5 +33,13 @@
   "hair": "beanie",
   "hairColor": "#2b2320",
   "glasses": true
+ },
+ "rex": {
+  "name": "Rex",
+  "color": "yellow",
+  "hair": "side",
+  "hairColor": "#3a2a1e",
+  "tie": "purple",
+  "glasses": true
  }
 }
