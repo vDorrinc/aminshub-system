@@ -19,6 +19,7 @@ Channel then: 43.3K subscribers, 23 Shorts, first one 23 Nov 2026. Read in full:
 History version (propeller gun): same chain, but each fix is a real person's attempt, with a year and a number.
 
 ## Rules for our versions
+- Length: 1:40 to 2:00 (owner, 25 Dec 2026), so about 1,220-1,430 characters at Amin's voice speed (12 characters/s). Longer than theirs: add links to the chain, not filler.
 - Our own script, title, hook, example and drawings. Do not copy their sentences, shots or order of steps; build the chain from our own sources.
 - Start from an object a Bangladeshi viewer knows (ড্রাম, বালতি, টেবিল ফ্যান).
 - Fact-check every link of the chain before the voiceover.
