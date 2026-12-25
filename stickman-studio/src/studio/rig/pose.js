@@ -36,6 +36,7 @@ export const POSES = {
   bow: P({ lean: 55, tilt: 10, bUA: 20, fUA: 25 }),
   dance: P({ bUA: -130, bFA: -40, fUA: -40, fFA: 80 }),
   kneel: P({ bTh: 0, bSh: -90, fTh: 90, fSh: -90, lean: 4 }),
+  tug: P({ lean: -16, tilt: -6, bUA: 78, bFA: 6, fUA: 84, fFA: 4, bTh: -22, bSh: 10, fTh: 26, fSh: -8 }),   // leaning back, pulling a rope held in front
 };
 
 export const mixPose = (a, b, k) => { const o = {}; for (const key in a) o[key] = a[key] + ((b[key] ?? a[key]) - a[key]) * k; return o; };

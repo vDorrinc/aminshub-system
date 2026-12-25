@@ -36,6 +36,9 @@ export const PROPS = {
   pizza: () => <g {...S(5)}><path d="M0,0 L-70,-150 C-30,-170 30,-170 70,-150Z" fill="#f2c14e" /><circle cx={-10} cy={-110} r={12} fill="#d9483b" /><circle cx={20} cy={-70} r={10} fill="#d9483b" /></g>,
   dumbbell: () => <g {...S(5)}><rect x={-80} y={-30} width={160} height={14} fill="#888" /><rect x={-100} y={-52} width={28} height={58} rx={6} fill="#444" /><rect x={72} y={-52} width={28} height={58} rx={6} fill="#444" /></g>,
   lightbulb: () => <g {...S(5)}><circle cx={0} cy={-90} r={44} fill="#ffe27a" /><rect x={-20} y={-50} width={40} height={30} rx={6} fill="#cfcfcf" /></g>,
+  rope: ({ len = 800, sag = 18, color: c = '#c9a26b' }) => <g><path d={`M${-len / 2},0 Q0,${sag} ${len / 2},0`} fill="none" stroke={INK} strokeWidth={14} strokeLinecap="round" /><path d={`M${-len / 2},0 Q0,${sag} ${len / 2},0`} fill="none" stroke={c} strokeWidth={8} strokeLinecap="round" /></g>,
+  flag: ({ color: c = '#E7C037' }) => <g {...S(5)}><path d="M0,0 L0,-150" strokeWidth={8} /><path d="M0,-150 L70,-128 L0,-104Z" fill={c} /></g>,
+  line: ({ len = 260, color: c = '#ffffff' }) => <path d={`M0,${-len / 2} L0,${len / 2}`} stroke={c} strokeWidth={10} strokeDasharray="26 18" />,
 };
 
 // Items held in the front hand (origin = hand).

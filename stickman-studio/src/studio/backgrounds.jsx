@@ -1,7 +1,7 @@
 // Backgrounds: full 1080x1920 sets with the floor at FLOOR. Pass { type, tint, night } from the story.
 import React from 'react';
 import { W, H, FLOOR, INK, color } from './theme.js';
-const X0 = -400, WW = W + 800, Y0 = -800;   // sets reach past the frame so camera moves never show an edge
+const X0 = -900, WW = W + 1800, Y0 = -800;   // sets reach past the frame so camera moves never show an edge
 
 const wall = (c) => <rect x={X0} y={Y0} width={WW} height={FLOOR - Y0} fill={c} />;
 const floor = (c, lineC = INK) => <><rect x={X0} y={FLOOR} width={WW} height={H - FLOOR + 800} fill={c} /><path d={`M${X0},${FLOOR} L${W - X0},${FLOOR}`} stroke={lineC} strokeWidth={8} /></>;

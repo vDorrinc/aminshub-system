@@ -51,7 +51,7 @@ Run `npm run make -- <slug>` to validate, score, render and QC it. The validator
 - Words switch at their keyframe; poses blend over 0.22 s.
 - Facing flips automatically while moving (turn off with `"autoFace": false`). Use `"face": "left"` to face left.
 - `in` / `out`: seconds the actor appears / leaves. `z`: draw order (props 0, actors 1).
-- **pose**: idle stand wave point pointUp cheer fist shrug think facepalm sad tired shock scared angry hands hold phone sit typing sleepSit crouch jump lie lieSide run walk bow dance kneel
+- **pose**: idle stand wave point pointUp cheer fist shrug think facepalm sad tired shock scared angry hands hold phone sit typing sleepSit crouch jump lie lieSide run walk bow dance kneel tug
 - **action** (motion on top of the pose): breathe (default) walk run wave talk nod shake tremble type dance jump
 - **mood** (face): neutral happy joy sad cry angry shock scared think tired smug love sleep dizzy
 - **hold** (front hand): phone cup toast money coin briefcase book toothbrush umbrella flag pizza
@@ -60,8 +60,9 @@ Run `npm run make -- <slug>` to validate, score, render and QC it. The validator
 ## Props
 `{ "type": "desk", "x": 540, "y": 1500, "scale": 1, "in": 0.5, "out": 3, "z": 0, "flip": false, "track": [...] }`
 - `in` > 0 pops the prop in (with a pop sound). `track` moves it like an actor (`x`, `y`, `rot`, and `open` for a door).
-- Types: desk table chair laptop bed alarm wallclock bigclock phonebig door bus car coin money piggy cup plant box sign board chart trophy tv window bag pizza dumbbell lightbulb
-- Text props: `sign`, `board`, `box`, `tv` (`text`), `bigclock` (`text` "8:47"), `wallclock` (`text` label, `speed`), `phonebig` (`text`, `sub`), `chart` (`down: true` for a falling line; draws in over `grow` s), `door` (`open` 0..1), `alarm` (`on`).
+- Types: desk table chair laptop bed alarm wallclock bigclock phonebig door bus car coin money piggy cup plant box sign board chart trophy tv window bag pizza dumbbell lightbulb rope flag line
+- Text props: `sign`, `board`, `box`, `tv` (`text`), `bigclock` (`text` "8:47"), `wallclock` (`text` label, `speed`), `phonebig` (`text`, `sub`), `chart` (`down: true` for a falling line; draws in over `grow` s), `door` (`open` 0..1), `alarm` (`on`), `rope` (`len`, `sag`), `line` (`len`, dashed ground mark).
+- Crowds: give actors `"char": "exA"` (any cast id) instead of their own cast entry; `tools/gen/crowd.py` lays out 100 extras in rows (see `tools/gen/st024.py`).
 
 ## Effects, bubbles, captions
 - fx: `{ "type", "t", "d", "on": "max", "dx", "dy", "scale" }` or `x`/`y`. Types: exclaim question sweat sparkle zzz hearts steam speed burst dust confetti idea moneyrain cross check dizzy tears

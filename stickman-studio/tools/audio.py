@@ -144,8 +144,12 @@ mix = mus + fx + amb
 mix[:240] *= np.linspace(0, 1, 240)[:, None]; mix[-int(.4 * SR):] *= np.linspace(1, 0, int(.4 * SR))[:, None]
 mix *= 10 ** ((-14 - mt.integrated_loudness(mix)) / 20)
 os.makedirs(os.path.dirname(OUTP), exist_ok=True); tmp = OUTP + '.pre.wav'
-sf.write(tmp, mix.astype(np.float32), SR, subtype='FLOAT')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'aresample=192000,alimiter=limit=0.84:attack=2:release=60:level=false,aresample=48000', '-c:a', 'pcm_s16le', OUTP], check=True)
+for _ in range(4):   # the limiter can pull loudness down when SFX peaks are big: measure after it and push again
+    sf.write(tmp, mix.astype(np.float32), SR, subtype='FLOAT')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', 'aresample=192000,alimiter=limit=0.84:attack=2:release=60:level=false,aresample=48000', '-c:a', 'pcm_s16le', OUTP], check=True)
+    got = mt.integrated_loudness(sf.read(OUTP)[0])
+    if abs(got + 14) < .3: break
+    mix *= 10 ** ((-14 - got) / 20)
 os.remove(tmp)
 for c in sorted(CUES): print(f'{c[0]:6.2f}s  {c[1]:8s} {c[2]}')
 print(f'audio: {OUTP}  ({T:.1f}s, music + {len(CUES)} effects, no voice)')

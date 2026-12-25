@@ -72,7 +72,7 @@ export function validate(story) {
     for (const s of L(sc.sfx)) if (!n.sfx.includes(s.name)) errors.push(`${at}: unknown sfx "${s.name}"`);
     const ids = L(sc.actors).map(a => a.key || a.id);
     for (const a of L(sc.actors)) {
-      if (!story.cast[a.id]) errors.push(`${at}: actor "${a.id}" is not in the cast`);
+      if (!story.cast[a.id] && !story.cast[a.char]) errors.push(`${at}: actor "${a.id}" is not in the cast (give it a cast id or "char")`);
       for (const kf of [a, ...L(a.track)]) {
         if (kf.pose && !n.poses.includes(kf.pose)) errors.push(`${at}: ${a.id} unknown pose "${kf.pose}"`);
         if (kf.mood && !n.moods.includes(kf.mood)) errors.push(`${at}: ${a.id} unknown mood "${kf.mood}"`);

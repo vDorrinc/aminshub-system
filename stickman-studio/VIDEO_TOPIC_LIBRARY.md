@@ -23,7 +23,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 |---|---|---|---|
 | 1 | ST002 | Noob vs Pro vs Hacker | Completed |
 | 2 | ST001 | Poor vs Rich | Completed |
-| 3 | ST024 | 1 vs 100 Stickmen | Pending |
+| 3 | ST024 | 1 vs 100 Stickmen | Completed |
 | 4 | ST006 | Saver vs Spender | Pending |
 | 5 | ST042 | 100 Doors Challenge | Pending |
 | 6 | ST032 | Weakest to Strongest | Pending |
@@ -61,7 +61,7 @@ Status values: `Pending` → `Storyboard Created` → `Approved` → `In Product
 | ST021 | 21 | Desert Island Survival | TBC | Pending |
 | ST022 | 22 | _awaiting owner's list_ | TBC | — |
 | ST023 | 23 | _awaiting owner's list_ | TBC | — |
-| ST024 | 24 | 1 vs 100 Stickmen | TBC | Pending |
+| ST024 | 24 | 1 vs 100 Stickmen | TBC | Completed |
 | ST025 | 25 | _awaiting owner's list_ | TBC | — |
 | ST026 | 26 | _awaiting owner's list_ | TBC | — |
 | ST027 | 27 | _awaiting owner's list_ | TBC | — |
@@ -301,13 +301,13 @@ Fields are filled as each topic moves through production. Hooks marked *draft* a
 - **Video output location:** —
 
 ### ST024 — 1 vs 100 Stickmen
-- **Status:** Pending
-- **Video title:** —
+- **Status:** Completed (25 Dec 2026; QC passed, awaiting owner's final look before posting)
+- **Video title:** 1 vs 100 Stickmen: tug of war
 - **Category:** TBC
-- **Estimated duration:** 32 s
-- **Hook:** *draft:* 1 stickman. 100 enemies. He has a plan.
-- **Production notes:** —
-- **Video output location:** —
+- **Estimated duration:** 30.0 s (final)
+- **Hook:** "1 vs *100.*" Camera pulls back from Max alone to a crowd of 100.
+- **Production notes:** Storyboard `stories/st024-1-vs-100.STORYBOARD.md`. Tug of war: the crowd drags Max to the line, he lets go, all 100 fall like dominoes, he takes the trophy. Ends "1 or 100: who *really* won?". New: crowd helper `tools/gen/crowd.py` (5 extras exA–exE in rows), pose `tug`, props `rope`, `flag`, `line`; sets widened for zoomed-out shots. Final caption: "Who *really* won?".
+- **Video output location:** `stickman-studio/out/st024-1-vs-100.mp4` (story `stories/st024-1-vs-100.json`, generator `tools/gen/st024.py`, FB caption `stories/st024-1-vs-100.caption.txt`)
 
 ### ST025 — Topic awaiting owner list
 - **Status:** — (topic not received)
