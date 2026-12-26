@@ -32,4 +32,4 @@ The first two videos end by offering the next two topics: কাপ্তাই 
 
 **How to apply:** fact-check with sources first, and use safe wording for disputed numbers. Check a contact sheet before the full render. Keep only the final MP4.
 Related: [[bangla-orbit-shorts]], [[lemo-opuscar-library]].
-- Undersea hotel Short: `shorts/dubo-hotel` (1:55, made 26 Dec 2026, approved; upload package youtube/upload-dubo-hotel-bangla-orbit.md, not scheduled yet). Its `main.js` has a reusable cut-open sea (surface, front face, seabed, fish, shark, crane barge), an elephant and a sea-route map. `tools/asr.py tail` checks only the last 6 s of each line.
+- Undersea hotel Short: `shorts/dubo-hotel` (1:55, made 26 Dec 2026, approved; upload package youtube/upload-dubo-hotel-bangla-orbit.md, scheduled 29 Dec 2026 02:00 GMT as AmxYXS7McZU, topic code T24; cover still to set, YouTube daily custom-thumbnail limit hit 26 Dec). Its `main.js` has a reusable cut-open sea (surface, front face, seabed, fish, shark, crane barge), an elephant and a sea-route map. `tools/asr.py tail` checks only the last 6 s of each line.

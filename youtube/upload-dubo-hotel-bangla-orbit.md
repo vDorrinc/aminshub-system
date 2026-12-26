@@ -2,7 +2,7 @@
 
 - **Video:** `shorts/dubo-hotel/out/dubo_hotel_test.mp4` (1:55, 1080×1920, −14 LUFS). Owner approved the video on 26 Dec 2026.
 - **Cover:** `shorts/covers/out/cover-dubo-hotel.jpg`
-- **Time:** proposed Tue 29 Dec 2026, 02:00 GMT (8 am in Bangladesh), in place of W01. Not confirmed.
+- **Time:** Tue 29 Dec 2026, 02:00 GMT (8 am in Bangladesh). Scheduled. W01 moved to 22 Feb 2027, 8 am BD.
 - **Settings:** not made for kids; AI question No, as on earlier uploads; category Education; no playlist.
 
 ## Title
@@ -32,4 +32,5 @@ https://www.facebook.com/banglaorbitofficial
 সমুদ্রের নিচে হোটেল, পানির নিচে ঘর, underwater hotel, মালদ্বীপ, maldives, muraka, ithaa, বাংলা অরবিট, bangla orbit
 
 ## Status
-- [ ] Waiting for the owner's yes to upload and schedule.
+- [x] Uploaded and scheduled 26 Dec 2026: https://youtube.com/shorts/AmxYXS7McZU (Checks: no issues found)
+- [ ] Cover NOT set: YouTube refused it (daily custom-thumbnail limit, asks for one-time verification). Retry `shorts/covers/out/cover-dubo-hotel.jpg` before 29 Dec 02:00 GMT.
