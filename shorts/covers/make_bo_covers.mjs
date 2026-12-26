@@ -15,7 +15,7 @@ const HOST = img(path.join(root, 'shorts/agency-check/hf/assets/host_talk.png'))
 // Bangla Orbit coded-3D Shorts (20 Dec 2026): backgrounds are clean frames rendered from each project (?clean=1&cam=...)
 const BG = p => img(path.join(root, p));
 const COVERS = [
-  { id: 'dalan-100', src: 'shorts/covers/dalan100_bg.jpg', pos: '50% 50%', head: '১০০ তলা দালান<br><y>পড়ে না কেন?</y>', band: 'চূড়ায় ঝোলে ৬৬০ টনের বল' },
+  { id: 'dubo-hotel', src: 'shorts/covers/dubohotel_bg.jpg', pos: '50% 50%', head: 'সমুদ্রের নিচে<br><y>শোবার ঘর!</y>', band: 'মাথার ওপর হাঙর' },
 ];
 
 const css = `
